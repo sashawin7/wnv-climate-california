@@ -1,0 +1,3 @@
+last 2026 week in data/raw/wnv_human_cases.csv: 39
+scored 2026 weeks: 22-35
+test county-weeks: 812

@@ -1,0 +1,57 @@
+Python 3.13.3; pandas 3.0.6; numpy 2.5.4
+== 1. Provenance ==
+Processed CSV last modified: 2026-10-16T14:09:00.396991730-04:00
+Processed CSV SHA-256: a7ebb9a0e0b4982356761941513759d2163814949dd69881b2c375d3ce82971e
+CDPH WNV case file downloaded (UTC): 2026-10-06T16:31:24+00:00
+  census_population     3 downloads, 2026-10-06T16:31:26+00:00 .. 2026-10-06T16:31:27+00:00
+  gridmet              89 downloads, 2026-10-06T16:47:28+00:00 .. 2026-10-06T18:29:32+00:00
+  nclimgrid           261 downloads, 2026-10-06T16:31:45+00:00 .. 2026-10-06T16:34:23+00:00
+  usdm                 22 downloads, 2026-10-06T16:31:29+00:00 .. 2026-10-06T16:31:37+00:00
+  wnv                   1 downloads, 2026-10-06T16:31:24+00:00 .. 2026-10-06T16:31:24+00:00
+
+== 3. Can lags 0-16 be built for every on-season week? ==
+Rows: 62,814; counties: 58; years: 2006-2026
+Non-7-day steps between consecutive county rows: 0
+Duplicate county-weeks: 0
+Max |our shift - pipeline lag column| (should be ~0): tavg_lag1=0, tavg_lag2=0, tavg_lag3=0, tavg_lag4=0, tavg_lag6=0, tavg_lag8=0, prcp_total_lag1=0, prcp_total_lag2=0, prcp_total_lag3=0, prcp_total_lag4=0, prcp_total_lag6=0, prcp_total_lag8=0, sph_lag1=0, sph_lag2=0, sph_lag3=0, sph_lag4=0, sph_lag6=0, sph_lag8=0
+2006-2025 on-season county-weeks: 26,680 (expected 58 x 23 x 20 = 26,680); with all 51 lagged values: 26,680
+Earliest weather week needed: week 6 of the same year, so lags never cross into the previous year.
+On-season weeks with fewer than 7 days of weather: 0
+2026 (weather columns only, cases not read): on-season weeks present 22-39, county-weeks 1044, lag-complete 1044
+Missing values (all rows): tavg=0, sph=0, prcp_total=0, population=0
+S8 drought (usdm_dsci): 2006-2025 on-season county-weeks with all 17 lags: 26,680 of 26,680; range 0-500
+
+== 4. Outcome (cases), 2006-2025 ==
+Processed vs raw CDPH annual totals, max |difference| over 2006-2025: 52
+  Raw rows labelled Week 53 in years with no MMWR week 53: 91 cases (2010:5, 2012:3, 2013:4, 2017:52, 2018:14, 2019:13); these explain all differences: True. They are outside weeks 22-44, so the on-season outcome is unaffected.
+On-season cases 2006-2025: 5,254 of 6,518 (80.6% of all reported cases fall in weeks 22-44); raw CDPH on-season total 5,254 (match: True)
+Share of each season's cases inside weeks 22-44: min 52% (2022), median 84%, max 97%
+  Trend: correlation of share inside weeks 22-44 with year = -0.69; median share 2006-2012: 89%, 2013-2019: 85%, 2020-2025: 71% (cases are dated by week REPORTED; later reporting pushes cases past week 44)
+Cases reported in weeks 45-53 per season: median 46, max 234 (2015)
+Season totals: min 86 (2025), median 221, max 694 (2014); max/min ratio 8.1; coefficient of variation 0.65
+Seasons closest to the median total (for Figure 2): 2006, 2019
+Statewide peak week range: 33-42 (median 39)
+On-season county-weeks with zero cases: 92.2%
+Largest single county-week count: 40
+Counties with zero on-season cases in all 20 seasons: 8 (Mariposa, Lassen, Alpine, Del Norte, San Benito, Plumas, Sierra, Trinity)
+Counties with cases in <=2 of 20 seasons: 17
+11 highest-burden counties (Figure 1): Los Angeles, Orange, Kern, Stanislaus, Riverside, Fresno, Butte, San Bernardino, Sacramento, Tulare, San Joaquin; together 80.5% of on-season cases
+Top 5 counties hold 57.2% of on-season cases
+Variance/mean of weekly counts, counties with >=50 cases: median 2.1, range 1.2-11.6 (1 = Poisson; >1 = overdispersed)
+In leave-one-season-out training sets, counties with zero training cases: 8-10 per fold
+Seasonal timing in the 11 top counties (case-weighted mean week): Los Angeles 39.1, Orange 38.5, Kern 36.2, Stanislaus 36.8, Riverside 38.7, Fresno 36.3, Butte 35.3, San Bernardino 38.8, Sacramento 38.2, Tulare 37.4, San Joaquin 37.5
+Top-11 counties: share of weekly-count variance explained by each county's average seasonal curve (in-sample, descriptive only): 26.3%
+Population carried forward (share of rows) by year, 2006-2025: none
+Statewide population: 36.0M (2006) to 39.4M (2025); smallest county median population 1,114, largest 9,847,674
+
+== 5. Weather predictors, 2006-2025 ==
+tavg        weeks_6_44: median 17.08, 5-95% 5.42..26.97, zeros 0%
+tavg        weeks_22_44: median 20.55, 5-95% 11.82..28.43, zeros 0%
+hum         weeks_6_44: median 6.02, 5-95% 3.18..9.02, zeros 0%
+hum         weeks_22_44: median 6.76, 5-95% 3.65..9.52, zeros 0%
+prcp_total  weeks_6_44: median 0.03, 5-95% 0.00..49.93, zeros 45%
+prcp_total  weeks_22_44: median 0.00, 5-95% 0.00..16.23, zeros 60%
+Share of weather variation (weeks 6-44) that is just county + time of year: tavg 87% (anomaly SD 2.38), hum 65% (anomaly SD 1.07), prcp_total 31% (anomaly SD 18.16)
+Correlation of on-season weather with itself L weeks earlier: tavg: L1=0.81, L2=0.74, L4=0.60, L8=0.28, L16=0.00; hum: L1=0.72, L2=0.59, L4=0.52, L8=0.27, L16=0.11; prcp_total: L1=0.28, L2=0.15, L4=0.08, L8=-0.01, L16=-0.05
+Correlation temperature-humidity: raw 0.61, after removing county seasonal averages 0.18; temperature-precip raw -0.47, anomaly -0.30
+Statewide on-season mean temperature by season: range 19.31-21.75 C (SD 0.70)

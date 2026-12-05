@@ -1,0 +1,5 @@
+"model","season","term","kprime","edf","kindex","pvalue","rule","flag","stage"
+"S2_S",2019,"s(week)",9,6.01200759844883,0.835381187573518,0,"k.check",TRUE,"initial"
+"S2_S",2019,"s(week,county)",290,115.941955176635,0.835381187573518,0,"not applicable",FALSE,"initial"
+"S2_S",2019,"s(week)",19,6.70033650898061,0.83550090163165,0,"k.check",TRUE,"after doubling"
+"S2_S",2019,"s(week,county)",290,115.983513517105,0.83550090163165,0,"not applicable",FALSE,"after doubling"

@@ -1,0 +1,169 @@
+county,lag,r_raw,r_deseason
+Butte,1,0.438,0.275
+Butte,2,0.463,0.327
+Butte,3,0.324,0.224
+Butte,4,0.264,0.225
+Butte,5,0.197,0.202
+Butte,6,0.086,0.126
+Butte,7,0.029,0.101
+Butte,8,-0.021,0.058
+Contra Costa,1,0.156,0.059
+Contra Costa,2,0.115,0.012
+Contra Costa,3,0.07,-0.029
+Contra Costa,4,0.038,-0.048
+Contra Costa,5,0.102,0.056
+Contra Costa,6,0.063,0.004
+Contra Costa,7,0.0,-0.043
+Contra Costa,8,-0.02,-0.069
+Fresno,1,0.335,0.218
+Fresno,2,0.293,0.18
+Fresno,3,0.309,0.222
+Fresno,4,0.234,0.121
+Fresno,5,0.186,0.101
+Fresno,6,0.14,0.075
+Fresno,7,0.087,0.011
+Fresno,8,0.064,0.026
+Glenn,1,0.437,0.365
+Glenn,2,0.394,0.341
+Glenn,3,0.372,0.333
+Glenn,4,0.219,0.188
+Glenn,5,0.113,0.107
+Glenn,6,0.035,0.046
+Glenn,7,0.015,0.039
+Glenn,8,-0.029,0.004
+Kern,1,0.577,0.498
+Kern,2,0.535,0.448
+Kern,3,0.508,0.418
+Kern,4,0.498,0.424
+Kern,5,0.455,0.376
+Kern,6,0.433,0.373
+Kern,7,0.391,0.339
+Kern,8,0.304,0.241
+Kings,1,0.151,0.111
+Kings,2,0.136,0.086
+Kings,3,0.168,0.099
+Kings,4,0.108,0.061
+Kings,5,0.179,0.139
+Kings,6,0.115,0.058
+Kings,7,0.076,0.033
+Kings,8,0.059,0.029
+Los Angeles,1,0.738,0.589
+Los Angeles,2,0.754,0.619
+Los Angeles,3,0.723,0.595
+Los Angeles,4,0.674,0.531
+Los Angeles,5,0.625,0.486
+Los Angeles,6,0.606,0.483
+Los Angeles,7,0.538,0.407
+Los Angeles,8,0.506,0.398
+Madera,1,0.134,0.052
+Madera,2,0.17,0.115
+Madera,3,0.12,0.068
+Madera,4,0.02,-0.023
+Madera,5,0.033,0.01
+Madera,6,0.088,0.039
+Madera,7,0.103,0.049
+Madera,8,-0.004,-0.059
+Merced,1,0.306,0.244
+Merced,2,0.177,0.102
+Merced,3,0.195,0.14
+Merced,4,0.189,0.117
+Merced,5,0.157,0.111
+Merced,6,0.208,0.2
+Merced,7,0.092,0.074
+Merced,8,0.164,0.128
+Orange,1,0.728,0.693
+Orange,2,0.716,0.68
+Orange,3,0.727,0.687
+Orange,4,0.656,0.622
+Orange,5,0.625,0.587
+Orange,6,0.569,0.524
+Orange,7,0.479,0.44
+Orange,8,0.457,0.415
+Placer,1,0.173,0.067
+Placer,2,0.134,0.025
+Placer,3,0.2,0.131
+Placer,4,0.236,0.183
+Placer,5,0.108,0.053
+Placer,6,0.087,0.052
+Placer,7,0.181,0.191
+Placer,8,0.043,0.004
+Riverside,1,0.697,0.62
+Riverside,2,0.686,0.617
+Riverside,3,0.596,0.515
+Riverside,4,0.603,0.554
+Riverside,5,0.515,0.461
+Riverside,6,0.463,0.41
+Riverside,7,0.342,0.278
+Riverside,8,0.369,0.331
+Sacramento,1,0.31,0.228
+Sacramento,2,0.24,0.165
+Sacramento,3,0.347,0.276
+Sacramento,4,0.373,0.332
+Sacramento,5,0.211,0.152
+Sacramento,6,0.213,0.133
+Sacramento,7,0.321,0.282
+Sacramento,8,0.145,0.069
+San Bernardino,1,0.486,0.404
+San Bernardino,2,0.476,0.389
+San Bernardino,3,0.565,0.499
+San Bernardino,4,0.429,0.339
+San Bernardino,5,0.457,0.381
+San Bernardino,6,0.448,0.386
+San Bernardino,7,0.31,0.225
+San Bernardino,8,0.311,0.238
+San Diego,1,0.581,0.544
+San Diego,2,0.501,0.471
+San Diego,3,0.435,0.423
+San Diego,4,0.383,0.363
+San Diego,5,0.358,0.329
+San Diego,6,0.26,0.207
+San Diego,7,0.249,0.202
+San Diego,8,0.214,0.179
+San Joaquin,1,0.192,0.059
+San Joaquin,2,0.1,-0.06
+San Joaquin,3,0.185,0.06
+San Joaquin,4,0.133,-0.011
+San Joaquin,5,0.212,0.094
+San Joaquin,6,0.169,0.077
+San Joaquin,7,0.157,0.082
+San Joaquin,8,0.059,-0.021
+Stanislaus,1,0.372,0.172
+Stanislaus,2,0.397,0.237
+Stanislaus,3,0.279,0.088
+Stanislaus,4,0.274,0.112
+Stanislaus,5,0.258,0.115
+Stanislaus,6,0.21,0.055
+Stanislaus,7,0.174,0.038
+Stanislaus,8,0.161,0.048
+Sutter,1,0.274,0.22
+Sutter,2,0.312,0.269
+Sutter,3,0.27,0.239
+Sutter,4,0.169,0.155
+Sutter,5,0.169,0.159
+Sutter,6,0.213,0.213
+Sutter,7,-0.002,-0.013
+Sutter,8,0.064,0.055
+Tulare,1,0.235,0.119
+Tulare,2,0.205,0.092
+Tulare,3,0.181,0.082
+Tulare,4,0.149,0.063
+Tulare,5,0.14,0.057
+Tulare,6,0.144,0.076
+Tulare,7,0.084,-0.01
+Tulare,8,0.139,0.065
+Yolo,1,0.476,0.414
+Yolo,2,0.408,0.352
+Yolo,3,0.319,0.262
+Yolo,4,0.262,0.205
+Yolo,5,0.183,0.14
+Yolo,6,0.164,0.147
+Yolo,7,0.109,0.092
+Yolo,8,0.039,0.023
+Yuba,1,0.195,0.144
+Yuba,2,0.22,0.191
+Yuba,3,0.124,0.102
+Yuba,4,-0.0,-0.027
+Yuba,5,0.107,0.109
+Yuba,6,0.016,0.002
+Yuba,7,0.088,0.072
+Yuba,8,0.007,-0.012

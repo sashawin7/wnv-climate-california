@@ -1,0 +1,1 @@
+C3: PASS: S7 not triggered

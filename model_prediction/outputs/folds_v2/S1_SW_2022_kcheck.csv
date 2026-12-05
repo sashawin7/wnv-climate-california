@@ -1,0 +1,6 @@
+"model","season","term","kprime","edf","kindex","pvalue","rule","flag","stage"
+"S1_SW",2022,"s(county)",58,45.4491956235438,NA,NA,"not applicable",FALSE,"initial"
+"S1_SW",2022,"s(week)",9,4.83084406565136,0.873201950902872,0.1775,"k.check",FALSE,"initial"
+"S1_SW",2022,"te(Tm,LmT)",24,11.8194969056125,NA,NA,"edf>=0.9k'",FALSE,"initial"
+"S1_SW",2022,"te(Hm,LmH)",24,9.44340961954586,NA,NA,"edf>=0.9k'",FALSE,"initial"
+"S1_SW",2022,"te(Pm,LmP)",24,7.14285966848765,NA,NA,"edf>=0.9k'",FALSE,"initial"

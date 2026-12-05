@@ -1,0 +1,121 @@
+model,season,n_train,n_test,converged,c1_fallback_discrete_false,discrete,n_warnings,warnings,c2_action,k_used,theta,edf_total,n_coef,fit_seconds,fold_seconds,finished_at,training
+S,2006,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.405446156286974,57.0077305425488,78,40.4,56.7,2026-11-13 14:57:47,
+S,2007,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.416982658079935,58.1244357116388,78,36.1,48.4,2026-11-13 15:22:53,
+S,2008,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.401830551393887,57.8439288817463,78,18.9,26.0,2026-11-13 15:38:31,
+S,2009,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.405221206694453,57.9723243740768,78,37.8,50.7,2026-11-13 15:52:47,
+S,2010,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.416244807806101,58.034618687408,78,26.2,36.3,2026-11-13 16:08:12,
+S,2011,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.396114789789556,57.8843178178376,78,1.9,2.6,2026-11-13 16:10:35,
+S,2012,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.386553967739731,57.8853351850048,78,1.9,2.6,2026-11-13 16:11:50,
+S,2013,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.386761895106016,57.6972016988426,78,2.0,2.7,2026-11-13 16:13:08,
+S,2014,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.407053453988122,57.9683318731495,78,1.8,2.6,2026-11-13 16:14:28,
+S,2015,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.418853649139899,57.4525245803941,78,1.7,2.4,2026-11-13 16:15:46,
+S,2016,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.383628957574236,57.7070637582588,78,2.1,2.7,2026-11-13 16:17:10,
+S,2017,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.390651427793631,57.524953438037,78,1.8,2.5,2026-11-13 16:18:39,
+S,2018,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.406453175382455,57.7878083511732,78,2.0,2.6,2026-11-13 16:19:56,
+S,2019,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.404071018449322,57.8267577169265,78,1.8,2.5,2026-11-13 16:21:11,
+S,2020,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.409312691672998,57.9734368568051,78,1.8,2.4,2026-11-13 16:22:29,
+S,2021,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.414542142334184,57.964220074566,78,1.8,2.4,2026-11-13 16:23:46,
+S,2022,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.410157604708774,57.9961946496379,78,2.0,2.7,2026-11-13 16:25:03,
+S,2023,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.395221872188957,57.6286719368951,78,1.8,2.6,2026-11-13 16:26:21,
+S,2024,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.408704281179972,57.9281861667087,78,1.8,2.5,2026-11-13 16:27:37,
+S,2025,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20,0.415695322196893,57.8926491133898,78,2.2,2.9,2026-11-13 16:28:59,
+W,2006,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.433450818994561,77.5651976601767,131,9.6,10.5,2026-11-14 02:12:38,the other 19 seasons
+W,2007,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.445675370560155,76.5190542158839,131,12.6,13.6,2026-11-14 02:14:00,the other 19 seasons
+W,2008,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.448342418680279,79.7415672199403,131,12.6,13.4,2026-11-14 02:15:30,the other 19 seasons
+W,2009,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.433238901296699,78.8145187076822,131,11.9,12.7,2026-11-14 02:16:54,the other 19 seasons
+W,2010,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.444878516653371,79.3743856593314,131,12.1,13.0,2026-11-14 02:18:21,the other 19 seasons
+W,2011,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.429125315259312,79.9519134598354,131,12.9,13.7,2026-11-14 02:19:45,the other 19 seasons
+W,2012,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.418989813422699,77.2950105188131,131,11.8,12.7,2026-11-14 02:21:09,the other 19 seasons
+W,2013,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.416219703733418,76.8213812563682,131,11.9,12.8,2026-11-14 02:22:34,the other 19 seasons
+W,2014,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.436264395904743,79.1202167873866,131,12.0,12.9,2026-11-14 02:23:59,the other 19 seasons
+W,2015,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.444479475124127,78.6799211171857,131,11.9,12.8,2026-11-14 02:25:22,the other 19 seasons
+W,2016,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.41789375677824,78.4506922228855,131,12.1,12.9,2026-11-14 02:26:50,the other 19 seasons
+W,2017,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.43092700620049,78.9763011198929,131,12.0,12.9,2026-11-14 02:28:13,the other 19 seasons
+W,2018,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.439937145935041,78.6595462083738,131,12.1,13.1,2026-11-14 02:29:37,the other 19 seasons
+W,2019,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.445040179132803,80.5247828604347,131,13.0,13.8,2026-11-14 02:31:03,the other 19 seasons
+W,2020,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.442408106524224,78.5630684124335,131,13.9,14.9,2026-11-14 02:32:31,the other 19 seasons
+W,2021,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.44890541120264,78.3931253143906,131,12.1,13.0,2026-11-14 02:33:55,the other 19 seasons
+W,2022,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.451640039527408,78.0173978959245,131,13.2,14.1,2026-11-14 02:35:21,the other 19 seasons
+W,2023,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.428968839205784,80.2890873750391,131,12.2,13.0,2026-11-14 02:36:46,the other 19 seasons
+W,2024,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.441343269133106,78.1908841280456,131,12.0,12.8,2026-11-14 02:38:09,the other 19 seasons
+W,2025,25346,1334,True,False,True,0,,none,county=-;T=5;H=5;P=5,0.453572002710711,77.4648210981353,131,12.1,12.9,2026-11-14 02:39:33,the other 19 seasons
+SW,2006,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.446426903678642,80.6959362900834,150,20.7,22.0,2026-11-14 02:13:00,the other 19 seasons
+SW,2007,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.45893252544748,79.2021435864282,150,27.1,28.7,2026-11-14 02:14:29,the other 19 seasons
+SW,2008,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.454883880142064,84.5270831625382,150,25.3,26.9,2026-11-14 02:15:57,the other 19 seasons
+SW,2009,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.444357194454799,81.3565431049009,150,25.1,26.6,2026-11-14 02:17:21,the other 19 seasons
+SW,2010,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.45826089881226,83.3008872325657,150,24.2,25.7,2026-11-14 02:18:47,the other 19 seasons
+SW,2011,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.442014908639648,83.0011740985174,150,24.3,25.9,2026-11-14 02:20:11,the other 19 seasons
+SW,2012,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.429119678184668,81.0371243250914,150,25.9,27.3,2026-11-14 02:21:36,the other 19 seasons
+SW,2013,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.426354035247372,80.7448157207452,150,24.1,25.5,2026-11-14 02:23:00,the other 19 seasons
+SW,2014,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.447115805945821,82.1682504344817,150,24.4,25.9,2026-11-14 02:24:25,the other 19 seasons
+SW,2015,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.460441484864189,81.2608180772934,150,25.7,27.2,2026-11-14 02:25:49,the other 19 seasons
+SW,2016,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.426946758939997,81.1938942223691,150,23.9,25.6,2026-11-14 02:27:16,the other 19 seasons
+SW,2017,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.440869130848192,82.9812679860786,150,24.3,25.8,2026-11-14 02:28:39,the other 19 seasons
+SW,2018,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.450991769116745,82.3336803745647,150,24.9,26.4,2026-11-14 02:30:04,the other 19 seasons
+SW,2019,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.454473625786909,82.3981806444233,150,24.4,25.9,2026-11-14 02:31:29,the other 19 seasons
+SW,2020,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.452345839594288,81.6843016994839,150,24.7,26.2,2026-11-14 02:32:57,the other 19 seasons
+SW,2021,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.459370704335082,81.0947721105495,150,25.2,26.7,2026-11-14 02:34:22,the other 19 seasons
+SW,2022,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.459640590996765,80.8381179314874,150,25.4,27.0,2026-11-14 02:35:48,the other 19 seasons
+SW,2023,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.439665621015674,83.772472869507,150,24.5,26.0,2026-11-14 02:37:12,the other 19 seasons
+SW,2024,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.450384904547111,80.895853018128,150,24.5,26.0,2026-11-14 02:38:35,the other 19 seasons
+SW,2025,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5;P=5,0.464881648135539,81.903245499167,150,24.3,25.8,2026-11-14 02:39:59,the other 19 seasons
+SW_noT,2006,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.428786050623775,73.7927022393307,126,13.4,15.2,2026-11-14 02:13:16,the other 19 seasons
+SW_noT,2007,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.441575751776052,73.5955735593192,126,14.3,15.5,2026-11-14 02:14:45,the other 19 seasons
+SW_noT,2008,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.434631385596536,78.4253819504723,126,13.6,14.8,2026-11-14 02:16:12,the other 19 seasons
+SW_noT,2009,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.426514405328472,75.5480992483612,126,14.3,15.5,2026-11-14 02:17:36,the other 19 seasons
+SW_noT,2010,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.440901031728363,76.8614443242025,126,13.3,14.5,2026-11-14 02:19:01,the other 19 seasons
+SW_noT,2011,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.426948361348751,76.9318541982124,126,14.0,15.3,2026-11-14 02:20:26,the other 19 seasons
+SW_noT,2012,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.410603466983646,75.5435940348712,126,12.4,13.6,2026-11-14 02:21:50,the other 19 seasons
+SW_noT,2013,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.410349189394929,75.8419169712012,126,13.8,15.6,2026-11-14 02:23:15,the other 19 seasons
+SW_noT,2014,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.432233535350361,76.9261471329212,126,13.2,14.4,2026-11-14 02:24:39,the other 19 seasons
+SW_noT,2015,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.446288740796521,74.8931097788672,126,15.7,16.9,2026-11-14 02:26:06,the other 19 seasons
+SW_noT,2016,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.411867913850746,77.682088095016,126,13.3,14.5,2026-11-14 02:27:30,the other 19 seasons
+SW_noT,2017,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.422036577744907,77.8436821002597,126,14.3,15.5,2026-11-14 02:28:54,the other 19 seasons
+SW_noT,2018,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.434756198449211,76.9147285416158,126,13.3,14.4,2026-11-14 02:30:18,the other 19 seasons
+SW_noT,2019,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.435170549277872,77.1142594307099,126,13.4,14.6,2026-11-14 02:31:44,the other 19 seasons
+SW_noT,2020,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.435569753832482,76.9055276504435,126,13.4,14.7,2026-11-14 02:33:12,the other 19 seasons
+SW_noT,2021,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.439680091627693,76.2700345984336,126,13.5,14.9,2026-11-14 02:34:37,the other 19 seasons
+SW_noT,2022,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.4408260038461,75.5968830412999,126,13.4,14.6,2026-11-14 02:36:03,the other 19 seasons
+SW_noT,2023,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.423118468735337,78.5777507456047,126,13.3,14.5,2026-11-14 02:37:26,the other 19 seasons
+SW_noT,2024,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.434472873779199,75.9315568696381,126,13.3,14.6,2026-11-14 02:38:50,the other 19 seasons
+SW_noT,2025,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;H=5;P=5,0.442220702519245,76.0048074023148,126,13.3,14.6,2026-11-14 02:40:13,the other 19 seasons
+SW_noH,2006,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.434286635201269,70.6534066267242,126,14.4,15.6,2026-11-14 02:13:32,the other 19 seasons
+SW_noH,2007,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.45155611390108,71.3692481007873,126,13.9,15.1,2026-11-14 02:15:00,the other 19 seasons
+SW_noH,2008,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.438783823240017,72.2088386563841,126,13.2,14.4,2026-11-14 02:16:26,the other 19 seasons
+SW_noH,2009,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.43574766954917,72.350478203419,126,13.3,14.5,2026-11-14 02:17:51,the other 19 seasons
+SW_noH,2010,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.447560409286301,73.0274212439716,126,13.3,14.5,2026-11-14 02:19:16,the other 19 seasons
+SW_noH,2011,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.428771562933953,73.0858669978375,126,13.3,14.5,2026-11-14 02:20:41,the other 19 seasons
+SW_noH,2012,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.416660611035604,71.6640003317183,126,14.4,15.5,2026-11-14 02:22:06,the other 19 seasons
+SW_noH,2013,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.415601337292836,72.1261409627467,126,13.9,15.2,2026-11-14 02:23:31,the other 19 seasons
+SW_noH,2014,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.437772028898826,72.6983489935779,126,13.2,14.4,2026-11-14 02:24:54,the other 19 seasons
+SW_noH,2015,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.444799549607592,71.3805326241227,126,13.5,15.0,2026-11-14 02:26:21,the other 19 seasons
+SW_noH,2016,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.414233762564582,71.449545110844,126,13.3,14.5,2026-11-14 02:27:45,the other 19 seasons
+SW_noH,2017,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.427160180572996,72.520318328416,126,13.3,14.5,2026-11-14 02:29:09,the other 19 seasons
+SW_noH,2018,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.437942908734637,71.7160310349864,126,13.7,14.9,2026-11-14 02:30:33,the other 19 seasons
+SW_noH,2019,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.438659080821828,73.2728561243912,126,14.6,15.8,2026-11-14 02:32:00,the other 19 seasons
+SW_noH,2020,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.441969818617952,71.4401659843117,126,13.0,14.3,2026-11-14 02:33:27,the other 19 seasons
+SW_noH,2021,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.448322617421182,71.7562693261667,126,13.5,14.7,2026-11-14 02:34:52,the other 19 seasons
+SW_noH,2022,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.445119098454126,71.6690657413601,126,13.5,14.8,2026-11-14 02:36:17,the other 19 seasons
+SW_noH,2023,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.428167455800465,72.1512121765768,126,13.3,14.5,2026-11-14 02:37:41,the other 19 seasons
+SW_noH,2024,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.440192543366629,71.327236850397,126,13.2,14.5,2026-11-14 02:39:05,the other 19 seasons
+SW_noH,2025,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;P=5,0.453226058276187,72.7561792052104,126,13.3,14.5,2026-11-14 02:40:28,the other 19 seasons
+SW_noP,2006,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.439501029924003,73.9257172268619,126,13.4,14.7,2026-11-14 02:13:47,the other 19 seasons
+SW_noP,2007,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.450741758705881,73.9756638371466,126,14.4,15.8,2026-11-14 02:15:16,the other 19 seasons
+SW_noP,2008,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.446039903441508,76.9835576342959,126,13.2,14.4,2026-11-14 02:16:41,the other 19 seasons
+SW_noP,2009,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.438098188952993,75.8039251834526,126,14.7,16.5,2026-11-14 02:18:08,the other 19 seasons
+SW_noP,2010,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.450771326826843,76.5552837642092,126,13.4,14.7,2026-11-14 02:19:31,the other 19 seasons
+SW_noP,2011,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.432550432818352,77.0237556191164,126,13.3,14.6,2026-11-14 02:20:56,the other 19 seasons
+SW_noP,2012,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.421303883064086,74.5582669706315,126,13.8,15.1,2026-11-14 02:22:21,the other 19 seasons
+SW_noP,2013,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.419625447089309,74.8267511532104,126,13.4,14.8,2026-11-14 02:23:46,the other 19 seasons
+SW_noP,2014,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.438158119529272,75.9115106730189,126,13.3,14.7,2026-11-14 02:25:09,the other 19 seasons
+SW_noP,2015,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.45206500364278,75.8694013217365,126,13.6,15.0,2026-11-14 02:26:37,the other 19 seasons
+SW_noP,2016,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.419836338198257,75.3701211823591,126,13.3,14.6,2026-11-14 02:28:00,the other 19 seasons
+SW_noP,2017,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.429429563466552,75.5512419599209,126,13.5,14.8,2026-11-14 02:29:24,the other 19 seasons
+SW_noP,2018,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.443242559464081,75.3776088689297,126,14.3,15.6,2026-11-14 02:30:49,the other 19 seasons
+SW_noP,2019,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.444755233172598,76.1688055503953,126,14.5,15.7,2026-11-14 02:32:16,the other 19 seasons
+SW_noP,2020,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.443648762180912,75.5334963862279,126,13.7,15.0,2026-11-14 02:33:42,the other 19 seasons
+SW_noP,2021,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.452562939461805,75.615095190469,126,13.2,14.5,2026-11-14 02:35:06,the other 19 seasons
+SW_noP,2022,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.45125538350324,75.3642675216773,126,13.4,14.8,2026-11-14 02:36:32,the other 19 seasons
+SW_noP,2023,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.429844188010159,76.5476178104836,126,13.5,14.8,2026-11-14 02:37:56,the other 19 seasons
+SW_noP,2024,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.442787897754177,74.9378613155373,126,13.3,14.7,2026-11-14 02:39:20,the other 19 seasons
+SW_noP,2025,25346,1334,True,False,True,0,,doubled: s(week) | still flagged after doubling: s(week),county=-;week=20;T=5;H=5,0.455738726379315,75.3798409030818,126,14.4,15.7,2026-11-14 02:40:44,the other 19 seasons

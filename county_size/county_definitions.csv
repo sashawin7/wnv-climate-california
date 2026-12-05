@@ -1,0 +1,59 @@
+county,mean_population,min_population,max_population,person_years,total_cases,size_group,region,pooled_incidence_per100k_yr,crosses_cutoff
+Los Angeles,9883887.5000,9694934,10094865,197677750,1905,Large,Southern California,0.9637,False
+San Diego,3207633.1500,2947289,3332483,64152663,143,Large,Southern California,0.2229,False
+Orange,3098981.1000,2931629,3186167,61979622,625,Large,Southern California,1.0084,False
+Riverside,2331129.0000,2012370,2544916,46622580,392,Large,Southern California,0.8408,False
+San Bernardino,2114645.9000,1974140,2224091,42292918,283,Large,Southern California,0.6691,False
+Santa Clara,1856967.6000,1691159,1932251,37139352,46,Large,Other California,0.1239,False
+Alameda,1590242.2500,1444484,1680489,31804845,9,Large,Other California,0.0283,False
+Sacramento,1499967.0000,1369563,1618460,29999340,249,Large,Central Valley,0.8300,False
+Contra Costa,1108577.3000,1000834,1170070,22171546,76,Large,Other California,0.3428,False
+Fresno,969599.6500,883862,1035456,19391993,349,Large,Central Valley,1.7997,False
+Kern,872790.8000,784511,927068,17455816,484,Large,Central Valley,2.7727,False
+Ventura,831743.0000,798183,848264,16634860,33,Large,Southern California,0.1984,False
+San Francisco,831013.1500,768650,879676,16620263,4,Large,Other California,0.0241,False
+San Mateo,739231.2500,690176,768658,14784625,5,Large,Other California,0.0338,False
+San Joaquin,734870.9500,662812,823815,14697419,167,Large,Central Valley,1.1363,False
+Stanislaus,533998.5000,504651,557719,10679970,353,Large,Central Valley,3.3053,False
+Sonoma,487278.2500,465188,502445,9745565,3,Large,Other California,0.0308,False
+Tulare,456818.7000,414921,485146,9136374,213,Large,Central Valley,2.3313,False
+Santa Barbara,434463.2500,408085,448325,8689265,5,Large,Other California,0.0575,False
+Solano,433160.0000,408243,455376,8663200,36,Large,Other California,0.4156,False
+Monterey,425823.8500,401831,440493,8516477,7,Large,Other California,0.0822,False
+Placer,380077.0000,321934,442081,7601540,81,Large,Central Valley,1.0656,False
+San Luis Obispo,276442.3000,260498,283250,5528846,7,Large,Other California,0.1266,False
+Merced,270284.2000,245338,297260,5405684,81,Large,Central Valley,1.4984,True
+Santa Cruz,265365.1500,251616,274865,5307303,2,Large,Other California,0.0377,False
+Marin,255835.8500,244580,261337,5116717,4,Large,Other California,0.0782,True
+Butte,217833.1000,206353,230330,4356662,262,Small,Central Valley,6.0138,False
+Yolo,210649.6000,189615,224410,4212992,161,Small,Central Valley,3.8215,False
+El Dorado,185974.5000,176773,193631,3719490,12,Small,Other California,0.3226,False
+Shasta,179114.3500,176166,182323,3582287,37,Small,Central Valley,1.0329,False
+Imperial,176499.7500,160505,182771,3529995,14,Small,Southern California,0.3966,False
+Madera,154746.6000,143622,167927,3094932,57,Small,Central Valley,1.8417,False
+Kings,151491.3500,147712,154327,3029827,79,Small,Central Valley,2.6074,False
+Napa,136588.5500,131440,140778,2731771,4,Small,Other California,0.1464,False
+Humboldt,134467.0500,131647,136710,2689341,1,Small,Other California,0.0372,False
+Nevada,99742.5000,97549,103496,1994850,6,Small,Other California,0.3008,False
+Sutter,95949.5000,91112,99463,1918990,70,Small,Central Valley,3.6478,False
+Mendocino,88100.8500,86932,91348,1762017,5,Small,Other California,0.2838,False
+Yuba,77020.0000,69272,88691,1540400,62,Small,Central Valley,4.0249,False
+Lake,65396.6500,63811,68698,1307933,16,Small,Other California,1.2233,False
+Tehama,63781.3000,61587,65760,1275626,42,Small,Central Valley,3.2925,False
+San Benito,60436.6500,54072,70082,1208733,0,Small,Other California,0.0000,False
+Tuolumne,54649.5500,53160,56680,1092991,3,Small,Other California,0.2745,False
+Calaveras,45743.7500,44658,46605,914875,3,Small,Other California,0.3279,False
+Siskiyou,43784.7000,42013,44941,875694,3,Small,Other California,0.3426,False
+Amador,39022.1500,36624,41974,780443,4,Small,Other California,0.5125,False
+Lassen,32064.2500,28117,35615,641285,0,Small,Other California,0.0000,False
+Glenn,28076.6500,27652,28889,561533,86,Small,Central Valley,15.3152,False
+Del Norte,27668.8500,26410,28599,553377,0,Small,Other California,0.0000,False
+Colusa,21475.5500,20890,22052,429511,22,Small,Central Valley,5.1221,False
+Plumas,19390.6000,18435,20762,387812,0,Small,Other California,0.0000,False
+Inyo,18329.1500,17819,18989,366583,4,Small,Other California,1.0912,False
+Mariposa,17621.7500,16918,18412,352435,0,Small,Other California,0.0000,False
+Trinity,14044.9500,12337,16110,280899,0,Small,Other California,0.0000,False
+Mono,13787.3500,12505,14450,275747,1,Small,Other California,0.3627,False
+Modoc,9055.6000,8426,9698,181112,2,Small,Other California,1.1043,False
+Sierra,3136.6500,2956,3424,62733,0,Small,Other California,0.0000,False
+Alpine,1136.4000,1043,1276,22728,0,Small,Other California,0.0000,False

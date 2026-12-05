@@ -1,0 +1,120 @@
+Stage 2 results log (written by src/stage2_summarize.py)
+==============================================================================
+
+== Integrity ==
+Folds loaded: 120 (6 models x 20 seasons); rows per fold: 1334-1334
+Log score recomputed with scipy: max abs difference from R = 1.95e-13
+
+== C1 (convergence) and C2 (basis size) across the 120 fold fits ==
+Converged: 120/120; refits with discrete = FALSE (C1 fallback): 0; fits with warnings: 0
+Fits where C2 flagged a term and its basis size was doubled: 100/120
+  S: 20 folds; terms doubled: s(week); still flagged after doubling: 20
+  SW: 20 folds; terms doubled: s(week); still flagged after doubling: 19
+  SW_noH: 20 folds; terms doubled: s(week); still flagged after doubling: 20
+  SW_noP: 20 folds; terms doubled: s(week); still flagged after doubling: 20
+  SW_noT: 20 folds; terms doubled: s(week); still flagged after doubling: 20
+Fit time per fold (s): median 13, max 412; total fold time 92 min
+
+== Main score: log score (higher = better), mean over 20 held-out seasons ==
+  S                            -0.2914
+  W                            -0.2986
+  SW                           -0.2949
+  SW without temperature       -0.2934
+  SW without humidity          -0.2917
+  SW without precipitation     -0.2934
+
+== Decision rules (STAGE1_PROPOSAL.md section 5.2) ==
+R1 (weather adds skill beyond the season): SW vs S: mean gain -0.0035 [95.0% bootstrap -0.0065, -0.0007]; t-interval [-0.0067, -0.0003], p = 0.0336; won 6/20 seasons
+   -> R1 DOES NOT PASS: weather did not reliably add skill beyond the seasonal baseline. (exp(gain) = 0.997)
+R2 (temperature adds skill on top of the other two): SW vs SW without temperature: mean gain -0.0015 [98.3% bootstrap -0.0044, +0.0016]; t-interval [-0.0049, +0.0019], p = 0.268; won 7/20 seasons
+   -> DOES NOT PASS
+R2 (humidity adds skill on top of the other two): SW vs SW without humidity: mean gain -0.0032 [98.3% bootstrap -0.0070, +0.0003]; t-interval [-0.0073, +0.0009], p = 0.054; won 9/20 seasons
+   -> DOES NOT PASS
+R2 (precipitation adds skill on top of the other two): SW vs SW without precipitation: mean gain -0.0015 [98.3% bootstrap -0.0047, +0.0010]; t-interval [-0.0048, +0.0017], p = 0.236; won 11/20 seasons
+   -> DOES NOT PASS
+R3 (weather alone vs the seasonal baseline, no pass/fail): W vs S: mean gain -0.0072 [95.0% bootstrap -0.0112, -0.0034]; t-interval [-0.0114, -0.0030], p = 0.002; won 4/20 seasons
+R2 ranking by gain: temperature (-0.0015) > precipitation (-0.0015) > humidity (-0.0032)
+R4: the final model is SW (fixed in advance; not re-chosen).
+
+Log-score gain of each model over S (95% bootstrap), for reference:
+  W vs S: mean gain -0.0072 [95.0% bootstrap -0.0112, -0.0034]; t-interval [-0.0114, -0.0030], p = 0.002; won 4/20 seasons
+  SW vs S: mean gain -0.0035 [95.0% bootstrap -0.0065, -0.0007]; t-interval [-0.0067, -0.0003], p = 0.0336; won 6/20 seasons
+  SW without temperature vs S: mean gain -0.0020 [95.0% bootstrap -0.0040, -0.0000]; t-interval [-0.0042, +0.0002], p = 0.0715; won 7/20 seasons
+  SW without humidity vs S: mean gain -0.0003 [95.0% bootstrap -0.0024, +0.0018]; t-interval [-0.0026, +0.0019], p = 0.771; won 12/20 seasons
+  SW without precipitation vs S: mean gain -0.0020 [95.0% bootstrap -0.0039, -0.0001]; t-interval [-0.0041, +0.0001], p = 0.0608; won 6/20 seasons
+
+== Secondary scores (reported, not used for decisions) ==
+ model  logscore  crps  crps_skill_vs_S  crps_seasons_better_than_S  statewide_weekly_MAE  statewide_cov50  statewide_cov90  countyweek_cov90  season_total_pearson  season_total_spearman  season_total_cov90  peak_week_abs_error_mean  peak_week_abs_error_median
+     S    -0.291 0.154            0.000                         NaN                 7.565            0.480            0.791             0.984                -0.750                 -0.770               0.150                     2.450                       3.000
+     W    -0.299 0.155           -0.010                       8.000                 8.161            0.530            0.846             0.982                -0.237                 -0.266               0.500                     2.050                       2.000
+    SW    -0.295 0.155           -0.009                       9.000                 7.767            0.543            0.885             0.982                -0.338                 -0.308               0.650                     2.250                       2.000
+SW_noT    -0.293 0.155           -0.009                       9.000                 7.591            0.487            0.791             0.984                -0.325                 -0.335               0.150                     2.600                       2.500
+SW_noH    -0.292 0.154            0.002                      10.000                 7.564            0.487            0.800             0.984                -0.231                 -0.286               0.050                     2.350                       2.500
+SW_noP    -0.293 0.154           -0.002                      11.000                 7.695            0.491            0.778             0.983                -0.285                 -0.341               0.100                     2.650                       3.000
+
+== C3: does the count distribution fit, especially zeros? ==
+  SW fitted to all 20 seasons: zeros observed 92.23% vs expected 92.27% (difference -0.04 pp; rule: > 2 pp) -> pass; rootogram rule -> pass
+     grouped counts (observed / expected): 0: 24606 / 24617.1; 1: 1138 / 1175.6; 2: 421 / 370.1; 3-5: 342 / 337.2; 6-10: 101 / 120.4; >10: 72 / 57.6
+  held-out SW (20 folds pooled): zeros observed 92.23% vs expected 92.37% (difference -0.15 pp; rule: > 2 pp) -> pass; rootogram rule -> pass
+     grouped counts (observed / expected): 0: 24606 / 24645.6; 1: 1138 / 1172.3; 2: 421 / 363.6; 3-5: 342 / 327.3; 6-10: 101 / 115.3; >10: 72 / 54.1
+  C3 overall: PASS: S7 not triggered
+
+== C4: honest uncertainty (90% intervals should cover 85-95%) ==
+  S                            county-week 90%: 98.4% (OUTSIDE 85-95); statewide-week 90%: 79.1% (OUTSIDE 85-95); statewide 50%: 48.0%
+  W                            county-week 90%: 98.2% (OUTSIDE 85-95); statewide-week 90%: 84.6% (OUTSIDE 85-95); statewide 50%: 53.0%
+  SW                           county-week 90%: 98.2% (OUTSIDE 85-95); statewide-week 90%: 88.5% (ok); statewide 50%: 54.3%
+  SW without temperature       county-week 90%: 98.4% (OUTSIDE 85-95); statewide-week 90%: 79.1% (OUTSIDE 85-95); statewide 50%: 48.7%
+  SW without humidity          county-week 90%: 98.4% (OUTSIDE 85-95); statewide-week 90%: 80.0% (OUTSIDE 85-95); statewide 50%: 48.7%
+  SW without precipitation     county-week 90%: 98.3% (OUTSIDE 85-95); statewide-week 90%: 77.8% (OUTSIDE 85-95); statewide 50%: 49.1%
+  PIT histogram densities (bins 0-0.1 ... 0.9-1):
+    S: 1.00 1.00 1.00 1.00 1.00 1.01 1.01 1.00 0.99 0.99
+    SW: 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 0.99 1.02
+
+== C5: leftover week-to-week correlation (SW, all 20 seasons, 11 counties) ==
+  pooled: lag 1: 0.166; lag 2: 0.162; lag 3: 0.158; lag 4: 0.156
+  lag-1 <= 0.2 -> Figure 4 season-block bootstrap is not triggered (Stage 3); Figure 4 intervals labelled 'approximate' either way
+  lag 1 by county: Los Angeles 0.27; Orange 0.33; Kern 0.30; Stanislaus 0.03; Riverside 0.27; Fresno 0.06; Butte 0.10; San Bernardino 0.17; Sacramento 0.10; Tulare 0.10; San Joaquin 0.04
+
+== C6: season / weather overlap (concurvity, 'estimate' decides, D9) ==
+  worst    te(Tm,Lm): weather explained by season 0.894; season explained by weather 0.894
+  worst    te(Hm,Lm): weather explained by season 0.689; season explained by weather 0.689
+  worst    te(Pm,Lm): weather explained by season 0.650; season explained by weather 0.650
+  observed te(Tm,Lm): weather explained by season 0.542; season explained by weather 0.674
+  observed te(Hm,Lm): weather explained by season 0.294; season explained by weather 0.407
+  observed te(Pm,Lm): weather explained by season 0.033; season explained by weather 0.546
+  estimate te(Tm,Lm): weather explained by season 0.220; season explained by weather 0.150 -> not flagged
+  estimate te(Hm,Lm): weather explained by season 0.109; season explained by weather 0.084 -> not flagged
+  estimate te(Pm,Lm): weather explained by season 0.124; season explained by weather 0.079 -> not flagged
+
+  full_fit_info.csv:
+model   seasons     n  converged  c1_fallback_discrete_false  n_warnings  warnings                                                c2_action    theta  edf_total  fit_seconds
+   SW 2006-2025 26680       True                       False           0       NaN doubled: s(week) | still flagged after doubling: s(week) 0.426874  83.248901         19.6
+
+  full_fit_kcheck.csv:
+     term  kprime       edf   kindex  pvalue           rule  flag          stage
+s(county)      58 48.366220      NaN     NaN not applicable False        initial
+  s(week)       9  5.215957 0.862225  0.0225        k.check  True        initial
+te(Tm,Lm)      24 11.773262      NaN     NaN     edf>=0.9k' False        initial
+te(Hm,Lm)      23  9.245226      NaN     NaN     edf>=0.9k' False        initial
+te(Pm,Lm)      23  7.066889      NaN     NaN     edf>=0.9k' False        initial
+s(county)      58 48.441005      NaN     NaN not applicable False after doubling
+  s(week)      19  5.644972 0.860414  0.0225        k.check  True after doubling
+te(Tm,Lm)      24 11.825952      NaN     NaN     edf>=0.9k' False after doubling
+te(Hm,Lm)      23  9.252660      NaN     NaN     edf>=0.9k' False after doubling
+te(Pm,Lm)      23  7.084311      NaN     NaN     edf>=0.9k' False after doubling
+
+== C7: drift over time (season observed / predicted, held-out) ==
+  S: Spearman rho(ratio, year) = -0.38 (p = 0.101); log-ratio slope -0.047 per year (x0.954/yr)
+  SW: Spearman rho(ratio, year) = -0.45 (p = 0.048); log-ratio slope -0.057 per year (x0.945/yr)
+
+== S2 sensitivity: county-specific seasonal timing ==
+  S2: SW with county-specific timing vs S2: S with county-specific timing: mean gain -0.0037 [95.0% bootstrap -0.0062, -0.0014]; t-interval [-0.0063, -0.0012], p = 0.00664; won 7/20 seasons
+  -> under S2, weather did not reliably add skill (same rule as R1; sensitivity only, does not change R1)
+  S2 fits: converged 40/40; C1 fallbacks 0; C2 doublings 39; total fold time 14 min
+  mean log score S2: S with county-specific timing: -0.2891
+  mean log score S2: SW with county-specific timing: -0.2928
+  (context) S2: S with county-specific timing vs S: mean gain +0.0023 [95.0% bootstrap -0.0004, +0.0051]; t-interval [-0.0006, +0.0052], p = 0.119; won 17/20 seasons
+  (context) S2: SW with county-specific timing vs SW: mean gain +0.0021 [95.0% bootstrap -0.0004, +0.0049]; t-interval [-0.0008, +0.0049], p = 0.149; won 11/20 seasons
+
+== S7 sensitivity: zero-inflated Poisson (run only if C3 fails) ==
+  S7 folds complete: 0/120 (not summarized)

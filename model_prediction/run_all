@@ -1,0 +1,151 @@
+#!/usr/bin/env bash
+# One entry point that rebuilds everything in model_prediction/ from the processed CSV
+# (ANALYSIS_PLAN.md Section 9). Run from anywhere:  bash model_prediction/run_all
+#
+# Options (environment variables):
+#   STAGES="1 2 3 v2"  which stages to run (default: all). "v2" = the corrected run of every
+#                      weather model with a separate lag-matrix copy per te() term
+#                      (DEVIATIONS.md D21); its results are the main results. The original
+#                      Stage 2/3 outputs are kept and compared with it
+#   SKIP_TIMED_FIT=1   Stage 1: skip the D2 timed test fit
+#   S2_APPROVED=1      Stage 2: run S2 even if its timing guard projects over 2 hours
+#                      (only with the plan author's approval; DEVIATIONS.md D4)
+#   S7_APPROVED=1      Stage 2: go ahead with S7 when C3 has failed. Without it, run_all
+#                      stops after the first summary so the plan author can review C3 and
+#                      the projected S7 run time first (plan author's instruction, D13)
+#
+# Stage 2 and Stage 3 fits are resumable: finished model x season files are skipped, so
+# re-running after an interruption continues where it stopped. To refit from scratch, empty
+# outputs/folds/ (Stage 2 and the Stage 3 S1/S3/S8 folds), outputs/stage3/final2026/ and
+# outputs/stage3/repro_folds/ first. A Stage 3 fit that fails check C1 is recorded in a
+# *_FAILED.txt file and skipped, not retried (DEVIATIONS.md D17); delete that file to retry.
+#
+# Tool caches are kept inside model_prediction/.cache/ so nothing is written to system temp
+# folders or the user's home directory: R's session temp dir (TMPDIR) and matplotlib's font
+# cache (MPLCONFIGDIR).
+set -euo pipefail
+
+MP="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$MP"
+PY="${PY:-$MP/../.venv/Scripts/python.exe}"          # project .venv, used read-only
+[ -x "$PY" ] || PY="$MP/../.venv/bin/python"
+RSCRIPT="${RSCRIPT:-Rscript}"
+command -v "$RSCRIPT" >/dev/null 2>&1 || RSCRIPT="/c/Program Files/R/R-4.6.0/bin/Rscript"
+STAGES="${STAGES:-1 2 3 v2}"
+want() { case " $STAGES " in *" $1 "*) return 0 ;; *) return 1 ;; esac; }
+
+mkdir -p .cache/rtmp .cache/mpl outputs/environment outputs/stage2 outputs/stage3 outputs/folds outputs/figures \
+         outputs/folds_v2 outputs/stage2_v2 outputs/stage3_v2 outputs/figures_v2
+export TMPDIR="$MP/.cache/rtmp" MPLCONFIGDIR="$MP/.cache/mpl" PYTHONDONTWRITEBYTECODE=1
+
+# ---- environment record (files are replaced only if their content changed)
+record() {  # record <file> <command...>
+  local f="$1"; shift
+  "$@" > "$f.partial" 2>&1
+  if [ -f "$f" ] && cmp -s "$f" "$f.partial"; then rm "$f.partial"; else mv "$f.partial" "$f"; fi
+}
+record outputs/environment/python_packages.txt "$PY" -m pip freeze --disable-pip-version-check
+record outputs/environment/python_version.txt "$PY" --version
+"$RSCRIPT" --vanilla -e 'suppressPackageStartupMessages(library(mgcv)); writeLines(capture.output(sessionInfo()), "outputs/environment/R_sessionInfo.txt.partial")'
+if cmp -s outputs/environment/R_sessionInfo.txt outputs/environment/R_sessionInfo.txt.partial; then
+  rm outputs/environment/R_sessionInfo.txt.partial
+else
+  mv outputs/environment/R_sessionInfo.txt.partial outputs/environment/R_sessionInfo.txt
+fi
+
+# ---- Stage 1
+if want 1; then
+  "$PY" src/stage1_data_review.py
+  if [ "${SKIP_TIMED_FIT:-0}" != "1" ]; then
+    # DEVIATIONS.md D2 (time and convergence only). The D1 script, src/stage1_timed_fit.R
+    # (gam, county-specific curves), is kept as a record but not run: it did not finish in
+    # 32 minutes.
+    "$RSCRIPT" --vanilla src/stage1_timed_fit_bam.R
+  fi
+  "$PY" src/write_manifest.py stage1
+fi
+
+# ---- Stage 2 (STAGE1_PROPOSAL.md, approved 2026-11-13; DEVIATIONS.md D3-D12)
+if want 2; then
+  # 1. six Section 5 models x 20 leave-one-season-out folds (checks C1, C2 inside each fold)
+  "$RSCRIPT" --vanilla src/stage2_fit_folds.R main
+  # 2. SW on all 20 seasons: checks C3 (in-sample part), C5, C6
+  "$RSCRIPT" --vanilla src/stage2_full_fit_checks.R
+  # 3. scores, bootstrap, rules R1-R3, checks C3 (held-out part), C4, C7
+  "$PY" src/stage2_summarize.py
+  #    stop here if C3 failed and S7 has not been approved yet (D13)
+  if grep -q "^C3: FAIL" outputs/stage2/c3_decision.txt && [ "${S7_APPROVED:-0}" != "1" ]; then
+    echo "C3 failed: stopping before S7 for the plan author's review (set S7_APPROVED=1 to go on)." >&2
+    exit 6
+  fi
+  # 4. S2 run-time guard: time the first S2 fold
+  "$RSCRIPT" --vanilla src/stage2_fit_folds.R s2time
+  # 5. S7 (zero-inflated Poisson) only if C3 failed
+  #    (the job checks outputs/stage2/c3_decision.txt itself and does nothing if C3 passed)
+  "$RSCRIPT" --vanilla src/stage2_fit_folds.R s7
+  # 6. S2: the remaining folds, only if projected <= 2 hours (or S2_APPROVED=1)
+  if grep -q "^decision: OK" outputs/stage2/s2_timing.txt || [ "${S2_APPROVED:-0}" = "1" ]; then
+    "$RSCRIPT" --vanilla src/stage2_fit_folds.R s2
+  else
+    echo "S2 timing guard: projection over 2 hours; S2 not run (set S2_APPROVED=1 once approved)." >&2
+  fi
+  # 7. summarize again (now including S2 and S7), then the manifest
+  "$PY" src/stage2_summarize.py
+  "$PY" src/write_manifest.py stage2
+fi
+
+# ---- Stage 3 (STAGE1_PROPOSAL.md; DEVIATIONS.md D16-D20)
+if want 3; then
+  # 1. Figure 1 data (no model fits), then Figures 1-3 (Figures 2-3 from saved Stage 2 outputs)
+  "$PY" src/stage3_fig1_data.py
+  "$PY" src/stage3_figures_1to3.py
+  # 2. model fits, one at a time: 2026 final test (six models on 2006-2025; also the Figure 4
+  #    curves from SW), S1 forward-in-time, S3 anomalies, S8 drought, reproducibility check
+  "$RSCRIPT" --vanilla src/stage3_fit.R all
+  #    software check on simulated data only (DEVIATIONS.md D20); feeds no result
+  "$RSCRIPT" --vanilla src/stage3_shared_lag_check.R
+  # 3. sensitivity rules (S5, S6, S1, S3, S8), 2026 scores, reproducibility comparison
+  "$PY" src/stage3_summarize.py
+  # 4. Figure 4 and the 2026 chart, then the manifest
+  "$PY" src/stage3_figures_4_2026.py
+  "$PY" src/write_manifest.py stage3
+fi
+
+# ---- Corrected run, v2 (DEVIATIONS.md D21): every weather model refitted with a separate,
+#      identical copy of the lag matrix for each te() term. Outputs go to outputs/folds_v2/,
+#      outputs/stage2_v2/, outputs/stage3_v2/ and outputs/figures_v2/; nothing in the original
+#      folders is written. S, S1_S, S2_S and the S 2026 fit (no lag matrix) are reused.
+#      Needs the original Stage 2 and 3 outputs (for the reused fits and the comparison).
+if want v2; then
+  # 1. software check on simulated data only; the re-run goes on only if the fix works
+  "$RSCRIPT" --vanilla src/v2_lag_check.R
+  if ! grep -q "^FIX WORKS" outputs/stage3_v2/lag_check_verdict.txt; then
+    echo "v2: the separate-copy fix did not work on test data; re-run stopped (D21)." >&2
+    exit 7
+  fi
+  # 2. Stage 2: W, SW, SW_noT, SW_noH, SW_noP x 20 folds; SW on all 20 seasons (C3, C5, C6);
+  #    S2 timing guard and S2_SW x 20; then scores, bootstrap, R1-R4 and checks C1-C7
+  "$RSCRIPT" --vanilla src/v2_fit.R s2main
+  "$RSCRIPT" --vanilla src/v2_full_fit_checks.R
+  "$RSCRIPT" --vanilla src/v2_fit.R s2time
+  "$RSCRIPT" --vanilla src/v2_fit.R s2
+  "$PY" src/v2_summarize_stage2.py
+  # 3. Stage 3: 2026 test (five weather models; Figure 4 curves from SW), S1, S3, S8, and the
+  #    reproducibility refit of SW 2014; then S5, S6 and the other summaries
+  "$RSCRIPT" --vanilla src/v2_fit.R stage3
+  "$PY" src/v2_summarize_stage3.py
+  # 4. figures (Figure 1 copied unchanged), the original-vs-corrected table, the manifest
+  "$PY" src/v2_figures.py
+  "$PY" src/v2_compare.py
+  "$PY" src/write_manifest.py stage3_v2
+  # 5. descriptive Figure 5 (DEVIATIONS.md D22; not pre-specified, feeds no decision): absolute
+  #    per-season log scores and weekly statewide correlations from the existing held-out
+  #    predictions (no refitting); writes outputs/figure5_v2/ (with its own MANIFEST.txt) and
+  #    outputs/figures_v2/fig5_absolute_scores.* and fig5b_slide.*
+  "$PY" src/v2_figure5.py
+  # 6. descriptive Figure 6 (DEVIATIONS.md D23; not pre-specified, feeds no decision): per-season
+  #    log scores, S vs SW and S vs W, from outputs/stage2_v2/season_scores.csv (stops if they do
+  #    not reproduce R1 and R3); writes outputs/figure6_v2/ (with its own MANIFEST.txt) and
+  #    outputs/figures_v2/fig6_slide.* and fig6_absolute_scores.*
+  "$PY" src/v2_figure6.py
+fi

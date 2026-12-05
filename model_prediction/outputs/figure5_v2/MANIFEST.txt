@@ -1,0 +1,25 @@
+MANIFEST for figure5_v2 (DEVIATIONS.md D22) - written 2026-11-14T20:17:55+00:00
+Descriptive Figure 5; not pre-specified. Paths relative to model_prediction/. Timestamps are last-modified, UTC.
+
+New files (current version: scatter vs S with the y = x line):
+     bytes  modified_utc               sha256                                                            path
+     15655  2026-11-14T20:17:09+00:00  661915af1883745d9d9835da4c797e14a527ec67e39f5f8b7eaefa8e4c5c69e0  src/v2_figure5.py
+      6474  2026-11-14T20:17:54+00:00  ef938a11bb7ba426e251057c36339185241a5bdc0bf72c1dff44ab3076d8195a  outputs/figure5_v2/fig5_season_scores.csv
+       546  2026-11-14T20:17:54+00:00  ecc7d0732fbabce37967f4fca6fb95e80ec9c3a110aa2c0dc1e3114eb2dbbebf  outputs/figure5_v2/fig5_summary.csv
+    412137  2026-11-14T20:17:54+00:00  8b3641057f1b836474169791bae0d52d3ac47b406ed17ac56959344d73c72605  outputs/figures_v2/fig5b_slide.png
+     20304  2026-11-14T20:17:54+00:00  7d436dad9fbb4b30f27119097e38a469e381c205b0f85531775474fadbc487e5  outputs/figures_v2/fig5b_slide.svg
+    532212  2026-11-14T20:17:55+00:00  740ea9656702b72d347e8a9795fa3306bea88b2f40cc9ef1555b723c71ec0686  outputs/figures_v2/fig5_absolute_scores.png
+     34749  2026-11-14T20:17:55+00:00  1c14545fbe68e472c90f1f1e796427d4b1c26d3b999d56040a82c0fcf106e421  outputs/figures_v2/fig5_absolute_scores.svg
+
+First version of Figure 5, renamed to *_v1 and kept unchanged (not regenerated):
+     bytes  modified_utc               sha256                                                            path
+    667332  2026-11-14T19:50:09+00:00  bb64b5f75ec7de5c8be800e131ec1f1359521f871d7ad40f313b8ed946e13b6c  outputs/figures_v2/fig5_absolute_scores_v1.png
+     50706  2026-11-14T19:50:09+00:00  d37701f8964737e24cb8a0f3912b189534791c92f19866cc50a8523fa5d757b0  outputs/figures_v2/fig5_absolute_scores_v1.svg
+    438743  2026-11-14T19:50:09+00:00  2207033dff554d8f66342137749cfb42a56a24c2d04de6faf224169796418bb1  outputs/figures_v2/fig5b_slide_v1.png
+     30678  2026-11-14T19:50:09+00:00  f23fabbbc8a9f8de0c93ba0af0c159838f72b332d121e2a6de9896330e396e9b  outputs/figures_v2/fig5b_slide_v1.svg
+
+Existing files edited for D22 (state at the time of writing):
+     bytes  modified_utc               sha256                                                            path
+     40690  2026-11-14T20:14:11+00:00  82961e28208b11ed973d94e10626975589ae3adda2eb13cf2c193fc64b4fbbb4  DEVIATIONS.md
+      8181  2026-11-14T19:49:59+00:00  a2886635d96d38b26d34a67142d57af60b33b6fb65159bfb963bbf053ff70450  run_all
+      9527  2026-11-14T20:17:52+00:00  d0cde433f5484b246ec040a0431adb88ad10bf9301f880a24b972a07c47e3bc8  outputs/figures_v2/CAPTIONS.md

@@ -1,0 +1,2 @@
+"model","season","training","n_train","n_test","converged","c1_fallback_discrete_false","discrete","n_warnings","warnings","c2_action","k_used","theta","edf_total","n_coef","fit_seconds","fold_seconds","finished_at"
+"S8_SWD",2024,"the other 19 seasons",25346,1334,TRUE,FALSE,TRUE,0,"","doubled: s(week) | still flagged after doubling: s(week)","county=-;week=20;T=5;H=5;P=5;D=5",0.481461865993141,92.7351968199032,174,38.5,40.2,"2026-11-14 03:21:43"

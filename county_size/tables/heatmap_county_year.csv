@@ -1,0 +1,1161 @@
+county,mmwr_year,cases,population,incidence,size_group,region
+Alameda,2006,1,1444484,0.0692,Large,Other California
+Alameda,2007,0,1455715,0.0000,Large,Other California
+Alameda,2008,1,1477208,0.0677,Large,Other California
+Alameda,2009,0,1498539,0.0000,Large,Other California
+Alameda,2010,1,1512997,0.0661,Large,Other California
+Alameda,2011,0,1530893,0.0000,Large,Other California
+Alameda,2012,2,1553729,0.1287,Large,Other California
+Alameda,2013,0,1579508,0.0000,Large,Other California
+Alameda,2014,1,1607638,0.0622,Large,Other California
+Alameda,2015,0,1634326,0.0000,Large,Other California
+Alameda,2016,0,1650765,0.0000,Large,Other California
+Alameda,2017,1,1659824,0.0602,Large,Other California
+Alameda,2018,0,1666596,0.0000,Large,Other California
+Alameda,2019,0,1668412,0.0000,Large,Other California
+Alameda,2020,0,1680489,0.0000,Large,Other California
+Alameda,2021,0,1644275,0.0000,Large,Other California
+Alameda,2022,1,1633138,0.0612,Large,Other California
+Alameda,2023,1,1633055,0.0612,Large,Other California
+Alameda,2024,0,1636624,0.0000,Large,Other California
+Alameda,2025,0,1636630,0.0000,Large,Other California
+Contra Costa,2006,8,1000834,0.7993,Large,Other California
+Contra Costa,2007,3,1009152,0.2973,Large,Other California
+Contra Costa,2008,4,1023344,0.3909,Large,Other California
+Contra Costa,2009,5,1037890,0.4817,Large,Other California
+Contra Costa,2010,4,1052516,0.3800,Large,Other California
+Contra Costa,2011,3,1065361,0.2816,Large,Other California
+Contra Costa,2012,4,1077439,0.3713,Large,Other California
+Contra Costa,2013,5,1093253,0.4574,Large,Other California
+Contra Costa,2014,5,1108665,0.4510,Large,Other California
+Contra Costa,2015,1,1124148,0.0890,Large,Other California
+Contra Costa,2016,4,1137259,0.3517,Large,Other California
+Contra Costa,2017,4,1145623,0.3492,Large,Other California
+Contra Costa,2018,4,1150840,0.3476,Large,Other California
+Contra Costa,2019,0,1152883,0.0000,Large,Other California
+Contra Costa,2020,4,1166249,0.3430,Large,Other California
+Contra Costa,2021,2,1164370,0.1718,Large,Other California
+Contra Costa,2022,1,1160163,0.0862,Large,Other California
+Contra Costa,2023,10,1161953,0.8606,Large,Other California
+Contra Costa,2024,4,1169534,0.3420,Large,Other California
+Contra Costa,2025,1,1170070,0.0855,Large,Other California
+Fresno,2006,11,883862,1.2445,Large,Central Valley
+Fresno,2007,17,895933,1.8975,Large,Central Valley
+Fresno,2008,3,909630,0.3298,Large,Central Valley
+Fresno,2009,13,921478,1.4108,Large,Central Valley
+Fresno,2010,22,932011,2.3605,Large,Central Valley
+Fresno,2011,9,939251,0.9582,Large,Central Valley
+Fresno,2012,24,944779,2.5403,Large,Central Valley
+Fresno,2013,6,951143,0.6308,Large,Central Valley
+Fresno,2014,43,960072,4.4788,Large,Central Valley
+Fresno,2015,8,968889,0.8257,Large,Central Valley
+Fresno,2016,14,976231,1.4341,Large,Central Valley
+Fresno,2017,9,984726,0.9140,Large,Central Valley
+Fresno,2018,11,991298,1.1097,Large,Central Valley
+Fresno,2019,50,997847,5.0108,Large,Central Valley
+Fresno,2020,10,1009563,0.9905,Large,Central Valley
+Fresno,2021,14,1012952,1.3821,Large,Central Valley
+Fresno,2022,30,1017870,2.9473,Large,Central Valley
+Fresno,2023,23,1025304,2.2432,Large,Central Valley
+Fresno,2024,17,1033698,1.6446,Large,Central Valley
+Fresno,2025,15,1035456,1.4486,Large,Central Valley
+Kern,2006,49,784511,6.2459,Large,Central Valley
+Kern,2007,140,803281,17.4285,Large,Central Valley
+Kern,2008,2,818327,0.2444,Large,Central Valley
+Kern,2009,19,830137,2.2888,Large,Central Valley
+Kern,2010,14,841365,1.6640,Large,Central Valley
+Kern,2011,18,848651,2.1210,Large,Central Valley
+Kern,2012,25,854392,2.9261,Large,Central Valley
+Kern,2013,25,862727,2.8978,Large,Central Valley
+Kern,2014,11,869837,1.2646,Large,Central Valley
+Kern,2015,11,876548,1.2549,Large,Central Valley
+Kern,2016,17,881094,1.9294,Large,Central Valley
+Kern,2017,28,887316,3.1556,Large,Central Valley
+Kern,2018,12,893618,1.3429,Large,Central Valley
+Kern,2019,28,898898,3.1149,Large,Central Valley
+Kern,2020,8,905960,0.8830,Large,Central Valley
+Kern,2021,8,912765,0.8765,Large,Central Valley
+Kern,2022,22,917074,2.3989,Large,Central Valley
+Kern,2023,16,917599,1.7437,Large,Central Valley
+Kern,2024,12,924648,1.2978,Large,Central Valley
+Kern,2025,19,927068,2.0495,Large,Central Valley
+Los Angeles,2006,12,9737955,0.1232,Large,Southern California
+Los Angeles,2007,36,9700359,0.3711,Large,Southern California
+Los Angeles,2008,156,9735147,1.6024,Large,Southern California
+Los Angeles,2009,20,9787400,0.2043,Large,Southern California
+Los Angeles,2010,4,9821647,0.0407,Large,Southern California
+Los Angeles,2011,58,9873700,0.5874,Large,Southern California
+Los Angeles,2012,163,9931394,1.6413,Large,Southern California
+Los Angeles,2013,158,9987189,1.5820,Large,Southern California
+Los Angeles,2014,253,10033449,2.5216,Large,Southern California
+Los Angeles,2015,286,10077263,2.8381,Large,Southern California
+Los Angeles,2016,151,10094865,1.4958,Large,Southern California
+Los Angeles,2017,261,10092365,2.5861,Large,Southern California
+Los Angeles,2018,43,10061533,0.4274,Large,Southern California
+Los Angeles,2019,31,10011602,0.3096,Large,Southern California
+Los Angeles,2020,90,9996510,0.9003,Large,Southern California
+Los Angeles,2021,16,9810478,0.1631,Large,Southern California
+Los Angeles,2022,61,9748524,0.6257,Large,Southern California
+Los Angeles,2023,62,9732568,0.6370,Large,Southern California
+Los Angeles,2024,24,9748868,0.2462,Large,Southern California
+Los Angeles,2025,20,9694934,0.2063,Large,Southern California
+Marin,2006,1,244580,0.4089,Large,Other California
+Marin,2007,0,246248,0.0000,Large,Other California
+Marin,2008,0,248398,0.0000,Large,Other California
+Marin,2009,0,250862,0.0000,Large,Other California
+Marin,2010,0,252906,0.0000,Large,Other California
+Marin,2011,0,255380,0.0000,Large,Other California
+Marin,2012,0,256087,0.0000,Large,Other California
+Marin,2013,2,258441,0.7739,Large,Other California
+Marin,2014,0,260403,0.0000,Large,Other California
+Marin,2015,1,260974,0.3832,Large,Other California
+Marin,2016,0,260722,0.0000,Large,Other California
+Marin,2017,0,259975,0.0000,Large,Other California
+Marin,2018,0,260091,0.0000,Large,Other California
+Marin,2019,0,259085,0.0000,Large,Other California
+Marin,2020,0,261337,0.0000,Large,Other California
+Marin,2021,0,259349,0.0000,Large,Other California
+Marin,2022,0,257038,0.0000,Large,Other California
+Marin,2023,0,255443,0.0000,Large,Other California
+Marin,2024,0,255704,0.0000,Large,Other California
+Marin,2025,0,253694,0.0000,Large,Other California
+Merced,2006,4,245338,1.6304,Large,Central Valley
+Merced,2007,4,248540,1.6094,Large,Central Valley
+Merced,2008,1,250538,0.3991,Large,Central Valley
+Merced,2009,4,252302,1.5854,Large,Central Valley
+Merced,2010,1,256709,0.3895,Large,Central Valley
+Merced,2011,1,259249,0.3857,Large,Central Valley
+Merced,2012,13,260776,4.9851,Large,Central Valley
+Merced,2013,0,261888,0.0000,Large,Central Valley
+Merced,2014,1,264241,0.3784,Large,Central Valley
+Merced,2015,1,266133,0.3758,Large,Central Valley
+Merced,2016,0,267370,0.0000,Large,Central Valley
+Merced,2017,1,270837,0.3692,Large,Central Valley
+Merced,2018,2,273733,0.7306,Large,Central Valley
+Merced,2019,10,277114,3.6086,Large,Central Valley
+Merced,2020,12,282895,4.2419,Large,Central Valley
+Merced,2021,6,287854,2.0844,Large,Central Valley
+Merced,2022,7,291781,2.3991,Large,Central Valley
+Merced,2023,8,294319,2.7181,Large,Central Valley
+Merced,2024,3,296807,1.0108,Large,Central Valley
+Merced,2025,2,297260,0.6728,Large,Central Valley
+Monterey,2006,0,401831,0.0000,Large,Other California
+Monterey,2007,0,402376,0.0000,Large,Other California
+Monterey,2008,0,406022,0.0000,Large,Other California
+Monterey,2009,1,410263,0.2437,Large,Other California
+Monterey,2010,0,416358,0.0000,Large,Other California
+Monterey,2011,0,420379,0.0000,Large,Other California
+Monterey,2012,1,424222,0.2357,Large,Other California
+Monterey,2013,0,426163,0.0000,Large,Other California
+Monterey,2014,0,427985,0.0000,Large,Other California
+Monterey,2015,0,430178,0.0000,Large,Other California
+Monterey,2016,1,433436,0.2307,Large,Other California
+Monterey,2017,0,433803,0.0000,Large,Other California
+Monterey,2018,1,433359,0.2308,Large,Other California
+Monterey,2019,0,433380,0.0000,Large,Other California
+Monterey,2020,0,440493,0.0000,Large,Other California
+Monterey,2021,0,439062,0.0000,Large,Other California
+Monterey,2022,0,435884,0.0000,Large,Other California
+Monterey,2023,2,434107,0.4607,Large,Other California
+Monterey,2024,0,433447,0.0000,Large,Other California
+Monterey,2025,1,433729,0.2306,Large,Other California
+Orange,2006,6,2932261,0.2046,Large,Southern California
+Orange,2007,9,2931629,0.3070,Large,Southern California
+Orange,2008,71,2957593,2.4006,Large,Southern California
+Orange,2009,4,2987177,0.1339,Large,Southern California
+Orange,2010,1,3016376,0.0332,Large,Southern California
+Orange,2011,10,3050199,0.3278,Large,Southern California
+Orange,2012,42,3078710,1.3642,Large,Southern California
+Orange,2013,9,3105262,0.2898,Large,Southern California
+Orange,2014,263,3126523,8.4119,Large,Southern California
+Orange,2015,92,3148952,2.9216,Large,Southern California
+Orange,2016,32,3164277,1.0113,Large,Southern California
+Orange,2017,33,3174159,1.0396,Large,Southern California
+Orange,2018,9,3175579,0.2834,Large,Southern California
+Orange,2019,5,3170851,0.1577,Large,Southern California
+Orange,2020,17,3186167,0.5336,Large,Southern California
+Orange,2021,3,3160780,0.0949,Large,Southern California
+Orange,2022,10,3156252,0.3168,Large,Southern California
+Orange,2023,6,3149341,0.1905,Large,Southern California
+Orange,2024,1,3158027,0.0317,Large,Southern California
+Orange,2025,2,3149507,0.0635,Large,Southern California
+Placer,2006,8,321934,2.4850,Large,Central Valley
+Placer,2007,4,329023,1.2157,Large,Central Valley
+Placer,2008,6,337568,1.7774,Large,Central Valley
+Placer,2009,0,343810,0.0000,Large,Central Valley
+Placer,2010,3,350007,0.8571,Large,Central Valley
+Placer,2011,1,356323,0.2806,Large,Central Valley
+Placer,2012,12,360269,3.3308,Large,Central Valley
+Placer,2013,5,365415,1.3683,Large,Central Valley
+Placer,2014,7,369241,1.8958,Large,Central Valley
+Placer,2015,0,372870,0.0000,Large,Central Valley
+Placer,2016,7,379046,1.8467,Large,Central Valley
+Placer,2017,0,385348,0.0000,Large,Central Valley
+Placer,2018,9,392735,2.2916,Large,Central Valley
+Placer,2019,1,398918,0.2507,Large,Central Valley
+Placer,2020,2,405971,0.4926,Large,Central Valley
+Placer,2021,2,413038,0.4842,Large,Central Valley
+Placer,2022,2,418469,0.4779,Large,Central Valley
+Placer,2023,6,425195,1.4111,Large,Central Valley
+Placer,2024,0,434279,0.0000,Large,Central Valley
+Placer,2025,6,442081,1.3572,Large,Central Valley
+Riverside,2006,4,2012370,0.1988,Large,Southern California
+Riverside,2007,17,2075183,0.8192,Large,Southern California
+Riverside,2008,62,2109712,2.9388,Large,Southern California
+Riverside,2009,3,2146725,0.1397,Large,Southern California
+Riverside,2010,0,2201562,0.0000,Large,Southern California
+Riverside,2011,7,2233840,0.3134,Large,Southern California
+Riverside,2012,19,2260763,0.8404,Large,Southern California
+Riverside,2013,35,2286087,1.5310,Large,Southern California
+Riverside,2014,14,2315238,0.6047,Large,Southern California
+Riverside,2015,127,2344648,5.4166,Large,Southern California
+Riverside,2016,11,2378282,0.4625,Large,Southern California
+Riverside,2017,27,2413058,1.1189,Large,Southern California
+Riverside,2018,14,2443221,0.5730,Large,Southern California
+Riverside,2019,12,2465569,0.4867,Large,Southern California
+Riverside,2020,10,2424446,0.4125,Large,Southern California
+Riverside,2021,3,2454767,0.1222,Large,Southern California
+Riverside,2022,0,2479339,0.0000,Large,Southern California
+Riverside,2023,20,2503742,0.7988,Large,Southern California
+Riverside,2024,6,2529112,0.2372,Large,Southern California
+Riverside,2025,1,2544916,0.0393,Large,Southern California
+Sacramento,2006,15,1369563,1.0952,Large,Central Valley
+Sacramento,2007,25,1381161,1.8101,Large,Central Valley
+Sacramento,2008,13,1394438,0.9323,Large,Central Valley
+Sacramento,2009,0,1408601,0.0000,Large,Central Valley
+Sacramento,2010,12,1421381,0.8442,Large,Central Valley
+Sacramento,2011,4,1433712,0.2790,Large,Central Valley
+Sacramento,2012,30,1444819,2.0764,Large,Central Valley
+Sacramento,2013,10,1457283,0.6862,Large,Central Valley
+Sacramento,2014,10,1474828,0.6780,Large,Central Valley
+Sacramento,2015,4,1493547,0.2678,Large,Central Valley
+Sacramento,2016,25,1511401,1.6541,Large,Central Valley
+Sacramento,2017,4,1527984,0.2618,Large,Central Valley
+Sacramento,2018,13,1539550,0.8444,Large,Central Valley
+Sacramento,2019,4,1551660,0.2578,Large,Central Valley
+Sacramento,2020,7,1586769,0.4411,Large,Central Valley
+Sacramento,2021,5,1588942,0.3147,Large,Central Valley
+Sacramento,2022,5,1588707,0.3147,Large,Central Valley
+Sacramento,2023,53,1596637,3.3195,Large,Central Valley
+Sacramento,2024,7,1609897,0.4348,Large,Central Valley
+Sacramento,2025,3,1618460,0.1854,Large,Central Valley
+San Bernardino,2006,3,1974140,0.1520,Large,Southern California
+San Bernardino,2007,4,1992161,0.2008,Large,Southern California
+San Bernardino,2008,36,2003735,1.7966,Large,Southern California
+San Bernardino,2009,2,2013960,0.0993,Large,Southern California
+San Bernardino,2010,5,2040803,0.2450,Large,Southern California
+San Bernardino,2011,4,2060596,0.1941,Large,Southern California
+San Bernardino,2012,32,2073088,1.5436,Large,Southern California
+San Bernardino,2013,13,2082101,0.6244,Large,Southern California
+San Bernardino,2014,21,2098346,1.0008,Large,Southern California
+San Bernardino,2015,53,2114352,2.5067,Large,Southern California
+San Bernardino,2016,8,2130726,0.3755,Large,Southern California
+San Bernardino,2017,47,2149847,2.1862,Large,Southern California
+San Bernardino,2018,7,2165627,0.3232,Large,Southern California
+San Bernardino,2019,7,2177279,0.3215,Large,Southern California
+San Bernardino,2020,3,2183200,0.1374,Large,Southern California
+San Bernardino,2021,1,2190129,0.0457,Large,Southern California
+San Bernardino,2022,4,2196267,0.1821,Large,Southern California
+San Bernardino,2023,28,2203706,1.2706,Large,Southern California
+San Bernardino,2024,5,2218764,0.2254,Large,Southern California
+San Bernardino,2025,0,2224091,0.0000,Large,Southern California
+San Diego,2006,1,2947289,0.0339,Large,Southern California
+San Diego,2007,15,2975742,0.5041,Large,Southern California
+San Diego,2008,35,3022116,1.1581,Large,Southern California
+San Diego,2009,4,3061203,0.1307,Large,Southern California
+San Diego,2010,0,3103260,0.0000,Large,Southern California
+San Diego,2011,0,3137236,0.0000,Large,Southern California
+San Diego,2012,1,3175148,0.0315,Large,Southern California
+San Diego,2013,0,3210788,0.0000,Large,Southern California
+San Diego,2014,11,3249307,0.3385,Large,Southern California
+San Diego,2015,42,3280825,1.2802,Large,Southern California
+San Diego,2016,20,3305462,0.6051,Large,Southern California
+San Diego,2017,2,3319019,0.0603,Large,Southern California
+San Diego,2018,1,3332483,0.0300,Large,Southern California
+San Diego,2019,2,3330459,0.0601,Large,Southern California
+San Diego,2020,1,3301110,0.0303,Large,Southern California
+San Diego,2021,3,3272601,0.0917,Large,Southern California
+San Diego,2022,3,3279089,0.0915,Large,Southern California
+San Diego,2023,0,3279736,0.0000,Large,Southern California
+San Diego,2024,2,3287542,0.0608,Large,Southern California
+San Diego,2025,0,3282248,0.0000,Large,Southern California
+San Francisco,2006,0,768650,0.0000,Large,Other California
+San Francisco,2007,0,778673,0.0000,Large,Other California
+San Francisco,2008,0,791152,0.0000,Large,Other California
+San Francisco,2009,0,801922,0.0000,Large,Other California
+San Francisco,2010,0,805519,0.0000,Large,Other California
+San Francisco,2011,0,815694,0.0000,Large,Other California
+San Francisco,2012,1,828963,0.1206,Large,Other California
+San Francisco,2013,1,839695,0.1191,Large,Other California
+San Francisco,2014,0,850918,0.0000,Large,Other California
+San Francisco,2015,0,863237,0.0000,Large,Other California
+San Francisco,2016,0,871343,0.0000,Large,Other California
+San Francisco,2017,1,877471,0.1140,Large,Other California
+San Francisco,2018,0,879676,0.0000,Large,Other California
+San Francisco,2019,0,878826,0.0000,Large,Other California
+San Francisco,2020,0,875139,0.0000,Large,Other California
+San Francisco,2021,1,816169,0.1225,Large,Other California
+San Francisco,2022,0,813266,0.0000,Large,Other California
+San Francisco,2023,0,816926,0.0000,Large,Other California
+San Francisco,2024,0,820945,0.0000,Large,Other California
+San Francisco,2025,0,826079,0.0000,Large,Other California
+San Joaquin,2006,8,662812,1.2070,Large,Central Valley
+San Joaquin,2007,10,668080,1.4968,Large,Central Valley
+San Joaquin,2008,12,671692,1.7865,Large,Central Valley
+San Joaquin,2009,10,677736,1.4755,Large,Central Valley
+San Joaquin,2010,6,687115,0.8732,Large,Central Valley
+San Joaquin,2011,5,694265,0.7202,Large,Central Valley
+San Joaquin,2012,13,699444,1.8586,Large,Central Valley
+San Joaquin,2013,8,701831,1.1399,Large,Central Valley
+San Joaquin,2014,9,711296,1.2653,Large,Central Valley
+San Joaquin,2015,2,721919,0.2770,Large,Central Valley
+San Joaquin,2016,13,732662,1.7744,Large,Central Valley
+San Joaquin,2017,14,743286,1.8835,Large,Central Valley
+San Joaquin,2018,13,752590,1.7274,Large,Central Valley
+San Joaquin,2019,7,761571,0.9192,Large,Central Valley
+San Joaquin,2020,2,780618,0.2562,Large,Central Valley
+San Joaquin,2021,7,788040,0.8883,Large,Central Valley
+San Joaquin,2022,4,795443,0.5029,Large,Central Valley
+San Joaquin,2023,15,806055,1.8609,Large,Central Valley
+San Joaquin,2024,2,817149,0.2448,Large,Central Valley
+San Joaquin,2025,7,823815,0.8497,Large,Central Valley
+San Luis Obispo,2006,1,260498,0.3839,Large,Other California
+San Luis Obispo,2007,0,262770,0.0000,Large,Other California
+San Luis Obispo,2008,0,266358,0.0000,Large,Other California
+San Luis Obispo,2009,0,268145,0.0000,Large,Other California
+San Luis Obispo,2010,0,269800,0.0000,Large,Other California
+San Luis Obispo,2011,0,271056,0.0000,Large,Other California
+San Luis Obispo,2012,0,274174,0.0000,Large,Other California
+San Luis Obispo,2013,0,275713,0.0000,Large,Other California
+San Luis Obispo,2014,0,278271,0.0000,Large,Other California
+San Luis Obispo,2015,0,280138,0.0000,Large,Other California
+San Luis Obispo,2016,0,281884,0.0000,Large,Other California
+San Luis Obispo,2017,0,282473,0.0000,Large,Other California
+San Luis Obispo,2018,0,283250,0.0000,Large,Other California
+San Luis Obispo,2019,2,282728,0.7074,Large,Other California
+San Luis Obispo,2020,0,282257,0.0000,Large,Other California
+San Luis Obispo,2021,2,279839,0.7147,Large,Other California
+San Luis Obispo,2022,0,282747,0.0000,Large,Other California
+San Luis Obispo,2023,2,282225,0.7087,Large,Other California
+San Luis Obispo,2024,0,282153,0.0000,Large,Other California
+San Luis Obispo,2025,0,282367,0.0000,Large,Other California
+San Mateo,2006,0,690176,0.0000,Large,Other California
+San Mateo,2007,0,693849,0.0000,Large,Other California
+San Mateo,2008,0,703830,0.0000,Large,Other California
+San Mateo,2009,0,713617,0.0000,Large,Other California
+San Mateo,2010,0,719948,0.0000,Large,Other California
+San Mateo,2011,0,728945,0.0000,Large,Other California
+San Mateo,2012,0,739700,0.0000,Large,Other California
+San Mateo,2013,0,749131,0.0000,Large,Other California
+San Mateo,2014,0,757653,0.0000,Large,Other California
+San Mateo,2015,0,765479,0.0000,Large,Other California
+San Mateo,2016,0,767928,0.0000,Large,Other California
+San Mateo,2017,0,768658,0.0000,Large,Other California
+San Mateo,2018,0,768410,0.0000,Large,Other California
+San Mateo,2019,0,764810,0.0000,Large,Other California
+San Mateo,2020,0,762639,0.0000,Large,Other California
+San Mateo,2021,1,739463,0.1352,Large,Other California
+San Mateo,2022,1,732245,0.1366,Large,Other California
+San Mateo,2023,3,733949,0.4087,Large,Other California
+San Mateo,2024,0,740627,0.0000,Large,Other California
+San Mateo,2025,0,743568,0.0000,Large,Other California
+Santa Barbara,2006,0,408085,0.0000,Large,Other California
+Santa Barbara,2007,0,411243,0.0000,Large,Other California
+Santa Barbara,2008,1,415859,0.2405,Large,Other California
+Santa Barbara,2009,0,420356,0.0000,Large,Other California
+Santa Barbara,2010,0,424218,0.0000,Large,Other California
+Santa Barbara,2011,1,425404,0.2351,Large,Other California
+Santa Barbara,2012,0,429635,0.0000,Large,Other California
+Santa Barbara,2013,1,434503,0.2301,Large,Other California
+Santa Barbara,2014,0,438921,0.0000,Large,Other California
+Santa Barbara,2015,0,442051,0.0000,Large,Other California
+Santa Barbara,2016,0,444112,0.0000,Large,Other California
+Santa Barbara,2017,0,444998,0.0000,Large,Other California
+Santa Barbara,2018,0,445137,0.0000,Large,Other California
+Santa Barbara,2019,0,445464,0.0000,Large,Other California
+Santa Barbara,2020,0,448325,0.0000,Large,Other California
+Santa Barbara,2021,2,437529,0.4571,Large,Other California
+Santa Barbara,2022,0,445401,0.0000,Large,Other California
+Santa Barbara,2023,0,442878,0.0000,Large,Other California
+Santa Barbara,2024,0,443081,0.0000,Large,Other California
+Santa Barbara,2025,0,442065,0.0000,Large,Other California
+Santa Clara,2006,5,1691159,0.2957,Large,Other California
+Santa Clara,2007,4,1712026,0.2336,Large,Other California
+Santa Clara,2008,1,1740964,0.0574,Large,Other California
+Santa Clara,2009,0,1765137,0.0000,Large,Other California
+Santa Clara,2010,0,1786001,0.0000,Large,Other California
+Santa Clara,2011,1,1811891,0.0552,Large,Other California
+Santa Clara,2012,0,1837605,0.0000,Large,Other California
+Santa Clara,2013,2,1866050,0.1072,Large,Other California
+Santa Clara,2014,10,1891286,0.5287,Large,Other California
+Santa Clara,2015,8,1915736,0.4176,Large,Other California
+Santa Clara,2016,1,1928144,0.0519,Large,Other California
+Santa Clara,2017,0,1932251,0.0000,Large,Other California
+Santa Clara,2018,1,1931985,0.0518,Large,Other California
+Santa Clara,2019,1,1922411,0.0520,Large,Other California
+Santa Clara,2020,0,1931349,0.0000,Large,Other California
+Santa Clara,2021,2,1882528,0.1062,Large,Other California
+Santa Clara,2022,1,1880151,0.0532,Large,Other California
+Santa Clara,2023,3,1890377,0.1587,Large,Other California
+Santa Clara,2024,4,1907910,0.2097,Large,Other California
+Santa Clara,2025,2,1914391,0.1045,Large,Other California
+Santa Cruz,2006,0,251616,0.0000,Large,Other California
+Santa Cruz,2007,0,253304,0.0000,Large,Other California
+Santa Cruz,2008,0,256520,0.0000,Large,Other California
+Santa Cruz,2009,0,260009,0.0000,Large,Other California
+Santa Cruz,2010,0,263174,0.0000,Large,Other California
+Santa Cruz,2011,1,264927,0.3775,Large,Other California
+Santa Cruz,2012,0,266391,0.0000,Large,Other California
+Santa Cruz,2013,0,268836,0.0000,Large,Other California
+Santa Cruz,2014,0,270863,0.0000,Large,Other California
+Santa Cruz,2015,0,273495,0.0000,Large,Other California
+Santa Cruz,2016,0,274476,0.0000,Large,Other California
+Santa Cruz,2017,0,274865,0.0000,Large,Other California
+Santa Cruz,2018,0,273713,0.0000,Large,Other California
+Santa Cruz,2019,0,272870,0.0000,Large,Other California
+Santa Cruz,2020,0,271758,0.0000,Large,Other California
+Santa Cruz,2021,1,261109,0.3830,Large,Other California
+Santa Cruz,2022,0,265786,0.0000,Large,Other California
+Santa Cruz,2023,0,263322,0.0000,Large,Other California
+Santa Cruz,2024,0,261417,0.0000,Large,Other California
+Santa Cruz,2025,0,258852,0.0000,Large,Other California
+Solano,2006,6,408402,1.4691,Large,Other California
+Solano,2007,1,408243,0.2450,Large,Other California
+Solano,2008,1,408972,0.2445,Large,Other California
+Solano,2009,0,410290,0.0000,Large,Other California
+Solano,2010,0,413963,0.0000,Large,Other California
+Solano,2011,0,416325,0.0000,Large,Other California
+Solano,2012,2,419645,0.4766,Large,Other California
+Solano,2013,1,423634,0.2361,Large,Other California
+Solano,2014,5,428971,1.1656,Large,Other California
+Solano,2015,1,433378,0.2307,Large,Other California
+Solano,2016,4,438834,0.9115,Large,Other California
+Solano,2017,1,443554,0.2255,Large,Other California
+Solano,2018,0,445931,0.0000,Large,Other California
+Solano,2019,1,447434,0.2235,Large,Other California
+Solano,2020,1,452895,0.2208,Large,Other California
+Solano,2021,2,451048,0.4434,Large,Other California
+Solano,2022,3,449852,0.6669,Large,Other California
+Solano,2023,6,451377,1.3293,Large,Other California
+Solano,2024,0,455076,0.0000,Large,Other California
+Solano,2025,1,455376,0.2196,Large,Other California
+Sonoma,2006,0,465188,0.0000,Large,Other California
+Sonoma,2007,1,467356,0.2140,Large,Other California
+Sonoma,2008,0,473091,0.0000,Large,Other California
+Sonoma,2009,0,479479,0.0000,Large,Other California
+Sonoma,2010,0,484675,0.0000,Large,Other California
+Sonoma,2011,0,487231,0.0000,Large,Other California
+Sonoma,2012,0,489784,0.0000,Large,Other California
+Sonoma,2013,0,493870,0.0000,Large,Other California
+Sonoma,2014,0,498317,0.0000,Large,Other California
+Sonoma,2015,0,500598,0.0000,Large,Other California
+Sonoma,2016,0,502445,0.0000,Large,Other California
+Sonoma,2017,0,502203,0.0000,Large,Other California
+Sonoma,2018,0,497221,0.0000,Large,Other California
+Sonoma,2019,0,492318,0.0000,Large,Other California
+Sonoma,2020,0,488514,0.0000,Large,Other California
+Sonoma,2021,0,484827,0.0000,Large,Other California
+Sonoma,2022,1,483236,0.2069,Large,Other California
+Sonoma,2023,1,483405,0.2069,Large,Other California
+Sonoma,2024,0,485363,0.0000,Large,Other California
+Sonoma,2025,0,486444,0.0000,Large,Other California
+Stanislaus,2006,11,504651,2.1797,Large,Central Valley
+Stanislaus,2007,21,507834,4.1352,Large,Central Valley
+Stanislaus,2008,17,509032,3.3397,Large,Central Valley
+Stanislaus,2009,13,511536,2.5414,Large,Central Valley
+Stanislaus,2010,12,515137,2.3295,Large,Central Valley
+Stanislaus,2011,11,517515,2.1255,Large,Central Valley
+Stanislaus,2012,25,520336,4.8046,Large,Central Valley
+Stanislaus,2013,17,523313,3.2485,Large,Central Valley
+Stanislaus,2014,33,527814,6.2522,Large,Central Valley
+Stanislaus,2015,13,532954,2.4392,Large,Central Valley
+Stanislaus,2016,26,538986,4.8239,Large,Central Valley
+Stanislaus,2017,28,544494,5.1424,Large,Central Valley
+Stanislaus,2018,15,547855,2.7380,Large,Central Valley
+Stanislaus,2019,16,549761,2.9104,Large,Central Valley
+Stanislaus,2020,35,553702,6.3211,Large,Central Valley
+Stanislaus,2021,5,553047,0.9041,Large,Central Valley
+Stanislaus,2022,15,552453,2.7152,Large,Central Valley
+Stanislaus,2023,33,554459,5.9517,Large,Central Valley
+Stanislaus,2024,5,557372,0.8971,Large,Central Valley
+Stanislaus,2025,2,557719,0.3586,Large,Central Valley
+Tulare,2006,8,414921,1.9281,Large,Central Valley
+Tulare,2007,10,422140,2.3689,Large,Central Valley
+Tulare,2008,5,429283,1.1647,Large,Central Valley
+Tulare,2009,4,436987,0.9154,Large,Central Valley
+Tulare,2010,12,442953,2.7091,Large,Central Valley
+Tulare,2011,11,446709,2.4625,Large,Central Valley
+Tulare,2012,7,449625,1.5569,Large,Central Valley
+Tulare,2013,5,452259,1.1056,Large,Central Valley
+Tulare,2014,21,454858,4.6168,Large,Central Valley
+Tulare,2015,13,456794,2.8459,Large,Central Valley
+Tulare,2016,10,458991,2.1787,Large,Central Valley
+Tulare,2017,12,462072,2.5970,Large,Central Valley
+Tulare,2018,8,464279,1.7231,Large,Central Valley
+Tulare,2019,17,465751,3.6500,Large,Central Valley
+Tulare,2020,7,473915,1.4771,Large,Central Valley
+Tulare,2021,8,476987,1.6772,Large,Central Valley
+Tulare,2022,14,478037,2.9286,Large,Central Valley
+Tulare,2023,25,480816,5.1995,Large,Central Valley
+Tulare,2024,4,483851,0.8267,Large,Central Valley
+Tulare,2025,12,485146,2.4735,Large,Central Valley
+Ventura,2006,3,798183,0.3759,Large,Southern California
+Ventura,2007,1,800027,0.1250,Large,Southern California
+Ventura,2008,0,806353,0.0000,Large,Southern California
+Ventura,2009,0,815130,0.0000,Large,Southern California
+Ventura,2010,0,825144,0.0000,Large,Southern California
+Ventura,2011,0,829908,0.0000,Large,Southern California
+Ventura,2012,7,833287,0.8400,Large,Southern California
+Ventura,2013,2,837729,0.2387,Large,Southern California
+Ventura,2014,1,842113,0.1187,Large,Southern California
+Ventura,2015,6,845599,0.7096,Large,Southern California
+Ventura,2016,7,846921,0.8265,Large,Southern California
+Ventura,2017,1,848264,0.1179,Large,Southern California
+Ventura,2018,2,847222,0.2361,Large,Southern California
+Ventura,2019,2,844203,0.2369,Large,Southern California
+Ventura,2020,0,843793,0.0000,Large,Southern California
+Ventura,2021,0,839956,0.0000,Large,Southern California
+Ventura,2022,0,834675,0.0000,Large,Southern California
+Ventura,2023,1,832071,0.1202,Large,Southern California
+Ventura,2024,0,833431,0.0000,Large,Southern California
+Ventura,2025,0,830851,0.0000,Large,Southern California
+Alpine,2006,0,1276,0.0000,Small,Other California
+Alpine,2007,0,1274,0.0000,Small,Other California
+Alpine,2008,0,1202,0.0000,Small,Other California
+Alpine,2009,0,1197,0.0000,Small,Other California
+Alpine,2010,0,1161,0.0000,Small,Other California
+Alpine,2011,0,1093,0.0000,Small,Other California
+Alpine,2012,0,1111,0.0000,Small,Other California
+Alpine,2013,0,1131,0.0000,Small,Other California
+Alpine,2014,0,1083,0.0000,Small,Other California
+Alpine,2015,0,1080,0.0000,Small,Other California
+Alpine,2016,0,1053,0.0000,Small,Other California
+Alpine,2017,0,1116,0.0000,Small,Other California
+Alpine,2018,0,1081,0.0000,Small,Other California
+Alpine,2019,0,1113,0.0000,Small,Other California
+Alpine,2020,0,1180,0.0000,Small,Other California
+Alpine,2021,0,1194,0.0000,Small,Other California
+Alpine,2022,0,1149,0.0000,Small,Other California
+Alpine,2023,0,1105,0.0000,Small,Other California
+Alpine,2024,0,1086,0.0000,Small,Other California
+Alpine,2025,0,1043,0.0000,Small,Other California
+Amador,2006,0,38353,0.0000,Small,Other California
+Amador,2007,0,38756,0.0000,Small,Other California
+Amador,2008,0,38248,0.0000,Small,Other California
+Amador,2009,0,38238,0.0000,Small,Other California
+Amador,2010,0,37883,0.0000,Small,Other California
+Amador,2011,1,37539,2.6639,Small,Other California
+Amador,2012,0,37105,0.0000,Small,Other California
+Amador,2013,0,36624,0.0000,Small,Other California
+Amador,2014,0,36734,0.0000,Small,Other California
+Amador,2015,0,37039,0.0000,Small,Other California
+Amador,2016,1,37443,2.6707,Small,Other California
+Amador,2017,0,38549,0.0000,Small,Other California
+Amador,2018,1,39349,2.5414,Small,Other California
+Amador,2019,1,39693,2.5193,Small,Other California
+Amador,2020,0,40567,0.0000,Small,Other California
+Amador,2021,0,41225,0.0000,Small,Other California
+Amador,2022,0,41465,0.0000,Small,Other California
+Amador,2023,0,41783,0.0000,Small,Other California
+Amador,2024,0,41974,0.0000,Small,Other California
+Amador,2025,0,41876,0.0000,Small,Other California
+Butte,2006,31,216824,14.2973,Small,Central Valley
+Butte,2007,16,217469,7.3574,Small,Central Valley
+Butte,2008,6,219034,2.7393,Small,Central Valley
+Butte,2009,2,219777,0.9100,Small,Central Valley
+Butte,2010,1,219951,0.4546,Small,Central Valley
+Butte,2011,3,219983,1.3637,Small,Central Valley
+Butte,2012,10,220877,4.5274,Small,Central Valley
+Butte,2013,23,221649,10.3768,Small,Central Valley
+Butte,2014,24,223525,10.7371,Small,Central Valley
+Butte,2015,53,224643,23.5930,Small,Central Valley
+Butte,2016,21,226222,9.2829,Small,Central Valley
+Butte,2017,3,228700,1.3118,Small,Central Valley
+Butte,2018,11,230330,4.7758,Small,Central Valley
+Butte,2019,5,218726,2.2860,Small,Central Valley
+Butte,2020,4,210204,1.9029,Small,Central Valley
+Butte,2021,13,206353,6.2999,Small,Central Valley
+Butte,2022,3,207312,1.4471,Small,Central Valley
+Butte,2023,18,207286,8.6837,Small,Central Valley
+Butte,2024,11,208586,5.2736,Small,Central Valley
+Butte,2025,4,209211,1.9119,Small,Central Valley
+Calaveras,2006,0,46045,0.0000,Small,Other California
+Calaveras,2007,0,46268,0.0000,Small,Other California
+Calaveras,2008,1,46265,2.1615,Small,Other California
+Calaveras,2009,0,45900,0.0000,Small,Other California
+Calaveras,2010,0,45467,0.0000,Small,Other California
+Calaveras,2011,0,45159,0.0000,Small,Other California
+Calaveras,2012,0,44816,0.0000,Small,Other California
+Calaveras,2013,0,44658,0.0000,Small,Other California
+Calaveras,2014,0,44677,0.0000,Small,Other California
+Calaveras,2015,0,44972,0.0000,Small,Other California
+Calaveras,2016,0,45307,0.0000,Small,Other California
+Calaveras,2017,0,45658,0.0000,Small,Other California
+Calaveras,2018,0,45747,0.0000,Small,Other California
+Calaveras,2019,0,46119,0.0000,Small,Other California
+Calaveras,2020,0,45349,0.0000,Small,Other California
+Calaveras,2021,0,46259,0.0000,Small,Other California
+Calaveras,2022,0,46545,0.0000,Small,Other California
+Calaveras,2023,1,46563,2.1476,Small,Other California
+Calaveras,2024,1,46496,2.1507,Small,Other California
+Calaveras,2025,0,46605,0.0000,Small,Other California
+Colusa,2006,3,20890,14.3609,Small,Central Valley
+Colusa,2007,2,21075,9.4899,Small,Central Valley
+Colusa,2008,1,21134,4.7317,Small,Central Valley
+Colusa,2009,0,21250,0.0000,Small,Central Valley
+Colusa,2010,0,21435,0.0000,Small,Central Valley
+Colusa,2011,0,21315,0.0000,Small,Central Valley
+Colusa,2012,3,21274,14.1017,Small,Central Valley
+Colusa,2013,2,21239,9.4166,Small,Central Valley
+Colusa,2014,3,21156,14.1804,Small,Central Valley
+Colusa,2015,1,21208,4.7152,Small,Central Valley
+Colusa,2016,2,21476,9.3127,Small,Central Valley
+Colusa,2017,0,21558,0.0000,Small,Central Valley
+Colusa,2018,0,21389,0.0000,Small,Central Valley
+Colusa,2019,1,21474,4.6568,Small,Central Valley
+Colusa,2020,0,21858,0.0000,Small,Central Valley
+Colusa,2021,0,21949,0.0000,Small,Central Valley
+Colusa,2022,1,21927,4.5606,Small,Central Valley
+Colusa,2023,1,22052,4.5347,Small,Central Valley
+Colusa,2024,1,22016,4.5422,Small,Central Valley
+Colusa,2025,1,21836,4.5796,Small,Central Valley
+Del Norte,2006,0,28211,0.0000,Small,Other California
+Del Norte,2007,0,28415,0.0000,Small,Other California
+Del Norte,2008,0,28496,0.0000,Small,Other California
+Del Norte,2009,0,28599,0.0000,Small,Other California
+Del Norte,2010,0,28568,0.0000,Small,Other California
+Del Norte,2011,0,28447,0.0000,Small,Other California
+Del Norte,2012,0,28195,0.0000,Small,Other California
+Del Norte,2013,0,27821,0.0000,Small,Other California
+Del Norte,2014,0,27182,0.0000,Small,Other California
+Del Norte,2015,0,27198,0.0000,Small,Other California
+Del Norte,2016,0,27415,0.0000,Small,Other California
+Del Norte,2017,0,27383,0.0000,Small,Other California
+Del Norte,2018,0,27793,0.0000,Small,Other California
+Del Norte,2019,0,27903,0.0000,Small,Other California
+Del Norte,2020,0,27619,0.0000,Small,Other California
+Del Norte,2021,0,27549,0.0000,Small,Other California
+Del Norte,2022,0,26694,0.0000,Small,Other California
+Del Norte,2023,0,26520,0.0000,Small,Other California
+Del Norte,2024,0,26959,0.0000,Small,Other California
+Del Norte,2025,0,26410,0.0000,Small,Other California
+El Dorado,2006,2,176773,1.1314,Small,Other California
+El Dorado,2007,0,177694,0.0000,Small,Other California
+El Dorado,2008,1,179150,0.5582,Small,Other California
+El Dorado,2009,1,180455,0.5542,Small,Other California
+El Dorado,2010,0,181161,0.0000,Small,Other California
+El Dorado,2011,1,180963,0.5526,Small,Other California
+El Dorado,2012,0,180613,0.0000,Small,Other California
+El Dorado,2013,1,181529,0.5509,Small,Other California
+El Dorado,2014,0,183157,0.0000,Small,Other California
+El Dorado,2015,0,184627,0.0000,Small,Other California
+El Dorado,2016,1,186027,0.5376,Small,Other California
+El Dorado,2017,0,188793,0.0000,Small,Other California
+El Dorado,2018,0,190925,0.0000,Small,Other California
+El Dorado,2019,0,193057,0.0000,Small,Other California
+El Dorado,2020,1,191237,0.5229,Small,Other California
+El Dorado,2021,1,193631,0.5164,Small,Other California
+El Dorado,2022,0,192914,0.0000,Small,Other California
+El Dorado,2023,3,192090,1.5618,Small,Other California
+El Dorado,2024,0,192371,0.0000,Small,Other California
+El Dorado,2025,0,192323,0.0000,Small,Other California
+Glenn,2006,12,27652,43.3965,Small,Central Valley
+Glenn,2007,7,27775,25.2025,Small,Central Valley
+Glenn,2008,1,28019,3.5690,Small,Central Valley
+Glenn,2009,0,28100,0.0000,Small,Central Valley
+Glenn,2010,2,28125,7.1111,Small,Central Valley
+Glenn,2011,1,28131,3.5548,Small,Central Valley
+Glenn,2012,7,27836,25.1473,Small,Central Valley
+Glenn,2013,9,27784,32.3927,Small,Central Valley
+Glenn,2014,10,27802,35.9686,Small,Central Valley
+Glenn,2015,19,27723,68.5352,Small,Central Valley
+Glenn,2016,6,27796,21.5858,Small,Central Valley
+Glenn,2017,0,27876,0.0000,Small,Central Valley
+Glenn,2018,2,27899,7.1687,Small,Central Valley
+Glenn,2019,0,28445,0.0000,Small,Central Valley
+Glenn,2020,1,28889,3.4615,Small,Central Valley
+Glenn,2021,2,28689,6.9713,Small,Central Valley
+Glenn,2022,1,28363,3.5257,Small,Central Valley
+Glenn,2023,4,28168,14.2005,Small,Central Valley
+Glenn,2024,1,28320,3.5311,Small,Central Valley
+Glenn,2025,1,28141,3.5535,Small,Central Valley
+Humboldt,2006,0,132093,0.0000,Small,Other California
+Humboldt,2007,0,132001,0.0000,Small,Other California
+Humboldt,2008,0,132657,0.0000,Small,Other California
+Humboldt,2009,0,133744,0.0000,Small,Other California
+Humboldt,2010,0,135010,0.0000,Small,Other California
+Humboldt,2011,0,135257,0.0000,Small,Other California
+Humboldt,2012,0,134597,0.0000,Small,Other California
+Humboldt,2013,0,134447,0.0000,Small,Other California
+Humboldt,2014,0,134556,0.0000,Small,Other California
+Humboldt,2015,0,135177,0.0000,Small,Other California
+Humboldt,2016,0,136477,0.0000,Small,Other California
+Humboldt,2017,0,136710,0.0000,Small,Other California
+Humboldt,2018,1,136502,0.7326,Small,Other California
+Humboldt,2019,0,135839,0.0000,Small,Other California
+Humboldt,2020,0,136298,0.0000,Small,Other California
+Humboldt,2021,0,135070,0.0000,Small,Other California
+Humboldt,2022,0,134979,0.0000,Small,Other California
+Humboldt,2023,0,133956,0.0000,Small,Other California
+Humboldt,2024,0,132324,0.0000,Small,Other California
+Humboldt,2025,0,131647,0.0000,Small,Other California
+Imperial,2006,1,160505,0.6230,Small,Southern California
+Imperial,2007,3,164596,1.8226,Small,Southern California
+Imperial,2008,0,167917,0.0000,Small,Southern California
+Imperial,2009,0,172008,0.0000,Small,Southern California
+Imperial,2010,0,174704,0.0000,Small,Southern California
+Imperial,2011,0,175731,0.0000,Small,Southern California
+Imperial,2012,1,176487,0.5666,Small,Southern California
+Imperial,2013,0,176301,0.0000,Small,Southern California
+Imperial,2014,1,177786,0.5625,Small,Southern California
+Imperial,2015,1,178701,0.5596,Small,Southern California
+Imperial,2016,0,179881,0.0000,Small,Southern California
+Imperial,2017,3,181250,1.6552,Small,Southern California
+Imperial,2018,0,181062,0.0000,Small,Southern California
+Imperial,2019,3,180439,1.6626,Small,Southern California
+Imperial,2020,1,179532,0.5570,Small,Southern California
+Imperial,2021,0,178809,0.0000,Small,Southern California
+Imperial,2022,0,179421,0.0000,Small,Southern California
+Imperial,2023,0,180683,0.0000,Small,Southern California
+Imperial,2024,0,182771,0.0000,Small,Southern California
+Imperial,2025,0,181411,0.0000,Small,Southern California
+Inyo,2006,0,18370,0.0000,Small,Other California
+Inyo,2007,0,18426,0.0000,Small,Other California
+Inyo,2008,0,18318,0.0000,Small,Other California
+Inyo,2009,0,18544,0.0000,Small,Other California
+Inyo,2010,0,18503,0.0000,Small,Other California
+Inyo,2011,0,18385,0.0000,Small,Other California
+Inyo,2012,0,18344,0.0000,Small,Other California
+Inyo,2013,0,18348,0.0000,Small,Other California
+Inyo,2014,0,18280,0.0000,Small,Other California
+Inyo,2015,0,18097,0.0000,Small,Other California
+Inyo,2016,0,17897,0.0000,Small,Other California
+Inyo,2017,4,17819,22.4479,Small,Other California
+Inyo,2018,0,17894,0.0000,Small,Other California
+Inyo,2019,0,17993,0.0000,Small,Other California
+Inyo,2020,0,18989,0.0000,Small,Other California
+Inyo,2021,0,18854,0.0000,Small,Other California
+Inyo,2022,0,18642,0.0000,Small,Other California
+Inyo,2023,0,18420,0.0000,Small,Other California
+Inyo,2024,0,18302,0.0000,Small,Other California
+Inyo,2025,0,18158,0.0000,Small,Other California
+Kings,2006,1,147712,0.6770,Small,Central Valley
+Kings,2007,7,150420,4.6536,Small,Central Valley
+Kings,2008,2,152027,1.3156,Small,Central Valley
+Kings,2009,3,152278,1.9701,Small,Central Valley
+Kings,2010,1,152342,0.6564,Small,Central Valley
+Kings,2011,1,151779,0.6589,Small,Central Valley
+Kings,2012,3,150884,1.9883,Small,Central Valley
+Kings,2013,1,150237,0.6656,Small,Central Valley
+Kings,2014,4,149373,2.6779,Small,Central Valley
+Kings,2015,0,149960,0.0000,Small,Central Valley
+Kings,2016,8,149269,5.3595,Small,Central Valley
+Kings,2017,4,149542,2.6748,Small,Central Valley
+Kings,2018,0,151221,0.0000,Small,Central Valley
+Kings,2019,3,152727,1.9643,Small,Central Valley
+Kings,2020,2,152813,1.3088,Small,Central Valley
+Kings,2021,8,152837,5.2343,Small,Central Valley
+Kings,2022,7,152763,4.5823,Small,Central Valley
+Kings,2023,9,153197,5.8748,Small,Central Valley
+Kings,2024,6,154119,3.8931,Small,Central Valley
+Kings,2025,9,154327,5.8318,Small,Central Valley
+Lake,2006,2,64202,3.1152,Small,Other California
+Lake,2007,0,64077,0.0000,Small,Other California
+Lake,2008,0,64392,0.0000,Small,Other California
+Lake,2009,0,64413,0.0000,Small,Other California
+Lake,2010,0,64736,0.0000,Small,Other California
+Lake,2011,0,64258,0.0000,Small,Other California
+Lake,2012,1,63966,1.5633,Small,Other California
+Lake,2013,0,63811,0.0000,Small,Other California
+Lake,2014,1,64056,1.5611,Small,Other California
+Lake,2015,2,64266,3.1121,Small,Other California
+Lake,2016,1,63912,1.5647,Small,Other California
+Lake,2017,0,64132,0.0000,Small,Other California
+Lake,2018,1,64394,1.5529,Small,Other California
+Lake,2019,0,64463,0.0000,Small,Other California
+Lake,2020,2,68208,2.9322,Small,Other California
+Lake,2021,0,68698,0.0000,Small,Other California
+Lake,2022,0,68271,0.0000,Small,Other California
+Lake,2023,6,68026,8.8202,Small,Other California
+Lake,2024,0,67880,0.0000,Small,Other California
+Lake,2025,0,67772,0.0000,Small,Other California
+Lassen,2006,0,34605,0.0000,Small,Other California
+Lassen,2007,0,35615,0.0000,Small,Other California
+Lassen,2008,0,35221,0.0000,Small,Other California
+Lassen,2009,0,35160,0.0000,Small,Other California
+Lassen,2010,0,34828,0.0000,Small,Other California
+Lassen,2011,0,34235,0.0000,Small,Other California
+Lassen,2012,0,33622,0.0000,Small,Other California
+Lassen,2013,0,32128,0.0000,Small,Other California
+Lassen,2014,0,31664,0.0000,Small,Other California
+Lassen,2015,0,31256,0.0000,Small,Other California
+Lassen,2016,0,30715,0.0000,Small,Other California
+Lassen,2017,0,30919,0.0000,Small,Other California
+Lassen,2018,0,30658,0.0000,Small,Other California
+Lassen,2019,0,30694,0.0000,Small,Other California
+Lassen,2020,0,32349,0.0000,Small,Other California
+Lassen,2021,0,31943,0.0000,Small,Other California
+Lassen,2022,0,30269,0.0000,Small,Other California
+Lassen,2023,0,28694,0.0000,Small,Other California
+Lassen,2024,0,28593,0.0000,Small,Other California
+Lassen,2025,0,28117,0.0000,Small,Other California
+Madera,2006,0,143622,0.0000,Small,Central Valley
+Madera,2007,2,146067,1.3692,Small,Central Valley
+Madera,2008,0,148359,0.0000,Small,Central Valley
+Madera,2009,1,149234,0.6701,Small,Central Valley
+Madera,2010,5,151006,3.3111,Small,Central Valley
+Madera,2011,2,151685,1.3185,Small,Central Valley
+Madera,2012,1,151520,0.6600,Small,Central Valley
+Madera,2013,3,151295,1.9829,Small,Central Valley
+Madera,2014,3,153357,1.9562,Small,Central Valley
+Madera,2015,4,153448,2.6067,Small,Central Valley
+Madera,2016,6,153694,3.9039,Small,Central Valley
+Madera,2017,2,155079,1.2897,Small,Central Valley
+Madera,2018,3,156373,1.9185,Small,Central Valley
+Madera,2019,3,156717,1.9143,Small,Central Valley
+Madera,2020,6,156396,3.8364,Small,Central Valley
+Madera,2021,3,159012,1.8867,Small,Central Valley
+Madera,2022,3,160377,1.8706,Small,Central Valley
+Madera,2023,9,163632,5.5001,Small,Central Valley
+Madera,2024,0,166132,0.0000,Small,Central Valley
+Madera,2025,1,167927,0.5955,Small,Central Valley
+Mariposa,2006,0,18219,0.0000,Small,Other California
+Mariposa,2007,0,18366,0.0000,Small,Other California
+Mariposa,2008,0,18412,0.0000,Small,Other California
+Mariposa,2009,0,18212,0.0000,Small,Other California
+Mariposa,2010,0,18302,0.0000,Small,Other California
+Mariposa,2011,0,18199,0.0000,Small,Other California
+Mariposa,2012,0,17912,0.0000,Small,Other California
+Mariposa,2013,0,17840,0.0000,Small,Other California
+Mariposa,2014,0,17745,0.0000,Small,Other California
+Mariposa,2015,0,17653,0.0000,Small,Other California
+Mariposa,2016,0,17498,0.0000,Small,Other California
+Mariposa,2017,0,17461,0.0000,Small,Other California
+Mariposa,2018,0,17361,0.0000,Small,Other California
+Mariposa,2019,0,17117,0.0000,Small,Other California
+Mariposa,2020,0,17130,0.0000,Small,Other California
+Mariposa,2021,0,17142,0.0000,Small,Other California
+Mariposa,2022,0,17066,0.0000,Small,Other California
+Mariposa,2023,0,16934,0.0000,Small,Other California
+Mariposa,2024,0,16948,0.0000,Small,Other California
+Mariposa,2025,0,16918,0.0000,Small,Other California
+Mendocino,2006,0,87345,0.0000,Small,Other California
+Mendocino,2007,2,87071,2.2970,Small,Other California
+Mendocino,2008,0,87468,0.0000,Small,Other California
+Mendocino,2009,0,87722,0.0000,Small,Other California
+Mendocino,2010,0,87796,0.0000,Small,Other California
+Mendocino,2011,0,87335,0.0000,Small,Other California
+Mendocino,2012,0,87293,0.0000,Small,Other California
+Mendocino,2013,0,87070,0.0000,Small,Other California
+Mendocino,2014,1,87247,1.1462,Small,Other California
+Mendocino,2015,2,87131,2.2954,Small,Other California
+Mendocino,2016,0,87319,0.0000,Small,Other California
+Mendocino,2017,0,87690,0.0000,Small,Other California
+Mendocino,2018,0,87549,0.0000,Small,Other California
+Mendocino,2019,0,86932,0.0000,Small,Other California
+Mendocino,2020,0,91348,0.0000,Small,Other California
+Mendocino,2021,0,91266,0.0000,Small,Other California
+Mendocino,2022,0,90033,0.0000,Small,Other California
+Mendocino,2023,0,89341,0.0000,Small,Other California
+Mendocino,2024,0,88939,0.0000,Small,Other California
+Mendocino,2025,0,88122,0.0000,Small,Other California
+Modoc,2006,2,9617,20.7965,Small,Other California
+Modoc,2007,0,9525,0.0000,Small,Other California
+Modoc,2008,0,9551,0.0000,Small,Other California
+Modoc,2009,0,9646,0.0000,Small,Other California
+Modoc,2010,0,9698,0.0000,Small,Other California
+Modoc,2011,0,9513,0.0000,Small,Other California
+Modoc,2012,0,9358,0.0000,Small,Other California
+Modoc,2013,0,9154,0.0000,Small,Other California
+Modoc,2014,0,9078,0.0000,Small,Other California
+Modoc,2015,0,9064,0.0000,Small,Other California
+Modoc,2016,0,8957,0.0000,Small,Other California
+Modoc,2017,0,8864,0.0000,Small,Other California
+Modoc,2018,0,8816,0.0000,Small,Other California
+Modoc,2019,0,8866,0.0000,Small,Other California
+Modoc,2020,0,8679,0.0000,Small,Other California
+Modoc,2021,0,8621,0.0000,Small,Other California
+Modoc,2022,0,8602,0.0000,Small,Other California
+Modoc,2023,0,8542,0.0000,Small,Other California
+Modoc,2024,0,8535,0.0000,Small,Other California
+Modoc,2025,0,8426,0.0000,Small,Other California
+Mono,2006,1,13743,7.2764,Small,Other California
+Mono,2007,0,13678,0.0000,Small,Other California
+Mono,2008,0,13862,0.0000,Small,Other California
+Mono,2009,0,14008,0.0000,Small,Other California
+Mono,2010,0,14256,0.0000,Small,Other California
+Mono,2011,0,14424,0.0000,Small,Other California
+Mono,2012,0,14328,0.0000,Small,Other California
+Mono,2013,0,14064,0.0000,Small,Other California
+Mono,2014,0,14130,0.0000,Small,Other California
+Mono,2015,0,14074,0.0000,Small,Other California
+Mono,2016,0,14256,0.0000,Small,Other California
+Mono,2017,0,14333,0.0000,Small,Other California
+Mono,2018,0,14400,0.0000,Small,Other California
+Mono,2019,0,14450,0.0000,Small,Other California
+Mono,2020,0,13222,0.0000,Small,Other California
+Mono,2021,0,13258,0.0000,Small,Other California
+Mono,2022,0,12982,0.0000,Small,Other California
+Mono,2023,0,13082,0.0000,Small,Other California
+Mono,2024,0,12692,0.0000,Small,Other California
+Mono,2025,0,12505,0.0000,Small,Other California
+Napa,2006,1,131440,0.7608,Small,Other California
+Napa,2007,1,132583,0.7542,Small,Other California
+Napa,2008,0,134093,0.0000,Small,Other California
+Napa,2009,0,135280,0.0000,Small,Other California
+Napa,2010,0,136752,0.0000,Small,Other California
+Napa,2011,0,137668,0.0000,Small,Other California
+Napa,2012,0,138504,0.0000,Small,Other California
+Napa,2013,1,139522,0.7167,Small,Other California
+Napa,2014,0,140331,0.0000,Small,Other California
+Napa,2015,0,140766,0.0000,Small,Other California
+Napa,2016,0,140778,0.0000,Small,Other California
+Napa,2017,0,139818,0.0000,Small,Other California
+Napa,2018,1,138620,0.7214,Small,Other California
+Napa,2019,0,137678,0.0000,Small,Other California
+Napa,2020,0,137481,0.0000,Small,Other California
+Napa,2021,0,136266,0.0000,Small,Other California
+Napa,2022,0,134499,0.0000,Small,Other California
+Napa,2023,0,133628,0.0000,Small,Other California
+Napa,2024,0,133115,0.0000,Small,Other California
+Napa,2025,0,132949,0.0000,Small,Other California
+Nevada,2006,1,97549,1.0251,Small,Other California
+Nevada,2007,0,97794,0.0000,Small,Other California
+Nevada,2008,0,98200,0.0000,Small,Other California
+Nevada,2009,0,98591,0.0000,Small,Other California
+Nevada,2010,0,98795,0.0000,Small,Other California
+Nevada,2011,0,98716,0.0000,Small,Other California
+Nevada,2012,0,98165,0.0000,Small,Other California
+Nevada,2013,0,97969,0.0000,Small,Other California
+Nevada,2014,0,98605,0.0000,Small,Other California
+Nevada,2015,2,98716,2.0260,Small,Other California
+Nevada,2016,0,98939,0.0000,Small,Other California
+Nevada,2017,0,99421,0.0000,Small,Other California
+Nevada,2018,1,99472,1.0053,Small,Other California
+Nevada,2019,0,99648,0.0000,Small,Other California
+Nevada,2020,0,102280,0.0000,Small,Other California
+Nevada,2021,0,103496,0.0000,Small,Other California
+Nevada,2022,0,102377,0.0000,Small,Other California
+Nevada,2023,1,102060,0.9798,Small,Other California
+Nevada,2024,0,102146,0.0000,Small,Other California
+Nevada,2025,1,101911,0.9812,Small,Other California
+Plumas,2006,0,20762,0.0000,Small,Other California
+Plumas,2007,0,20667,0.0000,Small,Other California
+Plumas,2008,0,20410,0.0000,Small,Other California
+Plumas,2009,0,20169,0.0000,Small,Other California
+Plumas,2010,0,19915,0.0000,Small,Other California
+Plumas,2011,0,19720,0.0000,Small,Other California
+Plumas,2012,0,19380,0.0000,Small,Other California
+Plumas,2013,0,18901,0.0000,Small,Other California
+Plumas,2014,0,18631,0.0000,Small,Other California
+Plumas,2015,0,18435,0.0000,Small,Other California
+Plumas,2016,0,18691,0.0000,Small,Other California
+Plumas,2017,0,18680,0.0000,Small,Other California
+Plumas,2018,0,18830,0.0000,Small,Other California
+Plumas,2019,0,19052,0.0000,Small,Other California
+Plumas,2020,0,19745,0.0000,Small,Other California
+Plumas,2021,0,19984,0.0000,Small,Other California
+Plumas,2022,0,19396,0.0000,Small,Other California
+Plumas,2023,0,19088,0.0000,Small,Other California
+Plumas,2024,0,18773,0.0000,Small,Other California
+Plumas,2025,0,18583,0.0000,Small,Other California
+San Benito,2006,0,54124,0.0000,Small,Other California
+San Benito,2007,0,54072,0.0000,Small,Other California
+San Benito,2008,0,54267,0.0000,Small,Other California
+San Benito,2009,0,54436,0.0000,Small,Other California
+San Benito,2010,0,55544,0.0000,Small,Other California
+San Benito,2011,0,56094,0.0000,Small,Other California
+San Benito,2012,0,56704,0.0000,Small,Other California
+San Benito,2013,0,57320,0.0000,Small,Other California
+San Benito,2014,0,57891,0.0000,Small,Other California
+San Benito,2015,0,58276,0.0000,Small,Other California
+San Benito,2016,0,59270,0.0000,Small,Other California
+San Benito,2017,0,60190,0.0000,Small,Other California
+San Benito,2018,0,61415,0.0000,Small,Other California
+San Benito,2019,0,62803,0.0000,Small,Other California
+San Benito,2020,0,64525,0.0000,Small,Other California
+San Benito,2021,0,66694,0.0000,Small,Other California
+San Benito,2022,0,67674,0.0000,Small,Other California
+San Benito,2023,0,68267,0.0000,Small,Other California
+San Benito,2024,0,69085,0.0000,Small,Other California
+San Benito,2025,0,70082,0.0000,Small,Other California
+Shasta,2006,4,176166,2.2706,Small,Central Valley
+Shasta,2007,9,176548,5.0978,Small,Central Valley
+Shasta,2008,1,177247,0.5642,Small,Central Valley
+Shasta,2009,0,177279,0.0000,Small,Central Valley
+Shasta,2010,0,177277,0.0000,Small,Central Valley
+Shasta,2011,0,177613,0.0000,Small,Central Valley
+Shasta,2012,1,177908,0.5621,Small,Central Valley
+Shasta,2013,1,178447,0.5604,Small,Central Valley
+Shasta,2014,2,178904,1.1179,Small,Central Valley
+Shasta,2015,3,178386,1.6817,Small,Central Valley
+Shasta,2016,1,178592,0.5599,Small,Central Valley
+Shasta,2017,1,179403,0.5574,Small,Central Valley
+Shasta,2018,1,179666,0.5566,Small,Central Valley
+Shasta,2019,0,179645,0.0000,Small,Central Valley
+Shasta,2020,2,182191,1.0977,Small,Central Valley
+Shasta,2021,3,182323,1.6454,Small,Central Valley
+Shasta,2022,1,180957,0.5526,Small,Central Valley
+Shasta,2023,6,180695,3.3205,Small,Central Valley
+Shasta,2024,1,181392,0.5513,Small,Central Valley
+Shasta,2025,0,181648,0.0000,Small,Central Valley
+Sierra,2006,0,3424,0.0000,Small,Other California
+Sierra,2007,0,3373,0.0000,Small,Other California
+Sierra,2008,0,3320,0.0000,Small,Other California
+Sierra,2009,0,3248,0.0000,Small,Other California
+Sierra,2010,0,3220,0.0000,Small,Other California
+Sierra,2011,0,3100,0.0000,Small,Other California
+Sierra,2012,0,3068,0.0000,Small,Other California
+Sierra,2013,0,3031,0.0000,Small,Other California
+Sierra,2014,0,2976,0.0000,Small,Other California
+Sierra,2015,0,2990,0.0000,Small,Other California
+Sierra,2016,0,2956,0.0000,Small,Other California
+Sierra,2017,0,3008,0.0000,Small,Other California
+Sierra,2018,0,2961,0.0000,Small,Other California
+Sierra,2019,0,2959,0.0000,Small,Other California
+Sierra,2020,0,3226,0.0000,Small,Other California
+Sierra,2021,0,3291,0.0000,Small,Other California
+Sierra,2022,0,3203,0.0000,Small,Other California
+Sierra,2023,0,3160,0.0000,Small,Other California
+Sierra,2024,0,3121,0.0000,Small,Other California
+Sierra,2025,0,3098,0.0000,Small,Other California
+Siskiyou,2006,0,44487,0.0000,Small,Other California
+Siskiyou,2007,0,44465,0.0000,Small,Other California
+Siskiyou,2008,0,44780,0.0000,Small,Other California
+Siskiyou,2009,0,44788,0.0000,Small,Other California
+Siskiyou,2010,0,44941,0.0000,Small,Other California
+Siskiyou,2011,0,44622,0.0000,Small,Other California
+Siskiyou,2012,0,44091,0.0000,Small,Other California
+Siskiyou,2013,1,43550,2.2962,Small,Other California
+Siskiyou,2014,0,43357,0.0000,Small,Other California
+Siskiyou,2015,1,43275,2.3108,Small,Other California
+Siskiyou,2016,0,43402,0.0000,Small,Other California
+Siskiyou,2017,0,43647,0.0000,Small,Other California
+Siskiyou,2018,0,43624,0.0000,Small,Other California
+Siskiyou,2019,0,43663,0.0000,Small,Other California
+Siskiyou,2020,0,43983,0.0000,Small,Other California
+Siskiyou,2021,0,44058,0.0000,Small,Other California
+Siskiyou,2022,0,43602,0.0000,Small,Other California
+Siskiyou,2023,0,42856,0.0000,Small,Other California
+Siskiyou,2024,0,42490,0.0000,Small,Other California
+Siskiyou,2025,1,42013,2.3802,Small,Other California
+Sutter,2006,12,91112,13.1706,Small,Central Valley
+Sutter,2007,3,92959,3.2272,Small,Central Valley
+Sutter,2008,0,93855,0.0000,Small,Central Valley
+Sutter,2009,0,94366,0.0000,Small,Central Valley
+Sutter,2010,0,94742,0.0000,Small,Central Valley
+Sutter,2011,0,94466,0.0000,Small,Central Valley
+Sutter,2012,8,94153,8.4968,Small,Central Valley
+Sutter,2013,10,94457,10.5868,Small,Central Valley
+Sutter,2014,8,94721,8.4459,Small,Central Valley
+Sutter,2015,2,95224,2.1003,Small,Central Valley
+Sutter,2016,12,95769,12.5302,Small,Central Valley
+Sutter,2017,2,96161,2.0798,Small,Central Valley
+Sutter,2018,1,96348,1.0379,Small,Central Valley
+Sutter,2019,0,96910,0.0000,Small,Central Valley
+Sutter,2020,1,99463,1.0054,Small,Central Valley
+Sutter,2021,0,99214,0.0000,Small,Central Valley
+Sutter,2022,1,98657,1.0136,Small,Central Valley
+Sutter,2023,7,98693,7.0927,Small,Central Valley
+Sutter,2024,1,98933,1.0108,Small,Central Valley
+Sutter,2025,2,98787,2.0246,Small,Central Valley
+Tehama,2006,3,61587,4.8712,Small,Central Valley
+Tehama,2007,4,62147,6.4364,Small,Central Valley
+Tehama,2008,4,62648,6.3849,Small,Central Valley
+Tehama,2009,0,62891,0.0000,Small,Central Valley
+Tehama,2010,0,63562,0.0000,Small,Central Valley
+Tehama,2011,1,63337,1.5789,Small,Central Valley
+Tehama,2012,4,63213,6.3278,Small,Central Valley
+Tehama,2013,3,62878,4.7711,Small,Central Valley
+Tehama,2014,4,62797,6.3697,Small,Central Valley
+Tehama,2015,5,63150,7.9177,Small,Central Valley
+Tehama,2016,5,63468,7.8780,Small,Central Valley
+Tehama,2017,1,63827,1.5667,Small,Central Valley
+Tehama,2018,2,63904,3.1297,Small,Central Valley
+Tehama,2019,0,65186,0.0000,Small,Central Valley
+Tehama,2020,2,65760,3.0414,Small,Central Valley
+Tehama,2021,0,65479,0.0000,Small,Central Valley
+Tehama,2022,3,65312,4.5933,Small,Central Valley
+Tehama,2023,0,65048,0.0000,Small,Central Valley
+Tehama,2024,1,64767,1.5440,Small,Central Valley
+Tehama,2025,0,64665,0.0000,Small,Central Valley
+Trinity,2006,0,13634,0.0000,Small,Other California
+Trinity,2007,0,13648,0.0000,Small,Other California
+Trinity,2008,0,13656,0.0000,Small,Other California
+Trinity,2009,0,13762,0.0000,Small,Other California
+Trinity,2010,0,13755,0.0000,Small,Other California
+Trinity,2011,0,13685,0.0000,Small,Other California
+Trinity,2012,0,13494,0.0000,Small,Other California
+Trinity,2013,0,13427,0.0000,Small,Other California
+Trinity,2014,0,13126,0.0000,Small,Other California
+Trinity,2015,0,13094,0.0000,Small,Other California
+Trinity,2016,0,12827,0.0000,Small,Other California
+Trinity,2017,0,12727,0.0000,Small,Other California
+Trinity,2018,0,12598,0.0000,Small,Other California
+Trinity,2019,0,12337,0.0000,Small,Other California
+Trinity,2020,0,16099,0.0000,Small,Other California
+Trinity,2021,0,16110,0.0000,Small,Other California
+Trinity,2022,0,15813,0.0000,Small,Other California
+Trinity,2023,0,15690,0.0000,Small,Other California
+Trinity,2024,0,15697,0.0000,Small,Other California
+Trinity,2025,0,15720,0.0000,Small,Other California
+Tuolumne,2006,0,56680,0.0000,Small,Other California
+Tuolumne,2007,0,56339,0.0000,Small,Other California
+Tuolumne,2008,0,56320,0.0000,Small,Other California
+Tuolumne,2009,0,55845,0.0000,Small,Other California
+Tuolumne,2010,0,55164,0.0000,Small,Other California
+Tuolumne,2011,0,54808,0.0000,Small,Other California
+Tuolumne,2012,0,54201,0.0000,Small,Other California
+Tuolumne,2013,0,53975,0.0000,Small,Other California
+Tuolumne,2014,0,53830,0.0000,Small,Other California
+Tuolumne,2015,0,53599,0.0000,Small,Other California
+Tuolumne,2016,0,53729,0.0000,Small,Other California
+Tuolumne,2017,0,53953,0.0000,Small,Other California
+Tuolumne,2018,1,54250,1.8433,Small,Other California
+Tuolumne,2019,0,54290,0.0000,Small,Other California
+Tuolumne,2020,0,55369,0.0000,Small,Other California
+Tuolumne,2021,0,55135,0.0000,Small,Other California
+Tuolumne,2022,0,53987,0.0000,Small,Other California
+Tuolumne,2023,0,54172,0.0000,Small,Other California
+Tuolumne,2024,0,54185,0.0000,Small,Other California
+Tuolumne,2025,2,53160,3.7622,Small,Other California
+Yolo,2006,26,189615,13.7120,Small,Central Valley
+Yolo,2007,2,194339,1.0291,Small,Central Valley
+Yolo,2008,1,197154,0.5072,Small,Central Valley
+Yolo,2009,2,199791,1.0010,Small,Central Valley
+Yolo,2010,0,201061,0.0000,Small,Central Valley
+Yolo,2011,0,201931,0.0000,Small,Central Valley
+Yolo,2012,10,204558,4.8886,Small,Central Valley
+Yolo,2013,6,206267,2.9089,Small,Central Valley
+Yolo,2014,15,208368,7.1988,Small,Central Valley
+Yolo,2015,8,211998,3.7736,Small,Central Valley
+Yolo,2016,16,215569,7.4222,Small,Central Valley
+Yolo,2017,6,218470,2.7464,Small,Central Valley
+Yolo,2018,10,220082,4.5438,Small,Central Valley
+Yolo,2019,0,220019,0.0000,Small,Central Valley
+Yolo,2020,4,217760,1.8369,Small,Central Valley
+Yolo,2021,3,213524,1.4050,Small,Central Valley
+Yolo,2022,3,222854,1.3462,Small,Central Valley
+Yolo,2023,39,221962,17.5706,Small,Central Valley
+Yolo,2024,9,223260,4.0312,Small,Central Valley
+Yolo,2025,1,224410,0.4456,Small,Central Valley
+Yuba,2006,5,69272,7.2179,Small,Central Valley
+Yuba,2007,0,70761,0.0000,Small,Central Valley
+Yuba,2008,0,71773,0.0000,Small,Central Valley
+Yuba,2009,1,71607,1.3965,Small,Central Valley
+Yuba,2010,0,72345,0.0000,Small,Central Valley
+Yuba,2011,3,72480,4.1391,Small,Central Valley
+Yuba,2012,4,72770,5.4968,Small,Central Valley
+Yuba,2013,9,73082,12.3149,Small,Central Valley
+Yuba,2014,6,73527,8.1603,Small,Central Valley
+Yuba,2015,10,74039,13.5064,Small,Central Valley
+Yuba,2016,11,74920,14.6823,Small,Central Valley
+Yuba,2017,1,76575,1.3059,Small,Central Valley
+Yuba,2018,2,77418,2.5834,Small,Central Valley
+Yuba,2019,0,78549,0.0000,Small,Central Valley
+Yuba,2020,0,81996,0.0000,Small,Central Valley
+Yuba,2021,0,83090,0.0000,Small,Central Valley
+Yuba,2022,1,84355,1.1855,Small,Central Valley
+Yuba,2023,5,85709,5.8337,Small,Central Valley
+Yuba,2024,4,87441,4.5745,Small,Central Valley
+Yuba,2025,0,88691,0.0000,Small,Central Valley

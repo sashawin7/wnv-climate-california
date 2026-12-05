@@ -1,0 +1,36 @@
+MANIFEST for stage1 - written 2026-11-13T18:01:46+00:00
+Paths relative to model_prediction/. Timestamps are last-modified, UTC.
+Not listed: .cache/ (tool caches: R temp dir, matplotlib font cache).
+
+     bytes  modified_utc               sha256                                                            path
+      9033  2026-11-13T17:09:40+00:00  92e601e43022bd3b1fd86386c2fb1351cd2d23db2f763e5a0be71db6ca6e143c  ANALYSIS_PLAN_frozen_2026-11-13.md
+       101  2026-11-13T17:12:55+00:00  30633f61ac2ac57689c02da99a6087813ae80b6658fc1b7a2c0236d337a3a079  ANALYSIS_PLAN_frozen_2026-11-13.sha256
+      6104  2026-11-13T17:59:02+00:00  009ee65c619d49a4278da70eee62bd99721c30aa14ab02dccb5590638b9032c1  DEVIATIONS.md
+     28478  2026-11-13T18:00:38+00:00  58c042da75b8bc19102988a51301ea18468ba189299074213721a9b7ce7c7117  STAGE1_PROPOSAL.md
+      1761  2026-11-13T18:00:48+00:00  c2d068fd5d07b11c5cb7895e8deb4d5fd6580ec97cd8b4765630e65ea263d740  run_all
+     22443  2026-11-13T17:58:28+00:00  0b03b767b3cdaf46b818b9177281fcbe320c6a604f9933223837942d677dba17  src/stage1_data_review.py
+      3951  2026-11-13T17:24:28+00:00  4703673bd75a5277d691087127bcf76e9d3f69cebc5c3108e1550a85721d2369  src/stage1_timed_fit.R
+      4283  2026-11-13T17:57:11+00:00  dde13d6d12a0cc1f90cda77243705e80eeba9e277b81005318f398e88cce023d  src/stage1_timed_fit_bam.R
+      2818  2026-11-13T18:01:36+00:00  9f1f069ff018397409dd2be25040ac50800f47864ed83f5a166676170d0361b5  src/write_manifest.py
+      2392  2026-11-13T18:00:54+00:00  4ce0c2f5bfd3d92c497701645e6ce84e8d02d16face8301eddc658fc5c06331f  outputs/environment/python_packages.txt
+        15  2026-11-13T18:00:54+00:00  d02194b246c67f83b1f04b5702bdf7d0d1662dcc86fe203f649efc7e8230d672  outputs/environment/python_version.txt
+       741  2026-11-13T18:00:55+00:00  e0f391237f939893f8f649db9e02fde253158a80fcbbbb8da02a78c0955100c9  outputs/environment/R_sessionInfo.txt
+      7736  2026-11-13T17:58:36+00:00  61a56e4d0543779f0ff3043c01dfea5d0deebdddcd835e124ba0b2ac20d6c40a  outputs/stage1/county_burden.csv
+      5173  2026-11-13T17:58:39+00:00  10320b88280b59bc657fad8e893343861d16a46edcb3198f35066ab18bb67af7  outputs/stage1/data_review_log.txt
+       345  2026-11-13T17:58:32+00:00  ef96d66a69ceaaf8b880a9e04697798d807897f03f774ee6f3f27a2bc29ba744  outputs/stage1/download_dates_by_source.csv
+     26266  2026-11-13T17:58:38+00:00  2ed1e74e4cf0bb0a2008c9e165eadf4593a1bf1194027125182a0cf8272c67da  outputs/stage1/fig_s1_season_totals.png
+    103753  2026-11-13T17:58:39+00:00  ee959d87d0bd30847b27c48ba1ff49c5a7eef53943a2a279e47bcc725ed65d76  outputs/stage1/fig_s2_seasonal_curves.png
+       700  2026-11-13T17:58:35+00:00  a5add6f4553a1f6944e3d25c608d49f3d6a40511dd38a8133639c76952253abb  outputs/stage1/lag_completeness_by_season.csv
+     18799  2026-11-13T17:26:12+00:00  551cdb9b26fd51880d026bdecb97149154d3bdcff2a5775d48f678c89e4eea1d  outputs/stage1/LITERATURE_REVIEW.md
+      1404  2026-11-13T17:58:39+00:00  18ffd1d297ea2a04d19b95638e933a0ab856fbe33a533466c5d6da866e3d148e  outputs/stage1/provenance.json
+      8772  2026-11-13T18:01:35+00:00  c97f894e5a3a9453f17cff7f89b76cde29f329cbdf7daca664f3f89413423478  outputs/stage1/REPORT.md
+       853  2026-11-13T17:58:35+00:00  7db45293b9437d8f00212d1ea68cf3724881383c48321d0d60bf1767d71a35c3  outputs/stage1/season_totals.csv
+       249  2026-11-13T17:58:36+00:00  f65d736e69aabaee6dd937043209871aeb31011b36c0a5199f024bd09e51692a  outputs/stage1/seasonal_profile_statewide.csv
+       322  2026-11-13T17:58:36+00:00  8bf9064f07d7d2a39658a8f4d3acd3cc5e49edd647409960ef84b75db4c0ae1b  outputs/stage1/seasonal_timing_top11.csv
+       667  2026-11-13T17:57:45+00:00  14ae3ce51db3459768008311e8fd1136810c801acb2ba530fff401c98698ea5a  outputs/stage1/timed_fit.txt
+       367  2026-11-13T17:58:36+00:00  06b79574c67a96e19847ee0731d56dba810c2b6b6428d77686bad8cf0774d499  outputs/stage1/weather_cross_correlation.csv
+       472  2026-11-13T17:58:36+00:00  e2a51223a2e7d1b9451a37b5dfdb5cc6663a604bafb8771674e442403d9f48af  outputs/stage1/weather_lag_correlation.csv
+       191  2026-11-13T17:58:36+00:00  8ad125a3c0c6151b01f7140909a517cae098c3b523578ec49ebf0c180bba0aae  outputs/stage1/weather_seasonal_share.csv
+      1260  2026-11-13T17:58:36+00:00  6aac81a821b1a62d95831b3d86991ed9ff0e8c1d1b59de627506980b867bd4ab  outputs/stage1/weather_statewide_season_means.csv
+      1030  2026-11-13T17:58:36+00:00  51c9c8056ee88b6b6ff3dd6dc3591ec5bdf8f962c76e4c92ac13457b3d0280db  outputs/stage1/weather_summary.csv
+       228  2026-11-13T17:58:36+00:00  465209defdb2b9b76242b6d3eea826ef7f77ef51ecf9adb05a02c3b6e7f06d29  outputs/stage1/weekly_count_distribution.csv

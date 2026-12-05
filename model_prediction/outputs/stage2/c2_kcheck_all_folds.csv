@@ -1,0 +1,841 @@
+model,season,term,kprime,edf,kindex,pvalue,rule,flag,stage
+S,2006,s(county),58,49.5033237428909,,,not applicable,False,initial
+S,2006,s(week),9,5.85969931502548,0.852058355886406,0.0175,k.check,True,initial
+S,2006,s(county),58,49.5028868454992,,,not applicable,False,after doubling
+S,2006,s(week),19,6.50484412645298,0.852285365586255,0.0175,k.check,True,after doubling
+S,2007,s(county),58,50.1186969996895,,,not applicable,False,initial
+S,2007,s(week),9,6.19126961540251,0.842252497031452,0.0025,k.check,True,initial
+S,2007,s(county),58,50.1181537569595,,,not applicable,False,after doubling
+S,2007,s(week),19,7.00628215579783,0.842573751521382,0.0025,k.check,True,after doubling
+S,2008,s(county),58,50.2765131098558,,,not applicable,False,initial
+S,2008,s(week),9,5.85372937284486,0.841773831386888,0.0025,k.check,True,initial
+S,2008,s(county),58,50.2760037204322,,,not applicable,False,after doubling
+S,2008,s(week),19,6.56792533386509,0.842108617549436,0.005,k.check,True,after doubling
+S,2009,s(county),58,50.3264665071495,,,not applicable,False,initial
+S,2009,s(week),9,5.97503014763434,0.83245834042645,0.0,k.check,True,initial
+S,2009,s(county),58,50.3260581483162,,,not applicable,False,after doubling
+S,2009,s(week),19,6.64626715418079,0.832643934019045,0.0,k.check,True,after doubling
+S,2010,s(county),58,50.3249627879498,,,not applicable,False,initial
+S,2010,s(week),9,6.00499352509987,0.840637713305334,0.005,k.check,True,initial
+S,2010,s(county),58,50.3245316913953,,,not applicable,False,after doubling
+S,2010,s(week),19,6.71008795224622,0.840829811659637,0.0025,k.check,True,after doubling
+S,2011,s(county),58,50.2731001876477,,,not applicable,False,initial
+S,2011,s(week),9,5.9406263629673,0.844547333070018,0.0025,k.check,True,initial
+S,2011,s(county),58,50.2726520436364,,,not applicable,False,after doubling
+S,2011,s(week),19,6.61166603784005,0.844741757606031,0.0025,k.check,True,after doubling
+S,2012,s(county),58,50.2030658772638,,,not applicable,False,initial
+S,2012,s(week),9,6.00381562643425,0.855445519155533,0.0075,k.check,True,initial
+S,2012,s(county),58,50.2025226856924,,,not applicable,False,after doubling
+S,2012,s(week),19,6.68281811317581,0.855592697655881,0.01,k.check,True,after doubling
+S,2013,s(county),58,50.1650462571216,,,not applicable,False,initial
+S,2013,s(week),9,5.87796682184364,0.844845942802706,0.0,k.check,True,initial
+S,2013,s(county),58,50.1645950442026,,,not applicable,False,after doubling
+S,2013,s(week),19,6.53260686050341,0.845094709260974,0.0,k.check,True,after doubling
+S,2014,s(county),58,50.1492989567368,,,not applicable,False,initial
+S,2014,s(week),9,6.02388447864911,0.858738088147972,0.005,k.check,True,initial
+S,2014,s(county),58,50.1487944975608,,,not applicable,False,after doubling
+S,2014,s(week),19,6.81953753821623,0.858999055679088,0.005,k.check,True,after doubling
+S,2015,s(county),58,50.0796273178024,,,not applicable,False,initial
+S,2015,s(week),9,5.76953416897519,0.851002511491632,0.0,k.check,True,initial
+S,2015,s(county),58,50.0792754287739,,,not applicable,False,after doubling
+S,2015,s(week),19,6.37324932741069,0.851144265304052,0.0,k.check,True,after doubling
+S,2016,s(county),58,50.1671228913036,,,not applicable,False,initial
+S,2016,s(week),9,5.89333887324707,0.831498686026512,0.0,k.check,True,initial
+S,2016,s(county),58,50.1667018891301,,,not applicable,False,after doubling
+S,2016,s(week),19,6.54036203150136,0.831639925205847,0.0,k.check,True,after doubling
+S,2017,s(county),58,49.926482534391,,,not applicable,False,initial
+S,2017,s(week),9,5.92502981533369,0.829479954414667,0.0,k.check,True,initial
+S,2017,s(county),58,49.9260282957493,,,not applicable,False,after doubling
+S,2017,s(week),19,6.59892543490716,0.829593899964756,0.0,k.check,True,after doubling
+S,2018,s(county),58,50.1558962870901,,,not applicable,False,initial
+S,2018,s(week),9,5.90317407287218,0.829814783572269,0.0,k.check,True,initial
+S,2018,s(county),58,50.155494504742,,,not applicable,False,after doubling
+S,2018,s(week),19,6.63231415521681,0.829940796591721,0.0,k.check,True,after doubling
+S,2019,s(county),58,50.2489987244053,,,not applicable,False,initial
+S,2019,s(week),9,5.9515253146897,0.835554580156691,0.0,k.check,True,initial
+S,2019,s(county),58,50.2486875028419,,,not applicable,False,after doubling
+S,2019,s(week),19,6.57807039342268,0.835665151190313,0.0,k.check,True,after doubling
+S,2020,s(county),58,50.2969053826744,,,not applicable,False,initial
+S,2020,s(week),9,5.9646607638286,0.834252014730504,0.0,k.check,True,initial
+S,2020,s(county),58,50.2964237805309,,,not applicable,False,after doubling
+S,2020,s(week),19,6.67701401086186,0.834454095823487,0.0,k.check,True,after doubling
+S,2021,s(county),58,50.2841242337253,,,not applicable,False,initial
+S,2021,s(week),9,6.00347362886115,0.838705903582962,0.0025,k.check,True,initial
+S,2021,s(county),58,50.2837566329728,,,not applicable,False,after doubling
+S,2021,s(week),19,6.68046372027005,0.838826122269824,0.0025,k.check,True,after doubling
+S,2022,s(county),58,50.2953513718509,,,not applicable,False,initial
+S,2022,s(week),9,6.01513394619693,0.8329321942979,0.0,k.check,True,initial
+S,2022,s(county),58,50.2949429632577,,,not applicable,False,after doubling
+S,2022,s(week),19,6.70125187869358,0.833033702768284,0.0,k.check,True,after doubling
+S,2023,s(county),58,50.0943965348321,,,not applicable,False,initial
+S,2023,s(week),9,5.90147718372237,0.829871844453699,0.0,k.check,True,initial
+S,2023,s(county),58,50.0939845874727,,,not applicable,False,after doubling
+S,2023,s(week),19,6.53468762674519,0.829961318827824,0.0,k.check,True,after doubling
+S,2024,s(county),58,50.2711138101646,,,not applicable,False,initial
+S,2024,s(week),9,5.96311387408283,0.837922163000669,0.0,k.check,True,initial
+S,2024,s(county),58,50.2706629500321,,,not applicable,False,after doubling
+S,2024,s(week),19,6.65752417532585,0.838082814139953,0.0,k.check,True,after doubling
+S,2025,s(county),58,50.1950360120474,,,not applicable,False,initial
+S,2025,s(week),9,5.99971363804923,0.838574247430339,0.0,k.check,True,initial
+S,2025,s(county),58,50.1945935691595,,,not applicable,False,after doubling
+S,2025,s(week),19,6.69805574069181,0.838699486652225,0.0,k.check,True,after doubling
+W,2006,s(county),58,46.6445419864646,,,not applicable,False,initial
+W,2006,"te(Tm,Lm)",24,14.2652843263355,,,edf>=0.9k',False,initial
+W,2006,"te(Hm,Lm)",23,10.0199223958292,,,edf>=0.9k',False,initial
+W,2006,"te(Pm,Lm)",23,7.98799631278249,,,edf>=0.9k',False,initial
+W,2007,s(county),58,48.2056811458538,,,not applicable,False,initial
+W,2007,"te(Tm,Lm)",24,13.9615183823165,,,edf>=0.9k',False,initial
+W,2007,"te(Hm,Lm)",23,8.60073002753714,,,edf>=0.9k',False,initial
+W,2007,"te(Pm,Lm)",23,7.88855068864651,,,edf>=0.9k',False,initial
+W,2008,s(county),58,48.2907827569362,,,not applicable,False,initial
+W,2008,"te(Tm,Lm)",24,14.1382591118707,,,edf>=0.9k',False,initial
+W,2008,"te(Hm,Lm)",23,11.4692418944948,,,edf>=0.9k',False,initial
+W,2008,"te(Pm,Lm)",23,8.86939861457631,,,edf>=0.9k',False,initial
+W,2009,s(county),58,48.2905197751788,,,not applicable,False,initial
+W,2009,"te(Tm,Lm)",24,14.1199428210302,,,edf>=0.9k',False,initial
+W,2009,"te(Hm,Lm)",23,10.0270776460833,,,edf>=0.9k',False,initial
+W,2009,"te(Pm,Lm)",23,8.00863167954734,,,edf>=0.9k',False,initial
+W,2010,s(county),58,47.9703553384852,,,not applicable,False,initial
+W,2010,"te(Tm,Lm)",24,14.3895882628814,,,edf>=0.9k',False,initial
+W,2010,"te(Hm,Lm)",23,10.1441782154232,,,edf>=0.9k',False,initial
+W,2010,"te(Pm,Lm)",23,8.26181718874392,,,edf>=0.9k',False,initial
+W,2011,s(county),58,48.7918402913276,,,not applicable,False,initial
+W,2011,"te(Tm,Lm)",24,14.2059758771521,,,edf>=0.9k',False,initial
+W,2011,"te(Hm,Lm)",23,10.0168473956798,,,edf>=0.9k',False,initial
+W,2011,"te(Pm,Lm)",23,8.03279210066176,,,edf>=0.9k',False,initial
+W,2012,s(county),58,48.1000476963673,,,not applicable,False,initial
+W,2012,"te(Tm,Lm)",24,13.7950966329938,,,edf>=0.9k',False,initial
+W,2012,"te(Hm,Lm)",23,8.40460499979855,,,edf>=0.9k',False,initial
+W,2012,"te(Pm,Lm)",23,8.34297562564561,,,edf>=0.9k',False,initial
+W,2013,s(county),58,46.2028603851998,,,not applicable,False,initial
+W,2013,"te(Tm,Lm)",24,12.9389006586378,,,edf>=0.9k',False,initial
+W,2013,"te(Hm,Lm)",23,9.15710176547367,,,edf>=0.9k',False,initial
+W,2013,"te(Pm,Lm)",23,7.60512789788337,,,edf>=0.9k',False,initial
+W,2014,s(county),58,47.7688351047307,,,not applicable,False,initial
+W,2014,"te(Tm,Lm)",24,13.8599145513065,,,edf>=0.9k',False,initial
+W,2014,"te(Hm,Lm)",23,9.92119096893221,,,edf>=0.9k',False,initial
+W,2014,"te(Pm,Lm)",23,8.56737501314572,,,edf>=0.9k',False,initial
+W,2015,s(county),58,46.1404713639416,,,not applicable,False,initial
+W,2015,"te(Tm,Lm)",24,12.3679979849362,,,edf>=0.9k',False,initial
+W,2015,"te(Hm,Lm)",23,10.6480694912358,,,edf>=0.9k',False,initial
+W,2015,"te(Pm,Lm)",23,8.10637876785405,,,edf>=0.9k',False,initial
+W,2016,s(county),58,46.5210362647391,,,not applicable,False,initial
+W,2016,"te(Tm,Lm)",24,12.6916058872168,,,edf>=0.9k',False,initial
+W,2016,"te(Hm,Lm)",23,9.99484518383844,,,edf>=0.9k',False,initial
+W,2016,"te(Pm,Lm)",23,8.41332148896876,,,edf>=0.9k',False,initial
+W,2017,s(county),58,48.3356788013526,,,not applicable,False,initial
+W,2017,"te(Tm,Lm)",24,13.8398647595071,,,edf>=0.9k',False,initial
+W,2017,"te(Hm,Lm)",23,9.94272388492116,,,edf>=0.9k',False,initial
+W,2017,"te(Pm,Lm)",23,8.74584936135101,,,edf>=0.9k',False,initial
+W,2018,s(county),58,55.6400744908299,,,not applicable,False,initial
+W,2018,"te(Tm,Lm)",24,13.8273397994986,,,edf>=0.9k',False,initial
+W,2018,"te(Hm,Lm)",23,8.87946766279944,,,edf>=0.9k',False,initial
+W,2018,"te(Pm,Lm)",23,5.19765774418859,,,edf>=0.9k',False,initial
+W,2019,s(county),58,47.9131490572631,,,not applicable,False,initial
+W,2019,"te(Tm,Lm)",24,13.5276691160679,,,edf>=0.9k',False,initial
+W,2019,"te(Hm,Lm)",23,11.3744448767447,,,edf>=0.9k',False,initial
+W,2019,"te(Pm,Lm)",23,8.43007345195143,,,edf>=0.9k',False,initial
+W,2020,s(county),58,46.8813634833112,,,not applicable,False,initial
+W,2020,"te(Tm,Lm)",24,13.1900807302323,,,edf>=0.9k',False,initial
+W,2020,"te(Hm,Lm)",23,10.0639733792989,,,edf>=0.9k',False,initial
+W,2020,"te(Pm,Lm)",23,7.92598004384941,,,edf>=0.9k',False,initial
+W,2021,s(county),58,47.5075488845407,,,not applicable,False,initial
+W,2021,"te(Tm,Lm)",24,14.0366585038958,,,edf>=0.9k',False,initial
+W,2021,"te(Hm,Lm)",23,10.1704663647521,,,edf>=0.9k',False,initial
+W,2021,"te(Pm,Lm)",23,8.13141386690125,,,edf>=0.9k',False,initial
+W,2022,s(county),58,47.833589801049,,,not applicable,False,initial
+W,2022,"te(Tm,Lm)",24,13.9215851109159,,,edf>=0.9k',False,initial
+W,2022,"te(Hm,Lm)",23,9.59120453629684,,,edf>=0.9k',False,initial
+W,2022,"te(Pm,Lm)",23,8.06836326888168,,,edf>=0.9k',False,initial
+W,2023,s(county),58,47.5380844159195,,,not applicable,False,initial
+W,2023,"te(Tm,Lm)",24,14.0631376566225,,,edf>=0.9k',False,initial
+W,2023,"te(Hm,Lm)",23,11.6230120198578,,,edf>=0.9k',False,initial
+W,2023,"te(Pm,Lm)",23,9.05253515233657,,,edf>=0.9k',False,initial
+W,2024,s(county),58,48.3823815436177,,,not applicable,False,initial
+W,2024,"te(Tm,Lm)",24,13.7643124741843,,,edf>=0.9k',False,initial
+W,2024,"te(Hm,Lm)",23,10.217077289705,,,edf>=0.9k',False,initial
+W,2024,"te(Pm,Lm)",23,8.01963775540361,,,edf>=0.9k',False,initial
+W,2025,s(county),58,47.7229870374206,,,not applicable,False,initial
+W,2025,"te(Tm,Lm)",24,14.2836835900849,,,edf>=0.9k',False,initial
+W,2025,"te(Hm,Lm)",23,8.74963610039931,,,edf>=0.9k',False,initial
+W,2025,"te(Pm,Lm)",23,7.94009863213194,,,edf>=0.9k',False,initial
+SW,2006,s(county),58,47.9566489496239,,,not applicable,False,initial
+SW,2006,s(week),9,5.26962195583581,0.854908399222383,0.025,k.check,True,initial
+SW,2006,"te(Tm,Lm)",24,11.3364705408953,,,edf>=0.9k',False,initial
+SW,2006,"te(Hm,Lm)",23,8.93619750556996,,,edf>=0.9k',False,initial
+SW,2006,"te(Pm,Lm)",23,6.99602602897171,,,edf>=0.9k',False,initial
+SW,2006,s(county),58,47.9739889598229,,,not applicable,False,after doubling
+SW,2006,s(week),19,5.70524734120463,0.853648905613021,0.025,k.check,True,after doubling
+SW,2006,"te(Tm,Lm)",24,11.3365025982969,,,edf>=0.9k',False,after doubling
+SW,2006,"te(Hm,Lm)",23,8.93632232506657,,,edf>=0.9k',False,after doubling
+SW,2006,"te(Pm,Lm)",23,7.00481545497061,,,edf>=0.9k',False,after doubling
+SW,2007,s(county),58,47.9888283226544,,,not applicable,False,initial
+SW,2007,s(week),9,5.40080130513768,0.863217125603303,0.0075,k.check,True,initial
+SW,2007,"te(Tm,Lm)",24,11.3067233292707,,,edf>=0.9k',False,initial
+SW,2007,"te(Hm,Lm)",23,7.27450580468889,,,edf>=0.9k',False,initial
+SW,2007,"te(Pm,Lm)",23,5.90239348201887,,,edf>=0.9k',False,initial
+SW,2007,s(county),58,48.1910741575015,,,not applicable,False,after doubling
+SW,2007,s(week),19,5.950554320873,0.838351138122557,0.005,k.check,True,after doubling
+SW,2007,"te(Tm,Lm)",24,11.3811604730007,,,edf>=0.9k',False,after doubling
+SW,2007,"te(Hm,Lm)",23,7.46730385141711,,,edf>=0.9k',False,after doubling
+SW,2007,"te(Pm,Lm)",23,5.82244297353541,,,edf>=0.9k',False,after doubling
+SW,2008,s(county),58,48.0867555511397,,,not applicable,False,initial
+SW,2008,s(week),9,4.95152143901421,0.884152278486555,0.0275,k.check,True,initial
+SW,2008,"te(Tm,Lm)",24,11.8731168456393,,,edf>=0.9k',False,initial
+SW,2008,"te(Hm,Lm)",23,10.5609807965288,,,edf>=0.9k',False,initial
+SW,2008,"te(Pm,Lm)",23,8.06230443913283,,,edf>=0.9k',False,initial
+SW,2008,s(county),58,48.0979265855524,,,not applicable,False,after doubling
+SW,2008,s(week),19,5.33194112722387,0.881731888763607,0.025,k.check,True,after doubling
+SW,2008,"te(Tm,Lm)",24,11.8841924487797,,,edf>=0.9k',False,after doubling
+SW,2008,"te(Hm,Lm)",23,10.5690473338266,,,edf>=0.9k',False,after doubling
+SW,2008,"te(Pm,Lm)",23,8.06877810267435,,,edf>=0.9k',False,after doubling
+SW,2009,s(county),58,48.0171479190333,,,not applicable,False,initial
+SW,2009,s(week),9,5.24355021632777,0.834085808956397,0.0,k.check,True,initial
+SW,2009,"te(Tm,Lm)",24,11.8474355534013,,,edf>=0.9k',False,initial
+SW,2009,"te(Hm,Lm)",23,8.59291784825979,,,edf>=0.9k',False,initial
+SW,2009,"te(Pm,Lm)",23,6.37803526675563,,,edf>=0.9k',False,initial
+SW,2009,s(county),58,48.0034936270888,,,not applicable,False,after doubling
+SW,2009,s(week),19,5.65370246810922,0.834223329719824,0.0,k.check,True,after doubling
+SW,2009,"te(Tm,Lm)",24,11.8426652146369,,,edf>=0.9k',False,after doubling
+SW,2009,"te(Hm,Lm)",23,8.5913109852628,,,edf>=0.9k',False,after doubling
+SW,2009,"te(Pm,Lm)",23,6.39508036647266,,,edf>=0.9k',False,after doubling
+SW,2010,s(county),58,48.9847341394296,,,not applicable,False,initial
+SW,2010,s(week),9,5.35106178658788,0.852060737207039,0.0075,k.check,True,initial
+SW,2010,"te(Tm,Lm)",24,11.7831214762318,,,edf>=0.9k',False,initial
+SW,2010,"te(Hm,Lm)",23,9.5377157806386,,,edf>=0.9k',False,initial
+SW,2010,"te(Pm,Lm)",23,7.27840150563485,,,edf>=0.9k',False,initial
+SW,2010,s(county),58,49.0197319441134,,,not applicable,False,after doubling
+SW,2010,s(week),19,5.82285369900919,0.850195249272133,0.01,k.check,True,after doubling
+SW,2010,"te(Tm,Lm)",24,11.7556994008646,,,edf>=0.9k',False,after doubling
+SW,2010,"te(Hm,Lm)",23,9.52354778485372,,,edf>=0.9k',False,after doubling
+SW,2010,"te(Pm,Lm)",23,7.28812455610876,,,edf>=0.9k',False,after doubling
+SW,2011,s(county),58,49.5366211331364,,,not applicable,False,initial
+SW,2011,s(week),9,5.27180477788637,0.855314290734426,0.0125,k.check,True,initial
+SW,2011,"te(Tm,Lm)",24,11.7763874543835,,,edf>=0.9k',False,initial
+SW,2011,"te(Hm,Lm)",23,9.28639642807884,,,edf>=0.9k',False,initial
+SW,2011,"te(Pm,Lm)",23,7.08490139002617,,,edf>=0.9k',False,initial
+SW,2011,s(county),58,49.5121765980248,,,not applicable,False,after doubling
+SW,2011,s(week),19,5.67789385185605,0.851326728642704,0.005,k.check,True,after doubling
+SW,2011,"te(Tm,Lm)",24,11.7903600799682,,,edf>=0.9k',False,after doubling
+SW,2011,"te(Hm,Lm)",23,9.28556765069658,,,edf>=0.9k',False,after doubling
+SW,2011,"te(Pm,Lm)",23,7.08160884969005,,,edf>=0.9k',False,after doubling
+SW,2012,s(county),58,47.1480808101773,,,not applicable,False,initial
+SW,2012,s(week),9,5.29859226967602,0.882465606766733,0.0275,k.check,True,initial
+SW,2012,"te(Tm,Lm)",24,11.1736403692151,,,edf>=0.9k',False,initial
+SW,2012,"te(Hm,Lm)",23,8.44372334672637,,,edf>=0.9k',False,initial
+SW,2012,"te(Pm,Lm)",23,7.21073486367669,,,edf>=0.9k',False,initial
+SW,2012,s(county),58,47.2516380165151,,,not applicable,False,after doubling
+SW,2012,s(week),19,5.74787926621694,0.878161637540778,0.0225,k.check,True,after doubling
+SW,2012,"te(Tm,Lm)",24,11.1996709066935,,,edf>=0.9k',False,after doubling
+SW,2012,"te(Hm,Lm)",23,8.43650629163105,,,edf>=0.9k',False,after doubling
+SW,2012,"te(Pm,Lm)",23,7.21357875072611,,,edf>=0.9k',False,after doubling
+SW,2013,s(county),58,48.8820060322461,,,not applicable,False,initial
+SW,2013,s(week),9,5.16394499958637,0.839052248281818,0.0,k.check,True,initial
+SW,2013,"te(Tm,Lm)",24,12.0500198675316,,,edf>=0.9k',False,initial
+SW,2013,"te(Hm,Lm)",23,9.00249283821211,,,edf>=0.9k',False,initial
+SW,2013,"te(Pm,Lm)",23,6.86328759311046,,,edf>=0.9k',False,initial
+SW,2013,s(county),58,48.8747417136724,,,not applicable,False,after doubling
+SW,2013,s(week),19,5.53642713491999,0.838692021307372,0.0,k.check,True,after doubling
+SW,2013,"te(Tm,Lm)",24,12.0439499705843,,,edf>=0.9k',False,after doubling
+SW,2013,"te(Hm,Lm)",23,9.00274458721527,,,edf>=0.9k',False,after doubling
+SW,2013,"te(Pm,Lm)",23,6.86835119229237,,,edf>=0.9k',False,after doubling
+SW,2014,s(county),58,48.2167900373266,,,not applicable,False,initial
+SW,2014,s(week),9,5.18796238993326,0.890458058205333,0.04,k.check,True,initial
+SW,2014,"te(Tm,Lm)",24,11.2198623366281,,,edf>=0.9k',False,initial
+SW,2014,"te(Hm,Lm)",23,9.29039202161164,,,edf>=0.9k',False,initial
+SW,2014,"te(Pm,Lm)",23,7.48903289952798,,,edf>=0.9k',False,initial
+SW,2014,s(county),58,48.1306510561108,,,not applicable,False,after doubling
+SW,2014,s(week),19,5.57208166221173,0.899239719355181,0.06,k.check,False,after doubling
+SW,2014,"te(Tm,Lm)",24,11.1965359917327,,,edf>=0.9k',False,after doubling
+SW,2014,"te(Hm,Lm)",23,9.09715724316375,,,edf>=0.9k',False,after doubling
+SW,2014,"te(Pm,Lm)",23,7.43437992575057,,,edf>=0.9k',False,after doubling
+SW,2015,s(county),58,49.1128207142523,,,not applicable,False,initial
+SW,2015,s(week),9,5.20999627276927,0.867536638684497,0.005,k.check,True,initial
+SW,2015,"te(Tm,Lm)",24,10.5302314927332,,,edf>=0.9k',False,initial
+SW,2015,"te(Hm,Lm)",23,9.71228672923101,,,edf>=0.9k',False,initial
+SW,2015,"te(Pm,Lm)",23,6.50086094214474,,,edf>=0.9k',False,initial
+SW,2015,s(county),58,49.0968194053877,,,not applicable,False,after doubling
+SW,2015,s(week),19,5.61422473787859,0.868694442934787,0.005,k.check,True,after doubling
+SW,2015,"te(Tm,Lm)",24,10.5240902138774,,,edf>=0.9k',False,after doubling
+SW,2015,"te(Hm,Lm)",23,9.70265610484352,,,edf>=0.9k',False,after doubling
+SW,2015,"te(Pm,Lm)",23,6.50824231656295,,,edf>=0.9k',False,after doubling
+SW,2016,s(county),58,48.0664688837588,,,not applicable,False,initial
+SW,2016,s(week),9,5.02314496249198,0.860720379339432,0.0025,k.check,True,initial
+SW,2016,"te(Tm,Lm)",24,11.5515177900864,,,edf>=0.9k',False,initial
+SW,2016,"te(Hm,Lm)",23,9.2645310165054,,,edf>=0.9k',False,initial
+SW,2016,"te(Pm,Lm)",23,7.53503627224041,,,edf>=0.9k',False,initial
+SW,2016,s(county),58,48.0408345474934,,,not applicable,False,after doubling
+SW,2016,s(week),19,5.38221468148796,0.8626547065979,0.0025,k.check,True,after doubling
+SW,2016,"te(Tm,Lm)",24,11.5471213411674,,,edf>=0.9k',False,after doubling
+SW,2016,"te(Hm,Lm)",23,9.21787642979788,,,edf>=0.9k',False,after doubling
+SW,2016,"te(Pm,Lm)",23,7.50018068476885,,,edf>=0.9k',False,after doubling
+SW,2017,s(county),58,48.1322064326398,,,not applicable,False,initial
+SW,2017,s(week),9,5.04871935408105,0.829198990053571,0.0,k.check,True,initial
+SW,2017,"te(Tm,Lm)",24,11.9235508390705,,,edf>=0.9k',False,initial
+SW,2017,"te(Hm,Lm)",23,9.7717393376106,,,edf>=0.9k',False,initial
+SW,2017,"te(Pm,Lm)",23,8.12890399953215,,,edf>=0.9k',False,initial
+SW,2017,s(county),58,48.0882190012704,,,not applicable,False,after doubling
+SW,2017,s(week),19,5.42220338301756,0.832737943797126,0.0,k.check,True,after doubling
+SW,2017,"te(Tm,Lm)",24,11.9211455917603,,,edf>=0.9k',False,after doubling
+SW,2017,"te(Hm,Lm)",23,9.75925675912432,,,edf>=0.9k',False,after doubling
+SW,2017,"te(Pm,Lm)",23,8.14153506154334,,,edf>=0.9k',False,after doubling
+SW,2018,s(county),58,48.773429844317,,,not applicable,False,initial
+SW,2018,s(week),9,5.48965642098397,0.836240902712576,0.0,k.check,True,initial
+SW,2018,"te(Tm,Lm)",24,11.1035804144478,,,edf>=0.9k',False,initial
+SW,2018,"te(Hm,Lm)",23,9.48453500508607,,,edf>=0.9k',False,initial
+SW,2018,"te(Pm,Lm)",23,8.17179859243134,,,edf>=0.9k',False,initial
+SW,2018,s(county),58,48.8880832009306,,,not applicable,False,after doubling
+SW,2018,s(week),19,5.98275700511512,0.820411836049492,0.0,k.check,True,after doubling
+SW,2018,"te(Tm,Lm)",24,11.1431512949718,,,edf>=0.9k',False,after doubling
+SW,2018,"te(Hm,Lm)",23,9.47935725235168,,,edf>=0.9k',False,after doubling
+SW,2018,"te(Pm,Lm)",23,8.11506571818151,,,edf>=0.9k',False,after doubling
+SW,2019,s(county),58,48.8164239339896,,,not applicable,False,initial
+SW,2019,s(week),9,5.32716885369179,0.821701335745898,0.0,k.check,True,initial
+SW,2019,"te(Tm,Lm)",24,11.1003543534397,,,edf>=0.9k',False,initial
+SW,2019,"te(Hm,Lm)",23,10.8659617084212,,,edf>=0.9k',False,initial
+SW,2019,"te(Pm,Lm)",23,7.74388773158977,,,edf>=0.9k',False,initial
+SW,2019,s(county),58,48.6243229784357,,,not applicable,False,after doubling
+SW,2019,s(week),19,5.69156442518073,0.823068399908495,0.0,k.check,True,after doubling
+SW,2019,"te(Tm,Lm)",24,11.0311781781885,,,edf>=0.9k',False,after doubling
+SW,2019,"te(Hm,Lm)",23,10.8268984987917,,,edf>=0.9k',False,after doubling
+SW,2019,"te(Pm,Lm)",23,7.70622543267998,,,edf>=0.9k',False,after doubling
+SW,2020,s(county),58,47.9570489172891,,,not applicable,False,initial
+SW,2020,s(week),9,4.96256008141477,0.853596169892991,0.0025,k.check,True,initial
+SW,2020,"te(Tm,Lm)",24,11.7336138624221,,,edf>=0.9k',False,initial
+SW,2020,"te(Hm,Lm)",23,9.29694378702088,,,edf>=0.9k',False,initial
+SW,2020,"te(Pm,Lm)",23,6.99720286278245,,,edf>=0.9k',False,initial
+SW,2020,s(county),58,47.933378080086,,,not applicable,False,after doubling
+SW,2020,s(week),19,5.31581053650217,0.853386131677558,0.0025,k.check,True,after doubling
+SW,2020,"te(Tm,Lm)",24,11.7310594330433,,,edf>=0.9k',False,after doubling
+SW,2020,"te(Hm,Lm)",23,9.28578425734245,,,edf>=0.9k',False,after doubling
+SW,2020,"te(Pm,Lm)",23,6.98744857170333,,,edf>=0.9k',False,after doubling
+SW,2021,s(county),58,48.3751323887879,,,not applicable,False,initial
+SW,2021,s(week),9,5.40481549597653,0.820084820734292,0.0025,k.check,True,initial
+SW,2021,"te(Tm,Lm)",24,12.8301429861766,,,edf>=0.9k',False,initial
+SW,2021,"te(Hm,Lm)",23,9.23818097057047,,,edf>=0.9k',False,initial
+SW,2021,"te(Pm,Lm)",23,6.74106730083356,,,edf>=0.9k',False,initial
+SW,2021,s(county),58,48.3285838795472,,,not applicable,False,after doubling
+SW,2021,s(week),19,5.84056935287356,0.823941933749003,0.0025,k.check,True,after doubling
+SW,2021,"te(Tm,Lm)",24,12.1268145546687,,,edf>=0.9k',False,after doubling
+SW,2021,"te(Hm,Lm)",23,9.21331503083214,,,edf>=0.9k',False,after doubling
+SW,2021,"te(Pm,Lm)",23,6.75382646489758,,,edf>=0.9k',False,after doubling
+SW,2022,s(county),58,48.8478884452543,,,not applicable,False,initial
+SW,2022,s(week),9,5.20934779542347,0.829943044588456,0.0025,k.check,True,initial
+SW,2022,"te(Tm,Lm)",24,12.1616969436936,,,edf>=0.9k',False,initial
+SW,2022,"te(Hm,Lm)",23,8.90161993724926,,,edf>=0.9k',False,initial
+SW,2022,"te(Pm,Lm)",23,6.79802962694771,,,edf>=0.9k',False,initial
+SW,2022,s(county),58,48.8500536456687,,,not applicable,False,after doubling
+SW,2022,s(week),19,5.5965666681519,0.828297551247145,0.0025,k.check,True,after doubling
+SW,2022,"te(Tm,Lm)",24,12.1586825008058,,,edf>=0.9k',False,after doubling
+SW,2022,"te(Hm,Lm)",23,8.90081648524714,,,edf>=0.9k',False,after doubling
+SW,2022,"te(Pm,Lm)",23,6.80343422377636,,,edf>=0.9k',False,after doubling
+SW,2023,s(county),58,47.9927460993194,,,not applicable,False,initial
+SW,2023,s(week),9,5.2366983871476,0.821700063642563,0.0,k.check,True,initial
+SW,2023,"te(Tm,Lm)",24,11.6855054873811,,,edf>=0.9k',False,initial
+SW,2023,"te(Hm,Lm)",23,10.9463147075718,,,edf>=0.9k',False,initial
+SW,2023,"te(Pm,Lm)",23,8.25881491703043,,,edf>=0.9k',False,initial
+SW,2023,s(county),58,48.0047808442809,,,not applicable,False,after doubling
+SW,2023,s(week),19,5.62859296630768,0.820878649982446,0.0,k.check,True,after doubling
+SW,2023,"te(Tm,Lm)",24,11.6941835170822,,,edf>=0.9k',False,after doubling
+SW,2023,"te(Hm,Lm)",23,10.9283468151852,,,edf>=0.9k',False,after doubling
+SW,2023,"te(Pm,Lm)",23,8.25851131622435,,,edf>=0.9k',False,after doubling
+SW,2024,s(county),58,47.6557163996573,,,not applicable,False,initial
+SW,2024,s(week),9,5.06256044780871,0.852562311898203,0.0,k.check,True,initial
+SW,2024,"te(Tm,Lm)",24,11.3311416202606,,,edf>=0.9k',False,initial
+SW,2024,"te(Hm,Lm)",23,9.00337383474628,,,edf>=0.9k',False,initial
+SW,2024,"te(Pm,Lm)",23,6.8023182243655,,,edf>=0.9k',False,initial
+SW,2024,s(county),58,47.8517659475301,,,not applicable,False,after doubling
+SW,2024,s(week),19,5.49046097153757,0.833114161681076,0.0,k.check,True,after doubling
+SW,2024,"te(Tm,Lm)",24,11.5446305416366,,,edf>=0.9k',False,after doubling
+SW,2024,"te(Hm,Lm)",23,9.03484392152449,,,edf>=0.9k',False,after doubling
+SW,2024,"te(Pm,Lm)",23,6.82652440519881,,,edf>=0.9k',False,after doubling
+SW,2025,s(county),58,49.1734510746762,,,not applicable,False,initial
+SW,2025,s(week),9,5.29998787868306,0.831179983538057,0.0,k.check,True,initial
+SW,2025,"te(Tm,Lm)",24,12.0269638743225,,,edf>=0.9k',False,initial
+SW,2025,"te(Hm,Lm)",23,8.83443913758759,,,edf>=0.9k',False,initial
+SW,2025,"te(Pm,Lm)",23,7.25929993803136,,,edf>=0.9k',False,initial
+SW,2025,s(county),58,49.1369043753828,,,not applicable,False,after doubling
+SW,2025,s(week),19,5.70694831588221,0.833966702363008,0.0,k.check,True,after doubling
+SW,2025,"te(Tm,Lm)",24,12.0674027564542,,,edf>=0.9k',False,after doubling
+SW,2025,"te(Hm,Lm)",23,8.82723479164201,,,edf>=0.9k',False,after doubling
+SW,2025,"te(Pm,Lm)",23,7.27081255675503,,,edf>=0.9k',False,after doubling
+SW_noT,2006,s(county),58,49.2911680102428,,,not applicable,False,initial
+SW_noT,2006,s(week),9,5.5821039974128,0.853226398207479,0.01,k.check,True,initial
+SW_noT,2006,"te(Hm,Lm)",24,9.35498631809261,,,edf>=0.9k',False,initial
+SW_noT,2006,"te(Pm,Lm)",23,8.00688953563668,,,edf>=0.9k',False,initial
+SW_noT,2006,s(county),58,49.2906637547186,,,not applicable,False,after doubling
+SW_noT,2006,s(week),19,6.13837975730789,0.853428080464306,0.01,k.check,True,after doubling
+SW_noT,2006,"te(Hm,Lm)",24,9.34581174627973,,,edf>=0.9k',False,after doubling
+SW_noT,2006,"te(Pm,Lm)",23,8.01784730256058,,,edf>=0.9k',False,after doubling
+SW_noT,2007,s(county),58,49.8498413170162,,,not applicable,False,initial
+SW_noT,2007,s(week),9,5.94850522781012,0.844140256456663,0.0,k.check,True,initial
+SW_noT,2007,"te(Hm,Lm)",24,9.46651895932019,,,edf>=0.9k',False,initial
+SW_noT,2007,"te(Pm,Lm)",23,6.6288603981532,,,edf>=0.9k',False,initial
+SW_noT,2007,s(county),58,49.8493777728084,,,not applicable,False,after doubling
+SW_noT,2007,s(week),19,6.66816581233602,0.844410143234951,0.0,k.check,True,after doubling
+SW_noT,2007,"te(Hm,Lm)",24,9.65894030364535,,,edf>=0.9k',False,after doubling
+SW_noT,2007,"te(Pm,Lm)",23,6.6289543704851,,,edf>=0.9k',False,after doubling
+SW_noT,2008,s(county),58,49.9371708697067,,,not applicable,False,initial
+SW_noT,2008,s(week),9,5.48350710040304,0.846177285915762,0.0,k.check,True,initial
+SW_noT,2008,"te(Hm,Lm)",24,11.6364495361624,,,edf>=0.9k',False,initial
+SW_noT,2008,"te(Pm,Lm)",23,9.21405056265379,,,edf>=0.9k',False,initial
+SW_noT,2008,s(county),58,49.9372192306002,,,not applicable,False,after doubling
+SW_noT,2008,s(week),19,6.05696899651979,0.846413689627281,0.0,k.check,True,after doubling
+SW_noT,2008,"te(Hm,Lm)",24,11.61543424864,,,edf>=0.9k',False,after doubling
+SW_noT,2008,"te(Pm,Lm)",23,9.21518231315647,,,edf>=0.9k',False,after doubling
+SW_noT,2009,s(county),58,50.0622185810016,,,not applicable,False,initial
+SW_noT,2009,s(week),9,5.67849734393048,0.834770338472727,0.0,k.check,True,initial
+SW_noT,2009,"te(Hm,Lm)",24,10.6281408218134,,,edf>=0.9k',False,initial
+SW_noT,2009,"te(Pm,Lm)",23,8.24646873376016,,,edf>=0.9k',False,initial
+SW_noT,2009,s(county),58,50.0617763068782,,,not applicable,False,after doubling
+SW_noT,2009,s(week),19,6.24036766778013,0.834953710304761,0.0,k.check,True,after doubling
+SW_noT,2009,"te(Hm,Lm)",24,10.7967929108317,,,edf>=0.9k',False,after doubling
+SW_noT,2009,"te(Pm,Lm)",23,8.26245810182526,,,edf>=0.9k',False,after doubling
+SW_noT,2010,s(county),58,50.0768769247441,,,not applicable,False,initial
+SW_noT,2010,s(week),9,5.72532894098469,0.842400992854,0.0,k.check,True,initial
+SW_noT,2010,"te(Hm,Lm)",24,10.9236440462285,,,edf>=0.9k',False,initial
+SW_noT,2010,"te(Pm,Lm)",23,8.53928373812243,,,edf>=0.9k',False,initial
+SW_noT,2010,s(county),58,50.0762502333012,,,not applicable,False,after doubling
+SW_noT,2010,s(week),19,6.32044243372549,0.842577600494116,0.0,k.check,True,after doubling
+SW_noT,2010,"te(Hm,Lm)",24,10.9177156162898,,,edf>=0.9k',False,after doubling
+SW_noT,2010,"te(Pm,Lm)",23,8.54703718555163,,,edf>=0.9k',False,after doubling
+SW_noT,2011,s(county),58,50.0659918261141,,,not applicable,False,initial
+SW_noT,2011,s(week),9,5.7171623312356,0.84590023096755,0.0,k.check,True,initial
+SW_noT,2011,"te(Hm,Lm)",24,10.7458710228734,,,edf>=0.9k',False,initial
+SW_noT,2011,"te(Pm,Lm)",23,8.81695785953454,,,edf>=0.9k',False,initial
+SW_noT,2011,s(county),58,50.0655694804806,,,not applicable,False,after doubling
+SW_noT,2011,s(week),19,6.30750067809171,0.846096757745918,0.0,k.check,True,after doubling
+SW_noT,2011,"te(Hm,Lm)",24,10.7247728667701,,,edf>=0.9k',False,after doubling
+SW_noT,2011,"te(Pm,Lm)",23,8.83401151545974,,,edf>=0.9k',False,after doubling
+SW_noT,2012,s(county),58,49.8813300323233,,,not applicable,False,initial
+SW_noT,2012,s(week),9,5.67809974830992,0.857163809130683,0.005,k.check,True,initial
+SW_noT,2012,"te(Hm,Lm)",24,10.1300429795981,,,edf>=0.9k',False,initial
+SW_noT,2012,"te(Pm,Lm)",23,8.28503650136892,,,edf>=0.9k',False,initial
+SW_noT,2012,s(county),58,49.8810490118466,,,not applicable,False,after doubling
+SW_noT,2012,s(week),19,6.23863217981,0.857307182741806,0.005,k.check,True,after doubling
+SW_noT,2012,"te(Hm,Lm)",24,10.1219779230024,,,edf>=0.9k',False,after doubling
+SW_noT,2012,"te(Pm,Lm)",23,8.30196003351105,,,edf>=0.9k',False,after doubling
+SW_noT,2013,s(county),58,49.8435687921517,,,not applicable,False,initial
+SW_noT,2013,s(week),9,5.45189554129451,0.846664812116893,0.0,k.check,True,initial
+SW_noT,2013,"te(Hm,Lm)",24,10.564740933255,,,edf>=0.9k',False,initial
+SW_noT,2013,"te(Pm,Lm)",23,8.46978671026836,,,edf>=0.9k',False,initial
+SW_noT,2013,s(county),58,49.8433416102625,,,not applicable,False,after doubling
+SW_noT,2013,s(week),19,5.95675652456368,0.84688463802111,0.0,k.check,True,after doubling
+SW_noT,2013,"te(Hm,Lm)",24,10.5570327540371,,,edf>=0.9k',False,after doubling
+SW_noT,2013,"te(Pm,Lm)",23,8.48478685601121,,,edf>=0.9k',False,after doubling
+SW_noT,2014,s(county),58,49.862806983238,,,not applicable,False,initial
+SW_noT,2014,s(week),9,5.6614409637408,0.861986035950398,0.0,k.check,True,initial
+SW_noT,2014,"te(Hm,Lm)",24,11.1965351060273,,,edf>=0.9k',False,initial
+SW_noT,2014,"te(Pm,Lm)",23,8.59921993010734,,,edf>=0.9k',False,initial
+SW_noT,2014,s(county),58,49.8627497806042,,,not applicable,False,after doubling
+SW_noT,2014,s(week),19,6.27774940548353,0.86220447080551,0.0025,k.check,True,after doubling
+SW_noT,2014,"te(Hm,Lm)",24,11.1715904341632,,,edf>=0.9k',False,after doubling
+SW_noT,2014,"te(Pm,Lm)",23,8.6140587029336,,,edf>=0.9k',False,after doubling
+SW_noT,2015,s(county),58,49.8506860786111,,,not applicable,False,initial
+SW_noT,2015,s(week),9,5.55437424274867,0.856874797928868,0.0,k.check,True,initial
+SW_noT,2015,"te(Hm,Lm)",24,10.8087653757304,,,edf>=0.9k',False,initial
+SW_noT,2015,"te(Pm,Lm)",23,7.15148032607708,,,edf>=0.9k',False,initial
+SW_noT,2015,s(county),58,49.8501817402264,,,not applicable,False,after doubling
+SW_noT,2015,s(week),19,6.08542351077448,0.857007698753244,0.0,k.check,True,after doubling
+SW_noT,2015,"te(Hm,Lm)",24,10.8037805279334,,,edf>=0.9k',False,after doubling
+SW_noT,2015,"te(Pm,Lm)",23,7.15371814742865,,,edf>=0.9k',False,after doubling
+SW_noT,2016,s(county),58,49.8712124515601,,,not applicable,False,initial
+SW_noT,2016,s(week),9,5.52429237184465,0.836630977538513,0.0,k.check,True,initial
+SW_noT,2016,"te(Hm,Lm)",24,11.1577701208534,,,edf>=0.9k',False,initial
+SW_noT,2016,"te(Pm,Lm)",23,9.58692961941106,,,edf>=0.9k',False,initial
+SW_noT,2016,s(county),58,49.8709062917817,,,not applicable,False,after doubling
+SW_noT,2016,s(week),19,6.05862880046193,0.836786851713892,0.0,k.check,True,after doubling
+SW_noT,2016,"te(Hm,Lm)",24,11.152939857555,,,edf>=0.9k',False,after doubling
+SW_noT,2016,"te(Pm,Lm)",23,9.59961402197511,,,edf>=0.9k',False,after doubling
+SW_noT,2017,s(county),58,49.6728563250064,,,not applicable,False,initial
+SW_noT,2017,s(week),9,5.45646674758509,0.835741897955795,0.0,k.check,True,initial
+SW_noT,2017,"te(Hm,Lm)",24,11.6748714852266,,,edf>=0.9k',False,initial
+SW_noT,2017,"te(Pm,Lm)",23,9.53681300831797,,,edf>=0.9k',False,initial
+SW_noT,2017,s(county),58,49.6725675611775,,,not applicable,False,after doubling
+SW_noT,2017,s(week),19,5.95914056139747,0.835849909150003,0.0,k.check,True,after doubling
+SW_noT,2017,"te(Hm,Lm)",24,11.6690373535621,,,edf>=0.9k',False,after doubling
+SW_noT,2017,"te(Pm,Lm)",23,9.54293801201215,,,edf>=0.9k',False,after doubling
+SW_noT,2018,s(county),58,49.8090926298441,,,not applicable,False,initial
+SW_noT,2018,s(week),9,5.59383450231885,0.831483396131073,0.0,k.check,True,initial
+SW_noT,2018,"te(Hm,Lm)",24,10.7025801679931,,,edf>=0.9k',False,initial
+SW_noT,2018,"te(Pm,Lm)",23,9.22315793926364,,,edf>=0.9k',False,initial
+SW_noT,2018,s(county),58,49.8086089910662,,,not applicable,False,after doubling
+SW_noT,2018,s(week),19,6.18643768235811,0.831600708703773,0.0,k.check,True,after doubling
+SW_noT,2018,"te(Hm,Lm)",24,10.6857218009798,,,edf>=0.9k',False,after doubling
+SW_noT,2018,"te(Pm,Lm)",23,9.2339614492579,,,edf>=0.9k',False,after doubling
+SW_noT,2019,s(county),58,49.9526403822708,,,not applicable,False,initial
+SW_noT,2019,s(week),9,5.62029134485481,0.837797376624281,0.0,k.check,True,initial
+SW_noT,2019,"te(Hm,Lm)",24,11.3417882715716,,,edf>=0.9k',False,initial
+SW_noT,2019,"te(Pm,Lm)",23,8.70037390787458,,,edf>=0.9k',False,initial
+SW_noT,2019,s(county),58,49.9521283495139,,,not applicable,False,after doubling
+SW_noT,2019,s(week),19,6.12791332846863,0.83789895242772,0.0,k.check,True,after doubling
+SW_noT,2019,"te(Hm,Lm)",24,11.3241703301967,,,edf>=0.9k',False,after doubling
+SW_noT,2019,"te(Pm,Lm)",23,8.71004880466091,,,edf>=0.9k',False,after doubling
+SW_noT,2020,s(county),58,50.0134888893345,,,not applicable,False,initial
+SW_noT,2020,s(week),9,5.62572504059187,0.836898595814653,0.0,k.check,True,initial
+SW_noT,2020,"te(Hm,Lm)",24,11.9023149067454,,,edf>=0.9k',False,initial
+SW_noT,2020,"te(Pm,Lm)",23,8.61694946284568,,,edf>=0.9k',False,initial
+SW_noT,2020,s(county),58,50.0131356947388,,,not applicable,False,after doubling
+SW_noT,2020,s(week),19,6.20493446990345,0.83706740915423,0.0,k.check,True,after doubling
+SW_noT,2020,"te(Hm,Lm)",24,11.0559245198404,,,edf>=0.9k',False,after doubling
+SW_noT,2020,"te(Pm,Lm)",23,8.63153342999393,,,edf>=0.9k',False,after doubling
+SW_noT,2021,s(county),58,49.9940673053741,,,not applicable,False,initial
+SW_noT,2021,s(week),9,5.69827799511083,0.841903094601446,0.0,k.check,True,initial
+SW_noT,2021,"te(Hm,Lm)",24,10.6563862458934,,,edf>=0.9k',False,initial
+SW_noT,2021,"te(Pm,Lm)",23,8.35306869421783,,,edf>=0.9k',False,initial
+SW_noT,2021,s(county),58,49.9935599518981,,,not applicable,False,after doubling
+SW_noT,2021,s(week),19,6.26258438412906,0.842009023893785,0.0,k.check,True,after doubling
+SW_noT,2021,"te(Hm,Lm)",24,10.6459320944545,,,edf>=0.9k',False,after doubling
+SW_noT,2021,"te(Pm,Lm)",23,8.36795931967074,,,edf>=0.9k',False,after doubling
+SW_noT,2022,s(county),58,49.9837885952196,,,not applicable,False,initial
+SW_noT,2022,s(week),9,5.61745059329801,0.834944648857075,0.0,k.check,True,initial
+SW_noT,2022,"te(Hm,Lm)",24,10.3738193408312,,,edf>=0.9k',False,initial
+SW_noT,2022,"te(Pm,Lm)",23,8.0592040817373,,,edf>=0.9k',False,initial
+SW_noT,2022,s(county),58,49.9833589743757,,,not applicable,False,after doubling
+SW_noT,2022,s(week),19,6.16552334308541,0.835037695273439,0.0,k.check,True,after doubling
+SW_noT,2022,"te(Hm,Lm)",24,10.3710038331186,,,edf>=0.9k',False,after doubling
+SW_noT,2022,"te(Pm,Lm)",23,8.07699801215325,,,edf>=0.9k',False,after doubling
+SW_noT,2023,s(county),58,49.8662685481512,,,not applicable,False,initial
+SW_noT,2023,s(week),9,5.61183933850519,0.832359774980083,0.0,k.check,True,initial
+SW_noT,2023,"te(Hm,Lm)",24,11.8982800377558,,,edf>=0.9k',False,initial
+SW_noT,2023,"te(Pm,Lm)",23,9.66988333423107,,,edf>=0.9k',False,initial
+SW_noT,2023,s(county),58,49.8657734217727,,,not applicable,False,after doubling
+SW_noT,2023,s(week),19,6.15089364126647,0.832434353251874,0.0,k.check,True,after doubling
+SW_noT,2023,"te(Hm,Lm)",24,11.8830604658886,,,edf>=0.9k',False,after doubling
+SW_noT,2023,"te(Pm,Lm)",23,9.67802559155552,,,edf>=0.9k',False,after doubling
+SW_noT,2024,s(county),58,49.9479599818784,,,not applicable,False,initial
+SW_noT,2024,s(week),9,5.60826401806163,0.839700511532331,0.0,k.check,True,initial
+SW_noT,2024,"te(Hm,Lm)",24,10.683442432771,,,edf>=0.9k',False,initial
+SW_noT,2024,"te(Pm,Lm)",23,8.20970974945635,,,edf>=0.9k',False,initial
+SW_noT,2024,s(county),58,49.9476536921887,,,not applicable,False,after doubling
+SW_noT,2024,s(week),19,6.16089562609743,0.839816056295291,0.0,k.check,True,after doubling
+SW_noT,2024,"te(Hm,Lm)",24,10.6051259538929,,,edf>=0.9k',False,after doubling
+SW_noT,2024,"te(Pm,Lm)",23,8.21788209519344,,,edf>=0.9k',False,after doubling
+SW_noT,2025,s(county),58,49.905782048084,,,not applicable,False,initial
+SW_noT,2025,s(week),9,5.64034110530795,0.83963312120082,0.0,k.check,True,initial
+SW_noT,2025,"te(Hm,Lm)",24,9.71312282328754,,,edf>=0.9k',False,initial
+SW_noT,2025,"te(Pm,Lm)",23,8.52002941157074,,,edf>=0.9k',False,initial
+SW_noT,2025,s(county),58,49.9052878059823,,,not applicable,False,after doubling
+SW_noT,2025,s(week),19,6.19988422898675,0.839725885402356,0.0,k.check,True,after doubling
+SW_noT,2025,"te(Hm,Lm)",24,10.3727593381311,,,edf>=0.9k',False,after doubling
+SW_noT,2025,"te(Pm,Lm)",23,8.52687781217889,,,edf>=0.9k',False,after doubling
+SW_noH,2006,s(county),58,46.4342827974862,,,not applicable,False,initial
+SW_noH,2006,s(week),9,5.26996011862404,0.854547015906049,0.0175,k.check,True,initial
+SW_noH,2006,"te(Tm,Lm)",24,11.8604045036221,,,edf>=0.9k',False,initial
+SW_noH,2006,"te(Pm,Lm)",23,5.6722401768921,,,edf>=0.9k',False,initial
+SW_noH,2006,s(county),58,46.4319645061484,,,not applicable,False,after doubling
+SW_noH,2006,s(week),19,5.68718345054166,0.854655942651243,0.0175,k.check,True,after doubling
+SW_noH,2006,"te(Tm,Lm)",24,11.8584431734706,,,edf>=0.9k',False,after doubling
+SW_noH,2006,"te(Pm,Lm)",23,5.67583036492048,,,edf>=0.9k',False,after doubling
+SW_noH,2007,s(county),58,46.9533457213259,,,not applicable,False,initial
+SW_noH,2007,s(week),9,5.52287157728177,0.844291556595944,0.0025,k.check,True,initial
+SW_noH,2007,"te(Tm,Lm)",24,11.3596730870224,,,edf>=0.9k',False,initial
+SW_noH,2007,"te(Pm,Lm)",23,6.01064904241404,,,edf>=0.9k',False,initial
+SW_noH,2007,s(county),58,46.9511595371909,,,not applicable,False,after doubling
+SW_noH,2007,s(week),19,6.04386925203862,0.844464952414246,0.0025,k.check,True,after doubling
+SW_noH,2007,"te(Tm,Lm)",24,11.3635962396464,,,edf>=0.9k',False,after doubling
+SW_noH,2007,"te(Pm,Lm)",23,6.01063119456374,,,edf>=0.9k',False,after doubling
+SW_noH,2008,s(county),58,47.1242930071001,,,not applicable,False,initial
+SW_noH,2008,s(week),9,5.07494690339891,0.844135114200156,0.0,k.check,True,initial
+SW_noH,2008,"te(Tm,Lm)",24,12.4793822178686,,,edf>=0.9k',False,initial
+SW_noH,2008,"te(Pm,Lm)",23,6.15331329174686,,,edf>=0.9k',False,initial
+SW_noH,2008,s(county),58,47.1229621781709,,,not applicable,False,after doubling
+SW_noH,2008,s(week),19,5.47138197948763,0.844271381062586,0.0,k.check,True,after doubling
+SW_noH,2008,"te(Tm,Lm)",24,12.4759399780939,,,edf>=0.9k',False,after doubling
+SW_noH,2008,"te(Pm,Lm)",23,6.13854953514895,,,edf>=0.9k',False,after doubling
+SW_noH,2009,s(county),58,47.4676366245025,,,not applicable,False,initial
+SW_noH,2009,s(week),9,5.33480860852548,0.834360076806688,0.0,k.check,True,initial
+SW_noH,2009,"te(Tm,Lm)",24,12.3431589346222,,,edf>=0.9k',False,initial
+SW_noH,2009,"te(Pm,Lm)",23,5.78749643384319,,,edf>=0.9k',False,initial
+SW_noH,2009,s(county),58,47.4650535985473,,,not applicable,False,after doubling
+SW_noH,2009,s(week),19,5.75481045765209,0.834447270088896,0.0,k.check,True,after doubling
+SW_noH,2009,"te(Tm,Lm)",24,12.3421987400025,,,edf>=0.9k',False,after doubling
+SW_noH,2009,"te(Pm,Lm)",23,5.78842962215837,,,edf>=0.9k',False,after doubling
+SW_noH,2010,s(county),58,47.8759110692969,,,not applicable,False,initial
+SW_noH,2010,s(week),9,5.4007621312449,0.843174828991234,0.005,k.check,True,initial
+SW_noH,2010,"te(Tm,Lm)",24,12.2808138495092,,,edf>=0.9k',False,initial
+SW_noH,2010,"te(Pm,Lm)",23,6.01751789238691,,,edf>=0.9k',False,initial
+SW_noH,2010,s(county),58,47.8726633005693,,,not applicable,False,after doubling
+SW_noH,2010,s(week),19,5.85505659576214,0.843273872080146,0.005,k.check,True,after doubling
+SW_noH,2010,"te(Tm,Lm)",24,12.2785670873931,,,edf>=0.9k',False,after doubling
+SW_noH,2010,"te(Pm,Lm)",23,6.02113610344924,,,edf>=0.9k',False,after doubling
+SW_noH,2011,s(county),58,48.0562407281734,,,not applicable,False,initial
+SW_noH,2011,s(week),9,5.33940513682374,0.846922629001819,0.0025,k.check,True,initial
+SW_noH,2011,"te(Tm,Lm)",24,11.726948795262,,,edf>=0.9k',False,initial
+SW_noH,2011,"te(Pm,Lm)",23,5.93855106538076,,,edf>=0.9k',False,initial
+SW_noH,2011,s(county),58,48.0520695004194,,,not applicable,False,after doubling
+SW_noH,2011,s(week),19,5.76888644536792,0.847023602027553,0.0025,k.check,True,after doubling
+SW_noH,2011,"te(Tm,Lm)",24,12.3256225432495,,,edf>=0.9k',False,after doubling
+SW_noH,2011,"te(Pm,Lm)",23,5.9392950678893,,,edf>=0.9k',False,after doubling
+SW_noH,2012,s(county),58,46.8626165854729,,,not applicable,False,initial
+SW_noH,2012,s(week),9,5.42876244593852,0.859276807368973,0.0075,k.check,True,initial
+SW_noH,2012,"te(Tm,Lm)",24,11.9481716708883,,,edf>=0.9k',False,initial
+SW_noH,2012,"te(Pm,Lm)",23,5.97454128072497,,,edf>=0.9k',False,initial
+SW_noH,2012,s(county),58,46.8600500123813,,,not applicable,False,after doubling
+SW_noH,2012,s(week),19,5.87522265309051,0.85935558445559,0.0075,k.check,True,after doubling
+SW_noH,2012,"te(Tm,Lm)",24,11.9534802471629,,,edf>=0.9k',False,after doubling
+SW_noH,2012,"te(Pm,Lm)",23,5.9752792195481,,,edf>=0.9k',False,after doubling
+SW_noH,2013,s(county),58,46.8053797927425,,,not applicable,False,initial
+SW_noH,2013,s(week),9,5.1260160982217,0.849453779705991,0.0,k.check,True,initial
+SW_noH,2013,"te(Tm,Lm)",24,12.3001931714011,,,edf>=0.9k',False,initial
+SW_noH,2013,"te(Pm,Lm)",23,5.69788920662449,,,edf>=0.9k',False,initial
+SW_noH,2013,s(county),58,46.8035420478402,,,not applicable,False,after doubling
+SW_noH,2013,s(week),19,5.49755286337246,0.849579742131083,0.0,k.check,True,after doubling
+SW_noH,2013,"te(Tm,Lm)",24,12.2979213277187,,,edf>=0.9k',False,after doubling
+SW_noH,2013,"te(Pm,Lm)",23,5.69888215802229,,,edf>=0.9k',False,after doubling
+SW_noH,2014,s(county),58,47.3771310129796,,,not applicable,False,initial
+SW_noH,2014,s(week),9,5.33025196393425,0.865391120322108,0.0075,k.check,True,initial
+SW_noH,2014,"te(Tm,Lm)",24,11.7131922392139,,,edf>=0.9k',False,initial
+SW_noH,2014,"te(Pm,Lm)",23,6.34254528693842,,,edf>=0.9k',False,initial
+SW_noH,2014,s(county),58,47.3748552738375,,,not applicable,False,after doubling
+SW_noH,2014,s(week),19,5.77960213106099,0.865496232033307,0.0075,k.check,True,after doubling
+SW_noH,2014,"te(Tm,Lm)",24,11.7072320419442,,,edf>=0.9k',False,after doubling
+SW_noH,2014,"te(Pm,Lm)",23,6.352176033362,,,edf>=0.9k',False,after doubling
+SW_noH,2015,s(county),58,47.7009146349461,,,not applicable,False,initial
+SW_noH,2015,s(week),9,5.20258898686942,0.856542168651642,0.0,k.check,True,initial
+SW_noH,2015,"te(Tm,Lm)",24,11.1968678514182,,,edf>=0.9k',False,initial
+SW_noH,2015,"te(Pm,Lm)",23,5.89114559003311,,,edf>=0.9k',False,initial
+SW_noH,2015,s(county),58,47.6982383764629,,,not applicable,False,after doubling
+SW_noH,2015,s(week),19,5.59778674884101,0.856608779552721,0.0,k.check,True,after doubling
+SW_noH,2015,"te(Tm,Lm)",24,11.1931383460582,,,edf>=0.9k',False,after doubling
+SW_noH,2015,"te(Pm,Lm)",23,5.89137268692032,,,edf>=0.9k',False,after doubling
+SW_noH,2016,s(county),58,46.9682717310036,,,not applicable,False,initial
+SW_noH,2016,s(week),9,5.14709978720674,0.840026604524419,0.0025,k.check,True,initial
+SW_noH,2016,"te(Tm,Lm)",24,12.0704136737893,,,edf>=0.9k',False,initial
+SW_noH,2016,"te(Pm,Lm)",23,5.88565065272332,,,edf>=0.9k',False,initial
+SW_noH,2016,s(county),58,46.9666826697268,,,not applicable,False,after doubling
+SW_noH,2016,s(week),19,5.52889424059104,0.840108949491477,0.0025,k.check,True,after doubling
+SW_noH,2016,"te(Tm,Lm)",24,12.0679230888191,,,edf>=0.9k',False,after doubling
+SW_noH,2016,"te(Pm,Lm)",23,5.8860361918058,,,edf>=0.9k',False,after doubling
+SW_noH,2017,s(county),58,46.8011492534306,,,not applicable,False,initial
+SW_noH,2017,s(week),9,5.25811146149905,0.839436588880554,0.005,k.check,True,initial
+SW_noH,2017,"te(Tm,Lm)",24,12.5133114848271,,,edf>=0.9k',False,initial
+SW_noH,2017,"te(Pm,Lm)",23,6.51972937871653,,,edf>=0.9k',False,initial
+SW_noH,2017,s(county),58,46.7986969940584,,,not applicable,False,after doubling
+SW_noH,2017,s(week),19,5.68000883363569,0.839508567830874,0.005,k.check,True,after doubling
+SW_noH,2017,"te(Tm,Lm)",24,12.5145138700661,,,edf>=0.9k',False,after doubling
+SW_noH,2017,"te(Pm,Lm)",23,6.52709997931275,,,edf>=0.9k',False,after doubling
+SW_noH,2018,s(county),58,47.0382253217402,,,not applicable,False,initial
+SW_noH,2018,s(week),9,5.44155991141823,0.837334409426523,0.0,k.check,True,initial
+SW_noH,2018,"te(Tm,Lm)",24,12.0014044616031,,,edf>=0.9k',False,initial
+SW_noH,2018,"te(Pm,Lm)",23,6.02097133934136,,,edf>=0.9k',False,initial
+SW_noH,2018,s(county),58,47.0358649049187,,,not applicable,False,after doubling
+SW_noH,2018,s(week),19,5.94179466967769,0.837406929747924,0.0,k.check,True,after doubling
+SW_noH,2018,"te(Tm,Lm)",24,11.7167006088743,,,edf>=0.9k',False,after doubling
+SW_noH,2018,"te(Pm,Lm)",23,6.0202135287206,,,edf>=0.9k',False,after doubling
+SW_noH,2019,s(county),58,47.3971063450874,,,not applicable,False,initial
+SW_noH,2019,s(week),9,5.29953396602794,0.841192913711949,0.0,k.check,True,initial
+SW_noH,2019,"te(Tm,Lm)",24,11.7043533444523,,,edf>=0.9k',False,initial
+SW_noH,2019,"te(Pm,Lm)",23,5.9671818075444,,,edf>=0.9k',False,initial
+SW_noH,2019,s(county),58,47.3940575033089,,,not applicable,False,after doubling
+SW_noH,2019,s(week),19,5.68483300436007,0.841252614409117,0.0,k.check,True,after doubling
+SW_noH,2019,"te(Tm,Lm)",24,11.7077433976668,,,edf>=0.9k',False,after doubling
+SW_noH,2019,"te(Pm,Lm)",23,5.97245851613142,,,edf>=0.9k',False,after doubling
+SW_noH,2020,s(county),58,46.9698935020291,,,not applicable,False,initial
+SW_noH,2020,s(week),9,5.13663962932178,0.841097782296383,0.0025,k.check,True,initial
+SW_noH,2020,"te(Tm,Lm)",24,12.1493594308631,,,edf>=0.9k',False,initial
+SW_noH,2020,"te(Pm,Lm)",23,5.79333018014734,,,edf>=0.9k',False,initial
+SW_noH,2020,s(county),58,46.9679558442798,,,not applicable,False,after doubling
+SW_noH,2020,s(week),19,5.52794784368947,0.841196680109378,0.0025,k.check,True,after doubling
+SW_noH,2020,"te(Tm,Lm)",24,12.1500871851777,,,edf>=0.9k',False,after doubling
+SW_noH,2020,"te(Pm,Lm)",23,5.79417409440788,,,edf>=0.9k',False,after doubling
+SW_noH,2021,s(county),58,46.7103777645271,,,not applicable,False,initial
+SW_noH,2021,s(week),9,5.35431254431525,0.847498775897299,0.0075,k.check,True,initial
+SW_noH,2021,"te(Tm,Lm)",24,12.4150577610209,,,edf>=0.9k',False,initial
+SW_noH,2021,"te(Pm,Lm)",23,5.85200636969023,,,edf>=0.9k',False,initial
+SW_noH,2021,s(county),58,46.7079025070297,,,not applicable,False,after doubling
+SW_noH,2021,s(week),19,5.77980020108429,0.847574731839385,0.0075,k.check,True,after doubling
+SW_noH,2021,"te(Tm,Lm)",24,12.4159506652835,,,edf>=0.9k',False,after doubling
+SW_noH,2021,"te(Pm,Lm)",23,5.85260780062744,,,edf>=0.9k',False,after doubling
+SW_noH,2022,s(county),58,46.7663038182141,,,not applicable,False,initial
+SW_noH,2022,s(week),9,5.23720771789775,0.840891928243944,0.0025,k.check,True,initial
+SW_noH,2022,"te(Tm,Lm)",24,12.2252350793104,,,edf>=0.9k',False,initial
+SW_noH,2022,"te(Pm,Lm)",23,6.0609414489672,,,edf>=0.9k',False,initial
+SW_noH,2022,s(county),58,46.7643083025224,,,not applicable,False,after doubling
+SW_noH,2022,s(week),19,5.63839415311817,0.840960792441884,0.0025,k.check,True,after doubling
+SW_noH,2022,"te(Tm,Lm)",24,12.2048511803053,,,edf>=0.9k',False,after doubling
+SW_noH,2022,"te(Pm,Lm)",23,6.06150810522968,,,edf>=0.9k',False,after doubling
+SW_noH,2023,s(county),58,46.7878163603845,,,not applicable,False,initial
+SW_noH,2023,s(week),9,5.29658342774347,0.837493197743102,0.0,k.check,True,initial
+SW_noH,2023,"te(Tm,Lm)",24,12.5862516002278,,,edf>=0.9k',False,initial
+SW_noH,2023,"te(Pm,Lm)",23,6.08680279006474,,,edf>=0.9k',False,initial
+SW_noH,2023,s(county),58,46.7849712846043,,,not applicable,False,after doubling
+SW_noH,2023,s(week),19,5.69334834739847,0.837544198262825,0.0,k.check,True,after doubling
+SW_noH,2023,"te(Tm,Lm)",24,12.5854867159484,,,edf>=0.9k',False,after doubling
+SW_noH,2023,"te(Pm,Lm)",23,6.08743721450629,,,edf>=0.9k',False,after doubling
+SW_noH,2024,s(county),58,46.7621247005643,,,not applicable,False,initial
+SW_noH,2024,s(week),9,5.15810814520206,0.848599058760889,0.0025,k.check,True,initial
+SW_noH,2024,"te(Tm,Lm)",24,11.9284596506969,,,edf>=0.9k',False,initial
+SW_noH,2024,"te(Pm,Lm)",23,6.09544071636996,,,edf>=0.9k',False,initial
+SW_noH,2024,s(county),58,46.7608124468132,,,not applicable,False,after doubling
+SW_noH,2024,s(week),19,5.5449566351904,0.848689557868076,0.0025,k.check,True,after doubling
+SW_noH,2024,"te(Tm,Lm)",24,11.9249754627132,,,edf>=0.9k',False,after doubling
+SW_noH,2024,"te(Pm,Lm)",23,6.09645711123238,,,edf>=0.9k',False,after doubling
+SW_noH,2025,s(county),58,47.1832137437589,,,not applicable,False,initial
+SW_noH,2025,s(week),9,5.35703696342711,0.84508343837053,0.0,k.check,True,initial
+SW_noH,2025,"te(Tm,Lm)",24,12.4382799341503,,,edf>=0.9k',False,initial
+SW_noH,2025,"te(Pm,Lm)",23,6.33390549243852,,,edf>=0.9k',False,initial
+SW_noH,2025,s(county),58,47.180381819037,,,not applicable,False,after doubling
+SW_noH,2025,s(week),19,5.80086984219652,0.8451598313707,0.0,k.check,True,after doubling
+SW_noH,2025,"te(Tm,Lm)",24,12.4368602303959,,,edf>=0.9k',False,after doubling
+SW_noH,2025,"te(Pm,Lm)",23,6.33807094258832,,,edf>=0.9k',False,after doubling
+SW_noP,2006,s(county),58,46.6614377943029,,,not applicable,False,initial
+SW_noP,2006,s(week),9,5.44785881049441,0.856156426280657,0.0175,k.check,True,initial
+SW_noP,2006,"te(Tm,Lm)",24,11.5250257081478,,,edf>=0.9k',False,initial
+SW_noP,2006,"te(Hm,Lm)",23,9.25559973644588,,,edf>=0.9k',False,initial
+SW_noP,2006,s(county),58,46.6596193434456,,,not applicable,False,after doubling
+SW_noP,2006,s(week),19,5.93592784615126,0.856285335958018,0.02,k.check,True,after doubling
+SW_noP,2006,"te(Tm,Lm)",24,11.5287061035656,,,edf>=0.9k',False,after doubling
+SW_noP,2006,"te(Hm,Lm)",23,9.24504374143933,,,edf>=0.9k',False,after doubling
+SW_noP,2007,s(county),58,47.3836016989929,,,not applicable,False,initial
+SW_noP,2007,s(week),9,5.57834866263245,0.846509641311702,0.0025,k.check,True,initial
+SW_noP,2007,"te(Tm,Lm)",24,11.2050850284749,,,edf>=0.9k',False,initial
+SW_noP,2007,"te(Hm,Lm)",23,8.24164111626838,,,edf>=0.9k',False,initial
+SW_noP,2007,s(county),58,47.382208967755,,,not applicable,False,after doubling
+SW_noP,2007,s(week),19,6.12420078402291,0.846687430582695,0.0025,k.check,True,after doubling
+SW_noP,2007,"te(Tm,Lm)",24,11.2091292821263,,,edf>=0.9k',False,after doubling
+SW_noP,2007,"te(Hm,Lm)",23,8.26011773020922,,,edf>=0.9k',False,after doubling
+SW_noP,2008,s(county),58,47.5662943402546,,,not applicable,False,initial
+SW_noP,2008,s(week),9,5.29485613922912,0.847206410523437,0.0,k.check,True,initial
+SW_noP,2008,"te(Tm,Lm)",24,11.9986423803083,,,edf>=0.9k',False,initial
+SW_noP,2008,"te(Hm,Lm)",23,10.6779358121714,,,edf>=0.9k',False,initial
+SW_noP,2008,s(county),58,47.5655464566176,,,not applicable,False,after doubling
+SW_noP,2008,s(week),19,5.76275935415719,0.847358964796798,0.0,k.check,True,after doubling
+SW_noP,2008,"te(Tm,Lm)",24,11.994830381983,,,edf>=0.9k',False,after doubling
+SW_noP,2008,"te(Hm,Lm)",23,10.6604214792774,,,edf>=0.9k',False,after doubling
+SW_noP,2009,s(county),58,47.7613020944302,,,not applicable,False,initial
+SW_noP,2009,s(week),9,5.4955269427918,0.835540622030182,0.0,k.check,True,initial
+SW_noP,2009,"te(Tm,Lm)",24,11.8909583517363,,,edf>=0.9k',False,initial
+SW_noP,2009,"te(Hm,Lm)",23,9.19158783546815,,,edf>=0.9k',False,initial
+SW_noP,2009,s(county),58,47.7595764071421,,,not applicable,False,after doubling
+SW_noP,2009,s(week),19,5.97004880365301,0.835643458498262,0.0,k.check,True,after doubling
+SW_noP,2009,"te(Tm,Lm)",24,11.8901951462428,,,edf>=0.9k',False,after doubling
+SW_noP,2009,"te(Hm,Lm)",23,9.18410497098846,,,edf>=0.9k',False,after doubling
+SW_noP,2010,s(county),58,48.1246197194804,,,not applicable,False,initial
+SW_noP,2010,s(week),9,5.57802865051632,0.84464970592265,0.005,k.check,True,initial
+SW_noP,2010,"te(Tm,Lm)",24,11.8176029665096,,,edf>=0.9k',False,initial
+SW_noP,2010,"te(Hm,Lm)",23,9.52716232927529,,,edf>=0.9k',False,initial
+SW_noP,2010,s(county),58,48.1220752486716,,,not applicable,False,after doubling
+SW_noP,2010,s(week),19,6.09756299950326,0.844762827520299,0.0075,k.check,True,after doubling
+SW_noP,2010,"te(Tm,Lm)",24,12.8697480590846,,,edf>=0.9k',False,after doubling
+SW_noP,2010,"te(Hm,Lm)",23,9.5202503243857,,,edf>=0.9k',False,after doubling
+SW_noP,2011,s(county),58,48.4479521323964,,,not applicable,False,initial
+SW_noP,2011,s(week),9,5.4636005452797,0.849112801464965,0.0025,k.check,True,initial
+SW_noP,2011,"te(Tm,Lm)",24,12.4410523854762,,,edf>=0.9k',False,initial
+SW_noP,2011,"te(Hm,Lm)",23,9.75314205269333,,,edf>=0.9k',False,initial
+SW_noP,2011,s(county),58,48.4450359394519,,,not applicable,False,after doubling
+SW_noP,2011,s(week),19,5.93451508874429,0.84922188887571,0.0025,k.check,True,after doubling
+SW_noP,2011,"te(Tm,Lm)",24,11.9099875340689,,,edf>=0.9k',False,after doubling
+SW_noP,2011,"te(Hm,Lm)",23,9.73421705038525,,,edf>=0.9k',False,after doubling
+SW_noP,2012,s(county),58,47.3842137979141,,,not applicable,False,initial
+SW_noP,2012,s(week),9,5.61313596564339,0.860599293896154,0.0125,k.check,True,initial
+SW_noP,2012,"te(Tm,Lm)",24,11.1799503199709,,,edf>=0.9k',False,initial
+SW_noP,2012,"te(Hm,Lm)",23,8.86452812853287,,,edf>=0.9k',False,initial
+SW_noP,2012,s(county),58,47.3824420400446,,,not applicable,False,after doubling
+SW_noP,2012,s(week),19,6.12387887042412,0.860683192590204,0.0125,k.check,True,after doubling
+SW_noP,2012,"te(Tm,Lm)",24,10.9527338173652,,,edf>=0.9k',False,after doubling
+SW_noP,2012,"te(Hm,Lm)",23,8.85403262121079,,,edf>=0.9k',False,after doubling
+SW_noP,2013,s(county),58,47.1252393793867,,,not applicable,False,initial
+SW_noP,2013,s(week),9,5.3438170950269,0.850339749633102,0.0,k.check,True,initial
+SW_noP,2013,"te(Tm,Lm)",24,11.828412800247,,,edf>=0.9k',False,initial
+SW_noP,2013,"te(Hm,Lm)",23,9.10274207175717,,,edf>=0.9k',False,initial
+SW_noP,2013,s(county),58,47.1243172671292,,,not applicable,False,after doubling
+SW_noP,2013,s(week),19,5.78176066687007,0.85049027240656,0.0,k.check,True,after doubling
+SW_noP,2013,"te(Tm,Lm)",24,11.8248202716214,,,edf>=0.9k',False,after doubling
+SW_noP,2013,"te(Hm,Lm)",23,9.09585313546875,,,edf>=0.9k',False,after doubling
+SW_noP,2014,s(county),58,47.7527819047523,,,not applicable,False,initial
+SW_noP,2014,s(week),9,5.46033981906566,0.866142635786936,0.0075,k.check,True,initial
+SW_noP,2014,"te(Tm,Lm)",24,11.3516295464053,,,edf>=0.9k',False,initial
+SW_noP,2014,"te(Hm,Lm)",23,9.31795516123721,,,edf>=0.9k',False,initial
+SW_noP,2014,s(county),58,47.7509069511817,,,not applicable,False,after doubling
+SW_noP,2014,s(week),19,5.95004165210281,0.866254006258899,0.0075,k.check,True,after doubling
+SW_noP,2014,"te(Tm,Lm)",24,11.3497794378768,,,edf>=0.9k',False,after doubling
+SW_noP,2014,"te(Hm,Lm)",23,9.28472813801799,,,edf>=0.9k',False,after doubling
+SW_noP,2015,s(county),58,47.9835371926953,,,not applicable,False,initial
+SW_noP,2015,s(week),9,5.43209754489726,0.859815563543564,0.0,k.check,True,initial
+SW_noP,2015,"te(Tm,Lm)",24,10.4041475148216,,,edf>=0.9k',False,initial
+SW_noP,2015,"te(Hm,Lm)",23,10.5880207772162,,,edf>=0.9k',False,initial
+SW_noP,2015,s(county),58,47.9818704512612,,,not applicable,False,after doubling
+SW_noP,2015,s(week),19,5.90840881599278,0.859894134711733,0.0,k.check,True,after doubling
+SW_noP,2015,"te(Tm,Lm)",24,10.3955727756048,,,edf>=0.9k',False,after doubling
+SW_noP,2015,"te(Hm,Lm)",23,10.5835493392416,,,edf>=0.9k',False,after doubling
+SW_noP,2016,s(county),58,47.4460022160377,,,not applicable,False,initial
+SW_noP,2016,s(week),9,5.27339844508449,0.840814723369343,0.0,k.check,True,initial
+SW_noP,2016,"te(Tm,Lm)",24,11.6334143098789,,,edf>=0.9k',False,initial
+SW_noP,2016,"te(Hm,Lm)",23,9.60534665127191,,,edf>=0.9k',False,initial
+SW_noP,2016,s(county),58,47.4451873448512,,,not applicable,False,after doubling
+SW_noP,2016,s(week),19,5.69602709830382,0.840904048650071,0.0,k.check,True,after doubling
+SW_noP,2016,"te(Tm,Lm)",24,11.6316244358572,,,edf>=0.9k',False,after doubling
+SW_noP,2016,"te(Hm,Lm)",23,9.59728239133722,,,edf>=0.9k',False,after doubling
+SW_noP,2017,s(county),58,47.1469974976946,,,not applicable,False,initial
+SW_noP,2017,s(week),9,5.42504621474477,0.839522114340295,0.0025,k.check,True,initial
+SW_noP,2017,"te(Tm,Lm)",24,12.1092060520379,,,edf>=0.9k',False,initial
+SW_noP,2017,"te(Hm,Lm)",23,9.41383984439366,,,edf>=0.9k',False,initial
+SW_noP,2017,s(county),58,47.1458968040752,,,not applicable,False,after doubling
+SW_noP,2017,s(week),19,5.89982094028473,0.839595477946043,0.0025,k.check,True,after doubling
+SW_noP,2017,"te(Tm,Lm)",24,12.1099919541584,,,edf>=0.9k',False,after doubling
+SW_noP,2017,"te(Hm,Lm)",23,9.3955323926429,,,edf>=0.9k',False,after doubling
+SW_noP,2018,s(county),58,47.3642616254774,,,not applicable,False,initial
+SW_noP,2018,s(week),9,5.59059553531353,0.837583464217833,0.0,k.check,True,initial
+SW_noP,2018,"te(Tm,Lm)",24,11.4441754212956,,,edf>=0.9k',False,initial
+SW_noP,2018,"te(Hm,Lm)",23,9.44131556535278,,,edf>=0.9k',False,initial
+SW_noP,2018,s(county),58,47.3628317135108,,,not applicable,False,after doubling
+SW_noP,2018,s(week),19,6.15740417481611,0.837665691925219,0.0,k.check,True,after doubling
+SW_noP,2018,"te(Tm,Lm)",24,11.440042479155,,,edf>=0.9k',False,after doubling
+SW_noP,2018,"te(Hm,Lm)",23,9.41731524964823,,,edf>=0.9k',False,after doubling
+SW_noP,2019,s(county),58,47.6880688700788,,,not applicable,False,initial
+SW_noP,2019,s(week),9,5.52882258294625,0.842526486862322,0.0,k.check,True,initial
+SW_noP,2019,"te(Tm,Lm)",24,11.2141637529905,,,edf>=0.9k',False,initial
+SW_noP,2019,"te(Hm,Lm)",23,10.5074329476702,,,edf>=0.9k',False,initial
+SW_noP,2019,s(county),58,47.6867229142535,,,not applicable,False,after doubling
+SW_noP,2019,s(week),19,5.9852821650591,0.842588787497785,0.0,k.check,True,after doubling
+SW_noP,2019,"te(Tm,Lm)",24,11.2187634650021,,,edf>=0.9k',False,after doubling
+SW_noP,2019,"te(Hm,Lm)",23,10.4830330843715,,,edf>=0.9k',False,after doubling
+SW_noP,2020,s(county),58,47.2826017660985,,,not applicable,False,initial
+SW_noP,2020,s(week),9,5.3272144555529,0.840207156186901,0.0,k.check,True,initial
+SW_noP,2020,"te(Tm,Lm)",24,11.8097727051561,,,edf>=0.9k',False,initial
+SW_noP,2020,"te(Hm,Lm)",23,9.6715487896847,,,edf>=0.9k',False,initial
+SW_noP,2020,s(county),58,47.2812295245945,,,not applicable,False,after doubling
+SW_noP,2020,s(week),19,5.78037126050156,0.840325290995539,0.0,k.check,True,after doubling
+SW_noP,2020,"te(Tm,Lm)",24,11.8102296154379,,,edf>=0.9k',False,after doubling
+SW_noP,2020,"te(Hm,Lm)",23,9.66166605538002,,,edf>=0.9k',False,after doubling
+SW_noP,2021,s(county),58,46.9995576259243,,,not applicable,False,initial
+SW_noP,2021,s(week),9,5.55817955162531,0.846539235976815,0.0075,k.check,True,initial
+SW_noP,2021,"te(Tm,Lm)",24,11.8896862856482,,,edf>=0.9k',False,initial
+SW_noP,2021,"te(Hm,Lm)",23,9.69091434096454,,,edf>=0.9k',False,initial
+SW_noP,2021,s(county),58,46.9980741644156,,,not applicable,False,after doubling
+SW_noP,2021,s(week),19,6.05577242782492,0.846622575058025,0.01,k.check,True,after doubling
+SW_noP,2021,"te(Tm,Lm)",24,11.8896366446624,,,edf>=0.9k',False,after doubling
+SW_noP,2021,"te(Hm,Lm)",23,9.67161214584458,,,edf>=0.9k',False,after doubling
+SW_noP,2022,s(county),58,47.2208102343328,,,not applicable,False,initial
+SW_noP,2022,s(week),9,5.38671809467616,0.841934960846586,0.0025,k.check,True,initial
+SW_noP,2022,"te(Tm,Lm)",24,11.7639672244748,,,edf>=0.9k',False,initial
+SW_noP,2022,"te(Hm,Lm)",23,9.54339256024996,,,edf>=0.9k',False,initial
+SW_noP,2022,s(county),58,47.2199112960456,,,not applicable,False,after doubling
+SW_noP,2022,s(week),19,5.84157555305032,0.842011481233675,0.0025,k.check,True,after doubling
+SW_noP,2022,"te(Tm,Lm)",24,11.7650586028495,,,edf>=0.9k',False,after doubling
+SW_noP,2022,"te(Hm,Lm)",23,9.53772218833845,,,edf>=0.9k',False,after doubling
+SW_noP,2023,s(county),58,47.2065693630862,,,not applicable,False,initial
+SW_noP,2023,s(week),9,5.47171799381663,0.83732911043559,0.0,k.check,True,initial
+SW_noP,2023,"te(Tm,Lm)",24,11.9738196150089,,,edf>=0.9k',False,initial
+SW_noP,2023,"te(Hm,Lm)",23,10.4703871551572,,,edf>=0.9k',False,initial
+SW_noP,2023,s(county),58,47.2046004055169,,,not applicable,False,after doubling
+SW_noP,2023,s(week),19,5.92040455545793,0.837379184687371,0.0,k.check,True,after doubling
+SW_noP,2023,"te(Tm,Lm)",24,11.9729995754153,,,edf>=0.9k',False,after doubling
+SW_noP,2023,"te(Hm,Lm)",23,10.4496133698274,,,edf>=0.9k',False,after doubling
+SW_noP,2024,s(county),58,47.0740467697453,,,not applicable,False,initial
+SW_noP,2024,s(week),9,5.38388004526655,0.845855794764029,0.0025,k.check,True,initial
+SW_noP,2024,"te(Tm,Lm)",24,11.4680559484916,,,edf>=0.9k',False,initial
+SW_noP,2024,"te(Hm,Lm)",23,9.58246765685006,,,edf>=0.9k',False,initial
+SW_noP,2024,s(county),58,47.0737777016496,,,not applicable,False,after doubling
+SW_noP,2024,s(week),19,5.8397582646129,0.845960934732827,0.0025,k.check,True,after doubling
+SW_noP,2024,"te(Tm,Lm)",24,11.4653145680126,,,edf>=0.9k',False,after doubling
+SW_noP,2024,"te(Hm,Lm)",23,9.55901081425296,,,edf>=0.9k',False,after doubling
+SW_noP,2025,s(county),58,47.5371408127625,,,not applicable,False,initial
+SW_noP,2025,s(week),9,5.44629996977285,0.843385253573585,0.0,k.check,True,initial
+SW_noP,2025,"te(Tm,Lm)",24,11.9645612008999,,,edf>=0.9k',False,initial
+SW_noP,2025,"te(Hm,Lm)",23,8.96596147360762,,,edf>=0.9k',False,initial
+SW_noP,2025,s(county),58,47.5355492001787,,,not applicable,False,after doubling
+SW_noP,2025,s(week),19,5.91802388423284,0.843461586057563,0.0,k.check,True,after doubling
+SW_noP,2025,"te(Tm,Lm)",24,11.9643546163118,,,edf>=0.9k',False,after doubling
+SW_noP,2025,"te(Hm,Lm)",23,8.9619132274812,,,edf>=0.9k',False,after doubling

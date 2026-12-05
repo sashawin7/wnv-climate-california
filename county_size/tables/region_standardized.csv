@@ -1,0 +1,4 @@
+region_mix_of,large_rate,small_rate,small_to_large_ratio
+Large,0.7748,0.8899,1.1485
+Small,0.9425,1.9222,2.0395
+own (crude),0.7748,1.9222,2.4807

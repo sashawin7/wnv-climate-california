@@ -1,0 +1,4 @@
+h,r_raw_neighbours,r_raw_own,r_deseason_neighbours,r_deseason_own,own_window_zero_n,"P(case>0 | own=0, nb>0) %","P(case>0 | own=0, nb=0) %",r_own_vs_nb_windows
+1,0.355,0.624,0.28,0.484,22716,5.676,1.169,0.501
+2,0.334,0.594,0.255,0.451,23031,6.441,1.533,0.503
+4,0.285,0.512,0.198,0.363,23715,8.126,2.595,0.5

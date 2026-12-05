@@ -1,0 +1,2 @@
+"model","season","n_train","n_test","converged","c1_fallback_discrete_false","discrete","n_warnings","warnings","c2_action","k_used","theta","edf_total","n_coef","fit_seconds","fold_seconds","finished_at"
+"W",2011,25346,1334,TRUE,FALSE,TRUE,0,"","none","county=-;T=5;H=5;P=5",0.37978698801454,82.0474556634283,129,7.2,8,"2026-11-13 16:10:43"

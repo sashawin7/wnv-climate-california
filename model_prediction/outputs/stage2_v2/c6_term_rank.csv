@@ -1,0 +1,6 @@
+"term","columns","rank","redundant"
+"s(county)",58,58,0
+"s(week)",19,19,0
+"te(Tm,LmT)",24,21,3
+"te(Hm,LmH)",24,21,3
+"te(Pm,LmP)",24,21,3

@@ -1,0 +1,41 @@
+{
+  "processed_csv": "data/processed/ca_wnv_weather_weekly.csv",
+  "processed_csv_bytes": 66915965,
+  "processed_csv_sha256": "a7ebb9a0e0b4982356761941513759d2163814949dd69881b2c375d3ce82971e",
+  "processed_csv_last_modified_local": "2026-10-16T14:09:00.396991730-04:00",
+  "build_date_note": "No build log exists in data/processed or data/raw; the build date is taken from the file's last-modified time.",
+  "cdph_download_utc": "2026-10-06T16:31:24+00:00",
+  "cdph_url": "https://data.chhs.ca.gov/dataset/3205b420-3f62-4a02-8d2e-9a9ed34c49f4/resource/6ef33c1b-9f54-49f2-a92e-51a1b78f0a06/download/wnv_human_cases.csv",
+  "download_log_by_source": [
+    {
+      "source": "census_population",
+      "first": "2026-10-06T16:31:26+00:00",
+      "last": "2026-10-06T16:31:27+00:00",
+      "n": 3
+    },
+    {
+      "source": "gridmet",
+      "first": "2026-10-06T16:47:28+00:00",
+      "last": "2026-10-06T18:29:32+00:00",
+      "n": 89
+    },
+    {
+      "source": "nclimgrid",
+      "first": "2026-10-06T16:31:45+00:00",
+      "last": "2026-10-06T16:34:23+00:00",
+      "n": 261
+    },
+    {
+      "source": "usdm",
+      "first": "2026-10-06T16:31:29+00:00",
+      "last": "2026-10-06T16:31:37+00:00",
+      "n": 22
+    },
+    {
+      "source": "wnv",
+      "first": "2026-10-06T16:31:24+00:00",
+      "last": "2026-10-06T16:31:24+00:00",
+      "n": 1
+    }
+  ]
+}

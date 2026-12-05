@@ -1,0 +1,22 @@
+Shared vs separate lag matrices in bam(discrete = TRUE): simulated data only
+mgcv 1.9.4, R 4.6.0; 25346 rows; true effect only in the 3rd surface (zero-heavy 'precipitation')
+
+[shared lag matrix] fit's own in-sample log mean vs discrete prediction: max |diff| 0.0018; vs exact prediction: 1.0005
+  lag-response of the 3rd surface at x = 2.8 (log rate ratio), lags 0-16:
+  truth:    -0.168 -0.147 -0.126 -0.105 -0.084 -0.063 -0.042 -0.021 +0.000 +0.021 +0.042 +0.063 +0.084 +0.105 +0.126 +0.147 +0.168
+  discrete: -0.231 -0.118 -0.020 +0.047 +0.067 +0.033 -0.033 -0.102 -0.144 -0.139 -0.098 -0.041 +0.011 +0.042 +0.054 +0.054 +0.048
+  exact:    -0.128 -0.143 -0.152 -0.151 -0.134 -0.099 -0.052 -0.004 +0.034 +0.057 +0.068 +0.076 +0.089 +0.112 +0.145 +0.184 +0.227
+  max |error| vs truth: discrete 0.160, exact 0.059
+
+[separate lag matrix] fit's own in-sample log mean vs discrete prediction: max |diff| 0.0008; vs exact prediction: 0.0006
+  lag-response of the 3rd surface at x = 2.8 (log rate ratio), lags 0-16:
+  truth:    -0.168 -0.147 -0.126 -0.105 -0.084 -0.063 -0.042 -0.021 +0.000 +0.021 +0.042 +0.063 +0.084 +0.105 +0.126 +0.147 +0.168
+  discrete: -0.176 -0.154 -0.132 -0.110 -0.087 -0.065 -0.043 -0.021 +0.001 +0.024 +0.046 +0.068 +0.090 +0.112 +0.134 +0.157 +0.179
+  exact:    -0.176 -0.154 -0.132 -0.110 -0.087 -0.065 -0.043 -0.021 +0.001 +0.024 +0.046 +0.068 +0.090 +0.112 +0.134 +0.157 +0.179
+  max |error| vs truth: discrete 0.011, exact 0.011
+
+Held-out mean log score per county-week (higher = better):
+  season 17: S -2.3622; SW shared -2.3934; SW separate -2.3596
+  season 18: S -2.3761; SW shared -2.4037; SW separate -2.3748
+  season 19: S -2.4601; SW shared -2.4752; SW separate -2.4531
+  mean gain over S: SW with shared lag matrix -0.0246; SW with separate copies +0.0036

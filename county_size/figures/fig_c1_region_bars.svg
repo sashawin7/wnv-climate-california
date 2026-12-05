@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="959.76pt" height="540pt" viewBox="0 0 959.76 540" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-14T15:27:23.570693</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 540 
+L 959.76 540 
+L 959.76 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 90 381.6 
+L 927.36 381.6 
+L 927.36 156.05 
+L 90 156.05 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 14px; font-family: 'Arial'; fill: #0b0b0b" transform="translate(203.950625 467.076504)">Central Valley</text>
+      <text style="font-size: 14px; font-family: 'Arial'; fill: #0b0b0b" transform="translate(185.578906 486.71998)">small ÷ large = 2.1×</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 14px; font-family: 'Arial'; fill: #0b0b0b" transform="translate(448.76 468.464473)">Southern California</text>
+      <text style="font-size: 14px; font-family: 'Arial'; fill: #0b0b0b" transform="translate(414.187656 486.784512)">small ÷ large = 0.5× (1 county)</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 14px; font-family: 'Arial'; fill: #0b0b0b" transform="translate(721.3375 468.468848)">Other California</text>
+      <text style="font-size: 14px; font-family: 'Arial'; fill: #0b0b0b" transform="translate(708.928906 486.71998)">small ÷ large = 2.5×</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4">
+      <path d="M 90 381.6 
+L 927.36 381.6 
+" clip-path="url(#p4dad29f5b9)" style="fill: none; stroke: #e4e3df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_5"/>
+     <g id="text_4">
+      <text style="font-size: 12.5px; font-family: 'Arial'; text-anchor: end; fill: #52514e" x="86.5" y="386.150171" transform="rotate(-0 86.5 386.150171)">0.0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6">
+      <path d="M 90 355.472522 
+L 927.36 355.472522 
+" clip-path="url(#p4dad29f5b9)" style="fill: none; stroke: #e4e3df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7"/>
+     <g id="text_5">
+      <text style="font-size: 12.5px; font-family: 'Arial'; text-anchor: end; fill: #52514e" x="86.5" y="360.022693" transform="rotate(-0 86.5 360.022693)">0.5</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8">
+      <path d="M 90 329.345043 
+L 927.36 329.345043 
+" clip-path="url(#p4dad29f5b9)" style="fill: none; stroke: #e4e3df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9"/>
+     <g id="text_6">
+      <text style="font-size: 12.5px; font-family: 'Arial'; text-anchor: end; fill: #52514e" x="86.5" y="333.895214" transform="rotate(-0 86.5 333.895214)">1.0</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10">
+      <path d="M 90 303.217565 
+L 927.36 303.217565 
+" clip-path="url(#p4dad29f5b9)" style="fill: none; stroke: #e4e3df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+     <g id="text_7">
+      <text style="font-size: 12.5px; font-family: 'Arial'; text-anchor: end; fill: #52514e" x="86.5" y="307.767736" transform="rotate(-0 86.5 307.767736)">1.5</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_12">
+      <path d="M 90 277.090087 
+L 927.36 277.090087 
+" clip-path="url(#p4dad29f5b9)" style="fill: none; stroke: #e4e3df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 12.5px; font-family: 'Arial'; text-anchor: end; fill: #52514e" x="86.5" y="281.640258" transform="rotate(-0 86.5 281.640258)">2.0</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_14">
+      <path d="M 90 250.962609 
+L 927.36 250.962609 
+" clip-path="url(#p4dad29f5b9)" style="fill: none; stroke: #e4e3df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+     <g id="text_9">
+      <text style="font-size: 12.5px; font-family: 'Arial'; text-anchor: end; fill: #52514e" x="86.5" y="255.51278" transform="rotate(-0 86.5 255.51278)">2.5</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_16">
+      <path d="M 90 224.83513 
+L 927.36 224.83513 
+" clip-path="url(#p4dad29f5b9)" style="fill: none; stroke: #e4e3df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+     <g id="text_10">
+      <text style="font-size: 12.5px; font-family: 'Arial'; text-anchor: end; fill: #52514e" x="86.5" y="229.385301" transform="rotate(-0 86.5 229.385301)">3.0</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_18">
+      <path d="M 90 198.707652 
+L 927.36 198.707652 
+" clip-path="url(#p4dad29f5b9)" style="fill: none; stroke: #e4e3df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+     <g id="text_11">
+      <text style="font-size: 12.5px; font-family: 'Arial'; text-anchor: end; fill: #52514e" x="86.5" y="203.257823" transform="rotate(-0 86.5 203.257823)">3.5</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_20">
+      <path d="M 90 172.580174 
+L 927.36 172.580174 
+" clip-path="url(#p4dad29f5b9)" style="fill: none; stroke: #e4e3df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_12">
+      <text style="font-size: 12.5px; font-family: 'Arial'; text-anchor: end; fill: #52514e" x="86.5" y="177.130345" transform="rotate(-0 86.5 177.130345)">4.0</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 14px; font-family: 'Arial'; text-anchor: middle; fill: #52514e" x="58.178437" y="268.825" transform="rotate(-90 58.178437 268.825)">Cases per 100,000 per year</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 147.5685 381.6 
+L 241.7715 381.6 
+L 241.7715 291.270602 
+L 147.5685 291.270602 
+z
+" clip-path="url(#p4dad29f5b9)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 252.2385 381.6 
+L 346.4415 381.6 
+L 346.4415 190.455932 
+L 252.2385 190.455932 
+z
+" clip-path="url(#p4dad29f5b9)" style="fill: #eb6834"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 409.2435 381.6 
+L 503.4465 381.6 
+L 503.4465 340.451815 
+L 409.2435 340.451815 
+z
+" clip-path="url(#p4dad29f5b9)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 513.9135 381.6 
+L 608.1165 381.6 
+L 608.1165 360.875625 
+L 513.9135 360.875625 
+z
+" clip-path="url(#p4dad29f5b9)" style="fill: url(#h105a954083); stroke: #eb6834; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 670.9185 381.6 
+L 765.1215 381.6 
+L 765.1215 375.476654 
+L 670.9185 375.476654 
+z
+" clip-path="url(#p4dad29f5b9)" style="fill: #2a78d6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 775.5885 381.6 
+L 869.7915 381.6 
+L 869.7915 366.537441 
+L 775.5885 366.537441 
+z
+" clip-path="url(#p4dad29f5b9)" style="fill: #eb6834"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 90 337.22545 
+L 927.36 337.22545 
+" clip-path="url(#p4dad29f5b9)" style="fill: none; stroke-dasharray: 5.6,4.2; stroke-dashoffset: 0; stroke: #0b0b0b; stroke-width: 1.4"/>
+   </g>
+   <g id="text_14">
+    <g id="patch_9">
+     <path d="M 179.507344 289.427352 
+L 209.832656 289.427352 
+L 209.832656 273.20868 
+L 179.507344 273.20868 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; text-anchor: middle; fill: #0b0b0b" x="194.67" y="284.941063" transform="rotate(-0 194.67 284.941063)">1.73</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11.5px; font-family: 'Arial'; fill: #52514e" transform="translate(168.459883 398.316597)">8 counties</text>
+    <text style="font-size: 11.5px; font-family: 'Arial'; fill: #52514e" transform="translate(163.664922 411.602915)">1,977 cases</text>
+   </g>
+   <g id="text_16">
+    <g id="patch_10">
+     <path d="M 284.177344 188.612682 
+L 314.502656 188.612682 
+L 314.502656 172.39401 
+L 284.177344 172.39401 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; text-anchor: middle; fill: #0b0b0b" x="299.34" y="184.126393" transform="rotate(-0 299.34 184.126393)">3.66</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11.5px; font-family: 'Arial'; fill: #52514e" transform="translate(269.932344 398.316597)">10 counties</text>
+    <text style="font-size: 11.5px; font-family: 'Arial'; fill: #52514e" transform="translate(273.129883 412.346821)">878 cases</text>
+   </g>
+   <g id="text_18">
+    <g id="patch_11">
+     <path d="M 441.182344 338.608565 
+L 471.507656 338.608565 
+L 471.507656 322.389893 
+L 441.182344 322.389893 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; text-anchor: middle; fill: #0b0b0b" x="456.345" y="334.122276" transform="rotate(-0 456.345 334.122276)">0.79</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11.5px; font-family: 'Arial'; fill: #52514e" transform="translate(430.134883 398.316597)">6 counties</text>
+    <text style="font-size: 11.5px; font-family: 'Arial'; fill: #52514e" transform="translate(425.339922 411.602915)">3,381 cases</text>
+   </g>
+   <g id="text_20">
+    <g id="patch_12">
+     <path d="M 545.852344 359.032375 
+L 576.177656 359.032375 
+L 576.177656 342.813703 
+L 545.852344 342.813703 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; text-anchor: middle; fill: #0b0b0b" x="561.015" y="354.546086" transform="rotate(-0 561.015 354.546086)">0.40</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Arial'; fill: #eb6834" transform="translate(522.997617 397.229487)">Only 1 county</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Arial'; fill: #eb6834" transform="translate(535.135508 411.259712)">(Imperial)</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Arial'; fill: #eb6834" transform="translate(537.034805 426.379741)">14 cases</text>
+   </g>
+   <g id="text_22">
+    <g id="patch_13">
+     <path d="M 702.857344 373.633404 
+L 733.182656 373.633404 
+L 733.182656 357.414732 
+L 702.857344 357.414732 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; text-anchor: middle; fill: #0b0b0b" x="718.02" y="369.147115" transform="rotate(-0 718.02 369.147115)">0.12</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 11.5px; font-family: 'Arial'; fill: #52514e" transform="translate(688.612344 398.319292)">12 counties</text>
+    <text style="font-size: 11.5px; font-family: 'Arial'; fill: #52514e" transform="translate(691.809883 412.346821)">204 cases</text>
+   </g>
+   <g id="text_24">
+    <g id="patch_14">
+     <path d="M 807.527344 364.694191 
+L 837.852656 364.694191 
+L 837.852656 348.475519 
+L 807.527344 348.475519 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; text-anchor: middle; fill: #0b0b0b" x="822.69" y="360.207902" transform="rotate(-0 822.69 360.207902)">0.29</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 11.5px; font-family: 'Arial'; fill: #52514e" transform="translate(793.282344 398.319292)">21 counties</text>
+    <text style="font-size: 11.5px; font-family: 'Arial'; fill: #52514e" transform="translate(799.677422 412.346821)">64 cases</text>
+   </g>
+  </g>
+  <g id="text_26">
+   <text style="font-weight: 700; font-size: 22px; font-family: 'Arial'; text-anchor: start; fill: #0b0b0b" x="32.4" y="39.164229" transform="rotate(-0 32.4 39.164229)">WNV incidence by county size within each region, California, 2006–2025</text>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 14.5px; font-family: 'Arial'; fill: #52514e" transform="translate(32.4 67.461548)">Average yearly cases per 100,000, with each group's counties pooled together. In the Central Valley and in Other California, small</text>
+   <text style="font-size: 14.5px; font-family: 'Arial'; fill: #52514e" transform="translate(32.4 85.1473)">counties have 2 to 2.5 times the rate of large ones. Southern California has only one small county, so its bar is one county's</text>
+   <text style="font-size: 14.5px; font-family: 'Arial'; fill: #52514e" transform="translate(32.4 102.632544)">rate, not a group average.</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: end; fill: #52514e" x="927.36" y="523.390283" transform="rotate(-0 927.36 523.390283)">Source: CDPH WNV human cases; Census population</text>
+  </g>
+  <g id="legend_1">
+   <g id="patch_15">
+    <path d="M 44.1 141.214355 
+L 64.9 141.214355 
+L 64.9 132.114355 
+L 44.1 132.114355 
+z
+" style="fill: #2a78d6; stroke: #2a78d6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start" x="75.3" y="141.214355" transform="rotate(-0 75.3 141.214355)">Large counties, 250,000+ residents</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 299.53375 141.214355 
+L 320.33375 141.214355 
+L 320.33375 132.114355 
+L 299.53375 132.114355 
+z
+" style="fill: #eb6834; stroke: #eb6834; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start" x="330.73375" y="141.214355" transform="rotate(-0 330.73375 141.214355)">Small counties, under 250,000</text>
+   </g>
+   <g id="line2d_23">
+    <path d="M 527.135313 136.664355 
+L 537.535313 136.664355 
+L 547.935313 136.664355 
+" style="fill: none; stroke-dasharray: 5.6,4.2; stroke-dashoffset: 0; stroke: #0b0b0b; stroke-width: 1.4"/>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start" x="558.335313" y="141.214355" transform="rotate(-0 558.335313 141.214355)">State average (0.85)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4dad29f5b9">
+   <rect x="90" y="156.05" width="837.36" height="225.55"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h105a954083" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ffffff"/>
+   <path d="M -36 36 
+L 36 -36 
+M -32 40 
+L 40 -32 
+M -28 44 
+L 44 -28 
+M -24 48 
+L 48 -24 
+M -20 52 
+L 52 -20 
+M -16 56 
+L 56 -16 
+M -12 60 
+L 60 -12 
+M -8 64 
+L 64 -8 
+M -4 68 
+L 68 -4 
+M 0 72 
+L 72 0 
+M 4 76 
+L 76 4 
+M 8 80 
+L 80 8 
+M 12 84 
+L 84 12 
+M 16 88 
+L 88 16 
+M 20 92 
+L 92 20 
+M 24 96 
+L 96 24 
+M 28 100 
+L 100 28 
+M 32 104 
+L 104 32 
+M 36 108 
+L 108 36 
+" style="fill: #eb6834; stroke: #eb6834; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

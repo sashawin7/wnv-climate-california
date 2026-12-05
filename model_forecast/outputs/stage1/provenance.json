@@ -1,0 +1,6 @@
+{
+  "data_csv": "data/processed/ca_wnv_weather_weekly.csv",
+  "data_sha256": "a7ebb9a0e0b4982356761941513759d2163814949dd69881b2c375d3ce82971e",
+  "shapes": "data/raw/ca_counties.gpkg",
+  "shapes_sha256": "0940547311ac2526629330290590021015293271ee88c1ebe5ad54df972d7cbe"
+}

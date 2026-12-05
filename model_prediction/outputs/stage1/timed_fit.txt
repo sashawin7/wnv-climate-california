@@ -1,0 +1,12 @@
+Stage 1 timed test fit D2 (DEVIATIONS.md). Time only: no predictions or scores computed.
+date: 2026-11-13 12:57:45 EST
+model: SW (approved spec), mgcv::bam, family nb(), method fREML, discrete=TRUE, nthreads=12
+training seasons: 2007-2025 (19 seasons), weeks 22-44
+rows: 25346; counties: 58
+read CSV, elapsed seconds: 1.7
+model fit, elapsed seconds: 26.7
+fit converged (mgcv flag): TRUE; warnings during fit: 0
+R: R version 4.6.0 (2026-04-24 ucrt); mgcv 1.9.4; cores available: 14
+
+Earlier attempt D1 (gam, REML, county-specific 'fs' seasonal curves, single-threaded):
+did not finish; stopped after about 32 min wall clock (12:24:30-12:56:29), no output.

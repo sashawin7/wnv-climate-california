@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>report</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="REPORT_files/libs/clipboard/clipboard.min.js"></script>
+<script src="REPORT_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="REPORT_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="REPORT_files/libs/quarto-html/popper.min.js"></script>
+<script src="REPORT_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="REPORT_files/libs/quarto-html/anchor.min.js"></script>
+<link href="REPORT_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="REPORT_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="REPORT_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="REPORT_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="REPORT_files/libs/bootstrap/bootstrap-215b371544c282197b31c8aa00ce3677.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="corrected-run-report-every-weather-model-re-run-with-separate-lag-matrix-copies" class="level1">
+<h1>Corrected run report: every weather model re-run with separate lag-matrix copies</h1>
+<p><strong>Date:</strong> 2026-11-14 (ran unattended overnight, 02:00–03:40).</p>
+<p><strong>What this is.</strong> The fix you approved for D20. Every model with a weather term was re-run with its own identical copy of the lag matrix for each weather term (<code>te()</code> term). - The model on paper did not change. Nothing else changed either: the same terms, basis sizes, fitting method, folds, scores, seeds, checks and decision rules (DEVIATIONS.md D21). - <strong>These corrected results are now the main results</strong>, as decided in D21 before any of them existed. - The original results are untouched in <code>outputs/folds/</code>, <code>outputs/stage2/</code>, <code>outputs/stage3/</code> and <code>outputs/figures/</code>, and are compared side by side below (§2).</p>
+<hr>
+<section id="morning-summary" class="level2">
+<h2 class="anchored" data-anchor-id="morning-summary">Morning summary</h2>
+<p><strong>Everything you asked for finished. Nothing was skipped, and nothing is incomplete.</strong> - <strong>Step 0:</strong> D21 was written before any code ran. - <strong>Step 1 (test data):</strong> the fix works. All three known weather effects are recovered (§6). - <strong>Stage 2:</strong> - 100 main folds, 20 S2 folds and the full fit; - scores, bootstrap, rules R1–R4 and checks C1–C7; - check C6 with <code>mgcv</code>’s standard code (it now works). - <strong>Stage 3:</strong> - the 2026 test; - Figures 2–4, now including the precipitation panels that Stage 3 had to skip; - sensitivity analyses S1, S3, S5, S6 and S8; - a reproducibility refit. - <strong>Fits:</strong> all 182 corrected fits converged first time, with no warnings. No fit failed, so the “record and skip” rule (D17) was never needed. Fitting took 71 minutes. - <strong>Records:</strong> <code>run_all</code> updated, <code>MANIFEST.txt</code>, this report.</p>
+<p><strong>What changed in the conclusions.</strong></p>
+<ol type="1">
+<li><strong>“Weather made predictions slightly but reliably worse” no longer holds.</strong> In the corrected run, the main model SW was 0.21% worse than the season-only model S per county-week. The 95% interval runs from −0.46% to +0.03%, so it includes zero. The plain reading is now: <strong>weather made no measurable difference</strong>, rather than weather made things worse. The decision is the same: R1 does not pass, so weather did not add skill.</li>
+<li><strong>Weather alone (W) is now about as good as season alone</strong>: −0.0031, interval [−0.0075, +0.0012]. Before, W was clearly worse (−0.0072). Weather can stand in for the calendar, but it adds nothing on top of it.</li>
+<li><strong>Drought (S8) no longer makes things reliably worse.</strong> The interval now includes zero. It still does not help.</li>
+<li><strong>SW’s statewide uncertainty bands are now too narrow, like S’s:</strong> they held 79% of weeks, where 90% was the target (88% before). Figure 2 labels both bands accordingly.</li>
+<li><strong>Figure 4 now has precipitation.</strong> One wet week (about 16 mm) goes with about 10–24% more predicted cases 11–16 weeks later.</li>
+</ol>
+<p><strong>What did not change.</strong> - No decision rule passes, before or after. - No model can predict how big a season will be. - In early 2026, S and SW both predicted the statewide count almost exactly (82 and 81 predicted, 84 observed). - The temperature and humidity curves are nearly identical to the original ones. - Models with only two weather terms (SW without temperature, humidity or precipitation) were <strong>not affected at all</strong>: their corrected predictions match the originals to about 10⁻⁵. D20 had wrongly listed them as possibly affected. The problem only arose with three or more weather terms sharing the matrix.</p>
+<p><strong>Things to note. Nothing blocks you.</strong> 1. <strong>The “redundant columns” behind the old C6 crash did not disappear</strong>: each weather surface still has 24 columns but only 21 independent ones. This comes from adding the surface up over 17 lags, not from sharing the matrix, and it is harmless. <code>mgcv</code>’s standard concurvity code now runs anyway, and so does the <code>discrete = FALSE</code> fallback on test data (it was not needed). 2. <strong>The extra “same weeks” context on the 2026 chart</strong> (D18, not pre-specified) is kept and labelled as before. Your decision to keep or drop it still stands open. 3. <strong>Check C7’s drift for SW</strong> is now just short of significance (Spearman ρ = −0.44, p = 0.055; before, p = 0.048). It is the same pattern: recent seasons have fewer on-season cases than predicted. 4. <strong>The original Stage 2 and Stage 3 reports still describe the original results.</strong> I left them unchanged, as asked. This report supersedes them for every weather-model number. The Stage 1–3 manifests are now out of date for <code>DEVIATIONS.md</code>, <code>run_all</code> and <code>src/write_manifest.py</code>, which changed tonight. This is expected: each manifest records its own stage.</p>
+<hr>
+</section>
+<section id="answers-to-the-four-questions-plan-1-from-the-corrected-results" class="level2">
+<h2 class="anchored" data-anchor-id="answers-to-the-four-questions-plan-1-from-the-corrected-results">1. Answers to the four questions (plan §1), from the corrected results</h2>
+<section id="q1.-how-well-does-weather-predict-on-season-cases" class="level3">
+<h3 class="anchored" data-anchor-id="q1.-how-well-does-weather-predict-on-season-cases">Q1. How well does weather predict on-season cases?</h3>
+<p><strong>No better than knowing the county and the time of year.</strong> - The main model (SW) and the season-only model (S) predicted held-out seasons about equally well. SW scored 0.0021 lower per county-week (0.21% less probability given to what actually happened), with a 95% interval of [−0.0046, +0.0003]. It beat S in 8 of the 20 seasons. - Weather alone (W) was also about as good as S: −0.0031 [−0.0075, +0.0012]. - Statewide, both models’ weekly predictions were off by about 7.6 cases a week on average. - <strong>Forward-in-time check (S1, mentioned in the main text, as approved):</strong> when each season is predicted only from earlier seasons, SW is worse than S by −0.0073 [−0.0132, −0.0021], in 15 test seasons 2011–2025. In a true forecast setting, adding weather cost a little accuracy.</p>
+<p>Figure 3 shows this.</p>
+</section>
+<section id="q2.-what-does-the-model-get-right-and-what-does-it-get-wrong" class="level3">
+<h3 class="anchored" data-anchor-id="q2.-what-does-the-model-get-right-and-what-does-it-get-wrong">Q2. What does the model get right, and what does it get wrong?</h3>
+<p><strong>Right:</strong> - the seasonal shape: cases start in July and peak around weeks 37–39 (peak week off by 2–3 weeks on average); - which counties have cases; - the share of weeks with no cases (92.2% observed, 92.1% predicted); - honest probabilities at the county level (flat PIT histograms).</p>
+<p><strong>Wrong: the size of a season.</strong> Every model predicts roughly the same average-sized season each year: - <strong>2014:</strong> 694 cases observed; S predicted 239, SW 300; - <strong>2025:</strong> 86 observed; S predicted 278, SW 304 (Figure 2).</p>
+<p>SW’s predicted season totals barely track the observed ones (correlation −0.14; S: −0.75). The errors drift over time: recent seasons have fewer on-season cases than predicted, which fits the growing reporting delays (C7). Statewide 90% bands for both S and SW held only 79% of weeks, so both are somewhat over-confident.</p>
+</section>
+<section id="q3.-real-predictive-information-or-just-the-shared-seasonal-pattern" class="level3">
+<h3 class="anchored" data-anchor-id="q3.-real-predictive-information-or-just-the-shared-seasonal-pattern">Q3. Real predictive information, or just the shared seasonal pattern?</h3>
+<p><strong>The shared seasonal pattern.</strong> Two independent pieces of evidence agree: - <strong>Figure 1 (no model involved).</strong> Raw correlations between weather and incidence are sizeable: up to 0.28 for temperature and 0.21 for humidity 10 weeks earlier, and −0.16 for precipitation 15 weeks earlier. After each county’s normal seasonal pattern is removed from both, every correlation is close to zero (largest 0.045). - <strong>Model comparisons:</strong> - Weather alone does about as well as the calendar alone (W vs S). - Weather on top of the calendar adds nothing measurable (SW vs S). - The model could tell weather apart from the season (C6 not flagged: concurvity “estimate” 0.10–0.23, limit 0.8), so this is not a case of the two being inseparable. - Weather anomalies (S3) and drought (S8) did not help either.</p>
+<p>One small hint, not a test: W’s predicted season totals are uncorrelated with the observed ones (−0.07). S’s are strongly negatively correlated (−0.75), which is expected for a model with no year-specific information. So weather may carry a little information about season size, but far too little to improve the scores.</p>
+</section>
+<section id="q4.-which-climate-variables-matter-most" class="level3">
+<h3 class="anchored" data-anchor-id="q4.-which-climate-variables-matter-most">Q4. Which climate variables matter most?</h3>
+<p><strong>None reliably adds skill on top of the other two</strong> (R2 fails for all three): - <strong>Temperature:</strong> removing it changed nothing (gain −0.0001). - <strong>Precipitation:</strong> removing it changed nothing (gain −0.0001). - <strong>Humidity:</strong> removing it made predictions very slightly better (−0.0018; 98.3% interval [−0.0036, +0.0000]).</p>
+<p>No ranking of importance is supported.</p>
+<p><strong>What the model learned (Figure 4) is plausible:</strong> - <strong>Temperature:</strong> sustained weekly means of about 22–28 °C go with 3–4 times more predicted cases than 19 °C. A single hot week (26 °C) matters most 5–9 weeks later (about +20%). - <strong>Precipitation:</strong> a single wet week (about 16 mm) goes with about 10–24% more predicted cases 11–16 weeks later. - <strong>Humidity:</strong> effects are small (within about ±5% for one week).</p>
+<p>But these shapes did not translate into better predictions of unseen seasons.</p>
+<hr>
+</section>
+</section>
+<section id="original-vs-corrected-side-by-side" class="level2">
+<h2 class="anchored" data-anchor-id="original-vs-corrected-side-by-side">2. Original vs corrected, side by side</h2>
+<p>“Gain” is the improvement in average log score per county-week, season by season (positive = better than the reference). “Passes” means the gain is above zero and its whole interval is above zero. R1, R3 and the sensitivity tests use 95% intervals, and R2 uses 98.3%. The full table, including R2 and R3 within S5 and S6, is in <code>comparison_original_vs_corrected.md</code> / <code>.csv</code>.</p>
+<section id="main-rules-stage-2-and-s2" class="level3">
+<h3 class="anchored" data-anchor-id="main-rules-stage-2-and-s2">Main rules (Stage 2) and S2</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Rule</th>
+<th>Comparison</th>
+<th>Original (shared lag matrix)</th>
+<th>Corrected (separate copies)</th>
+<th>Result, corrected</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>R1</strong></td>
+<td>SW vs S</td>
+<td>−0.0035 [−0.0065, −0.0007]; won 6/20</td>
+<td><strong>−0.0021 [−0.0046, +0.0003]; won 8/20</strong></td>
+<td>Does not pass (no longer reliably worse)</td>
+</tr>
+<tr class="even">
+<td><strong>R2</strong> temperature</td>
+<td>SW vs SW − T</td>
+<td>−0.0015 [−0.0044, +0.0016]; 7/20</td>
+<td>−0.0001 [−0.0020, +0.0020]; 9/20</td>
+<td>Does not pass</td>
+</tr>
+<tr class="odd">
+<td><strong>R2</strong> humidity</td>
+<td>SW vs SW − H</td>
+<td>−0.0032 [−0.0070, +0.0003]; 9/20</td>
+<td>−0.0018 [−0.0036, +0.0000]; 6/20</td>
+<td>Does not pass</td>
+</tr>
+<tr class="even">
+<td><strong>R2</strong> precipitation</td>
+<td>SW vs SW − P</td>
+<td>−0.0015 [−0.0047, +0.0010]; 11/20</td>
+<td>−0.0001 [−0.0015, +0.0011]; 11/20</td>
+<td>Does not pass</td>
+</tr>
+<tr class="odd">
+<td><strong>R3</strong> (no pass/fail)</td>
+<td>W vs S</td>
+<td>−0.0072 [−0.0112, −0.0034]; 4/20</td>
+<td><strong>−0.0031 [−0.0075, +0.0012]; 8/20</strong></td>
+<td>Weather alone now about as good as S</td>
+</tr>
+<tr class="even">
+<td><strong>R4</strong></td>
+<td>Final model</td>
+<td>SW</td>
+<td>SW</td>
+<td>Unchanged (fixed in advance)</td>
+</tr>
+<tr class="odd">
+<td><strong>S2</strong> county-specific timing</td>
+<td>S2-SW vs S2-S</td>
+<td>−0.0037 [−0.0062, −0.0014]; 7/20</td>
+<td>−0.0030 [−0.0054, −0.0007]; 5/20</td>
+<td>Does not pass (still slightly, reliably worse)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sensitivity-analyses-stage-3.-these-never-change-r1r4" class="level3">
+<h3 class="anchored" data-anchor-id="sensitivity-analyses-stage-3.-these-never-change-r1r4">Sensitivity analyses (Stage 3). These never change R1–R4</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Analysis</th>
+<th>Comparison</th>
+<th>Original</th>
+<th>Corrected</th>
+<th>Result, corrected</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>S5</strong> 2006–2014</td>
+<td>R1: SW vs S</td>
+<td>−0.0032 [−0.0095, +0.0021]; 4/9</td>
+<td>+0.0004 [−0.0042, +0.0041]; 6/9</td>
+<td>Does not pass</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>R2: T / H / P</td>
+<td>−0.0024 / −0.0045 / −0.0030</td>
+<td>+0.0012 / −0.0009 / +0.0006</td>
+<td>None passes</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>R3: W vs S</td>
+<td>−0.0062 [−0.0135, +0.0007]</td>
+<td>+0.0003 [−0.0073, +0.0062]</td>
+<td>(no pass/fail)</td>
+</tr>
+<tr class="even">
+<td><strong>S5</strong> 2015–2025</td>
+<td>R1: SW vs S</td>
+<td>−0.0037 [−0.0060, −0.0012]; 2/11</td>
+<td>−0.0042 [−0.0065, −0.0020]; 2/11</td>
+<td>Does not pass (reliably worse)</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>R2: T / H / P</td>
+<td>−0.0007 / −0.0021 / −0.0003</td>
+<td>−0.0012 / −0.0025 / −0.0008</td>
+<td>None passes</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>R3: W vs S</td>
+<td>−0.0080 [−0.0122, −0.0044]</td>
+<td>−0.0059 [−0.0103, −0.0010]</td>
+<td>(no pass/fail)</td>
+</tr>
+<tr class="odd">
+<td><strong>S6</strong> CRPS instead of log score</td>
+<td>R1: SW vs S</td>
+<td>−0.0014 [−0.0035, +0.0006]; 9/20</td>
+<td>−0.0007 [−0.0032, +0.0017]; 10/20</td>
+<td>Does not pass</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>R2: T / H / P</td>
+<td>−0.0001 / −0.0018 / −0.0011</td>
+<td>+0.0006 / −0.0011 / −0.0005</td>
+<td>None passes</td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>R3: W vs S</td>
+<td>−0.0016 [−0.0044, +0.0012]</td>
+<td>−0.0007 [−0.0045, +0.0029]</td>
+<td>(no pass/fail)</td>
+</tr>
+<tr class="even">
+<td><strong>S1</strong> forward-in-time (test 2011–2025)</td>
+<td>R1: SW vs S</td>
+<td>−0.0100 [−0.0205, −0.0022]; 2/15</td>
+<td>−0.0073 [−0.0132, −0.0021]; 5/15</td>
+<td>Does not pass (reliably worse)</td>
+</tr>
+<tr class="odd">
+<td><strong>S3</strong> weather as anomalies</td>
+<td>SW (anomalies) vs S</td>
+<td>−0.0161 [−0.0232, −0.0093]; 4/20</td>
+<td>−0.0101 [−0.0187, −0.0032]; 6/20</td>
+<td>Does not pass (reliably worse)</td>
+</tr>
+<tr class="even">
+<td><strong>S8</strong> add drought</td>
+<td>SW + drought vs SW</td>
+<td>−0.0136 [−0.0263, −0.0031]; 8/20</td>
+<td>−0.0040 [−0.0093, +0.0002]; 7/20</td>
+<td>Does not pass (no longer reliably worse)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="test-weeks-2235-84-cases-observed-one-season-so-no-interval" class="level3">
+<h3 class="anchored" data-anchor-id="test-weeks-2235-84-cases-observed-one-season-so-no-interval">2026 test (weeks 22–35; 84 cases observed; one season, so no interval)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>Original: gain vs S; predicted cases</th>
+<th>Corrected: gain vs S; predicted cases</th>
+<th>Corrected: 2026 gain is above how many of the 20 held-out seasons’ gains</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>S</td>
+<td>0; 82</td>
+<td>0; 82 (S not refitted)</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td>W</td>
+<td>−0.0011; 77</td>
+<td>+0.0009; 92</td>
+<td>12 of 20</td>
+</tr>
+<tr class="odd">
+<td><strong>SW</strong></td>
+<td>+0.0001; 70</td>
+<td><strong>+0.0036; 81</strong></td>
+<td>16 of 20</td>
+</tr>
+<tr class="even">
+<td>SW − temperature</td>
+<td>+0.0014; 83</td>
+<td>+0.0014; 83</td>
+<td>16 of 20</td>
+</tr>
+<tr class="odd">
+<td>SW − humidity</td>
+<td>+0.0037; 82</td>
+<td>+0.0037; 82</td>
+<td>17 of 20</td>
+</tr>
+<tr class="even">
+<td>SW − precipitation</td>
+<td>+0.0027; 81</td>
+<td>+0.0027; 81</td>
+<td>16 of 20</td>
+</tr>
+</tbody>
+</table>
+<p><strong>In plain words:</strong> - <strong>The overall picture is the same before and after:</strong> weather never reliably helped, under any score, period, testing design or form of the weather data. - <strong>What changed is mainly how bad weather looked.</strong> Most corrected gains are closer to zero (R1, R3, S8, S6, S5 early period). - <strong>Where the correction changed nothing.</strong> The two-weather-term models’ numbers are identical, as expected from §5. The forward-in-time check (S1), the anomalies check (S3), S2 and the 2015–2025 period still show SW slightly but reliably worse than S. - <strong>“Does not help” is robust; “hurts” is not.</strong> “Reliably worse” depends on the score, the period and the testing design.</p>
+<hr>
+</section>
+</section>
+<section id="the-2026-final-test" class="level2">
+<h2 class="anchored" data-anchor-id="the-2026-final-test">3. The 2026 final test</h2>
+<p><strong>This covers the early season only:</strong> 2026 weeks 22–35 (June to August), before the typical statewide peak (median week 39). The CDPH file’s last 2026 week is 39, and the last four weeks (36–39) were excluded because late reports were still arriving (plan §2). That leaves 812 county-weeks and <strong>84 cases</strong> statewide.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>2026 log score</th>
+<th>Gain vs S</th>
+<th>Statewide cases, weeks 22–35 (observed 84)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>S</td>
+<td>−0.1990</td>
+<td>—</td>
+<td>82 predicted (90%: 55–118)</td>
+</tr>
+<tr class="even">
+<td>W</td>
+<td>−0.1982</td>
+<td>+0.0009</td>
+<td>92 (66–128)</td>
+</tr>
+<tr class="odd">
+<td><strong>SW</strong></td>
+<td><strong>−0.1954</strong></td>
+<td><strong>+0.0036</strong></td>
+<td>81 (57–114)</td>
+</tr>
+<tr class="even">
+<td>SW − temperature</td>
+<td>−0.1976</td>
+<td>+0.0014</td>
+<td>83 (57–123)</td>
+</tr>
+<tr class="odd">
+<td>SW − humidity</td>
+<td>−0.1953</td>
+<td>+0.0037</td>
+<td>82 (56–116)</td>
+</tr>
+<tr class="even">
+<td>SW − precipitation</td>
+<td>−0.1964</td>
+<td>+0.0027</td>
+<td>81 (57–115)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>In early 2026, SW scored slightly better than S: +0.0036, about 0.36% more probability per county-week. That is above 16 of the 20 held-out seasons’ gains. All the models were close to the observed statewide count.</li>
+<li><strong>2026 is inside the range of past seasons for every model, so it agrees with them.</strong> Some past seasons showed small gains for weather too, and on average weather did not help.</li>
+<li><strong>Extra context, not pre-specified:</strong> re-scored over the same weeks 22–35, SW’s past gains range from −0.019 to +0.017, and 2026 is above 17 of 20.</li>
+<li>Every model’s 90% band contained every observed statewide week in 2026.</li>
+<li>One season and 14 weeks is a small test. On its own it cannot confirm or overturn anything.</li>
+<li>The SW refit matches the corrected full SW fit on the same data exactly (dispersion 0.444773, effective degrees of freedom 82.312).</li>
+</ul>
+<hr>
+</section>
+<section id="assumption-checks-corrected-run" class="level2">
+<h2 class="anchored" data-anchor-id="assumption-checks-corrected-run">4. Assumption checks, corrected run</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Check</th>
+<th>Corrected result</th>
+<th>Original</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>C1</strong> convergence</td>
+<td>182/182 fits converged first time, no warnings. No fallback or skip was needed (D17)</td>
+<td>161/161 (Stage 2), 79/79 (Stage 3)</td>
+</tr>
+<tr class="even">
+<td><strong>C2</strong> basis size</td>
+<td>The seasonal curve was flagged in every fit that has one; doubling did not clear it (reported, as C2 says). No weather surface was flagged (edf 2.0–15.3 of 24); nor was the drought surface (9.0–12.6)</td>
+<td>Same pattern</td>
+</tr>
+<tr class="odd">
+<td><strong>C3</strong> count distribution</td>
+<td><strong>Pass.</strong> Zeros: 92.23% observed vs 92.18% expected (full fit) and 92.12% (held-out). Rootogram rule passes. S7 is not needed</td>
+<td>Pass</td>
+</tr>
+<tr class="even">
+<td><strong>C4</strong> honest uncertainty</td>
+<td>County-week 90% intervals cover 98.3–98.4% (a counting effect of mostly-zero counties; PIT histograms flat, 0.99–1.01). <strong>Statewide: S 79%, SW 79%</strong>, W 78%, SW − X 77–80%. All below 85%</td>
+<td>SW was 88.5%</td>
+</tr>
+<tr class="odd">
+<td><strong>C5</strong> leftover correlation</td>
+<td>Pooled lag-1 residual autocorrelation 0.163 (below 0.2). The Figure 4 season-block bootstrap is not triggered, and Figure 4 intervals are labelled “approximate”</td>
+<td>0.166</td>
+</tr>
+<tr class="even">
+<td><strong>C6</strong> season/weather overlap</td>
+<td><strong><code>mgcv</code>’s standard <code>concurvity()</code> now runs</strong> (all three measures). “Estimate” (decides): temperature 0.23, humidity 0.11, precipitation 0.10. Not flagged. “Worst”: 0.90, 0.70, 0.65</td>
+<td>Needed the D14 workaround; 0.22 / 0.11 / 0.12</td>
+</tr>
+<tr class="odd">
+<td><strong>C7</strong> drift</td>
+<td>Observed ÷ predicted season totals fall over time: SW ρ = −0.44 (p = 0.055), S ρ = −0.38 (p = 0.10)</td>
+<td>SW ρ = −0.45 (p = 0.048)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Secondary scores</strong> (reported, not used for decisions): - <strong>CRPS skill vs S:</strong> SW −0.5%, W −0.4%, SW − H +0.2%. - <strong>Statewide weekly mean absolute error:</strong> S 7.6, SW 7.6 cases. - <strong>Peak-week error:</strong> S 2.5, SW 2.6 weeks. - <strong>Season-total correlation:</strong> S −0.75, SW −0.14, W −0.07.</p>
+<hr>
+</section>
+<section id="what-the-fix-actually-changed" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-fix-actually-changed">5. What the fix actually changed</h2>
+<ul>
+<li><strong>Models with three or more weather terms changed:</strong> W, SW, S2-SW, S1’s SW, S3 and S8. For SW’s held-out predictions:
+<ul>
+<li>the median county-week prediction moved by a factor of 1.3;</li>
+<li>36% of county-weeks moved by more than 1.5×;</li>
+<li>the largest changes were in small counties with near-zero predicted rates.</li>
+</ul>
+Statewide totals moved less (2014: 251 → 300 predicted; 2025: 297 → 304).</li>
+<li><strong>Two-surface models did not change:</strong> SW − T, SW − H and SW − P agree with the originals to about 10⁻⁵ on the log scale. So <code>mgcv</code>’s mishandling needed at least three surfaces sharing one lag matrix. D20’s list of possibly affected models was too broad, and this is recorded in D21.</li>
+<li><strong>Internal consistency is restored.</strong>
+<ul>
+<li>For SW fitted on 2006–2025, mgcv’s discretized prediction and the exact prediction now agree to 0.005 on the log scale. Before the fix, the gap was 1.00, almost all of it from the precipitation term.</li>
+<li>The Figure 4 curves are the same by both routes.</li>
+</ul></li>
+<li><strong>The reproducibility check passes.</strong> The corrected SW 2014 fold, refitted from scratch, matches the saved one exactly (largest difference 0, across predicted means, dispersion, both scores, quantiles and all 1,000 simulation draws).</li>
+</ul>
+<hr>
+</section>
+<section id="step-1-the-test-on-simulated-data-lag_check.txt" class="level2">
+<h2 class="anchored" data-anchor-id="step-1-the-test-on-simulated-data-lag_check.txt">6. Step 1: the test on simulated data (<code>lag_check.txt</code>)</h2>
+<p>The pass rule was fixed in D21 before running. - <strong>Part A (the original check, rerun):</strong> identical to the saved Stage 3 output, 22 of 22 lines. - <strong>Part B (known effects in all three weather variables):</strong> - <strong>With separate copies, all three effects were recovered</strong>, by both prediction routes. The largest errors against the truth were 0.022, 0.004 and 0.033 on the log scale, against limits of 0.025, 0.015 and 0.058. The fit agreed with its exact prediction to 0.003. - <strong>With the shared matrix, the model failed.</strong> Its own fitted values differed from the specified model by up to 1.63 on the log scale. The precipitation-like curve was wrong (error 0.27 against a limit of 0.058), while temperature and humidity looked close. - <strong>Part C (diagnostics):</strong> - <strong>Redundant columns:</strong> each surface has 24 columns of rank 21 either way. The shared version also lost one column from the second and third surfaces; those were the unwanted constraints. - <strong><code>bam(discrete = FALSE)</code>:</strong> fails with the shared matrix (the D15 error, reproduced) and runs with separate copies.</p>
+<p><strong>Verdict: the fix works on test data</strong>, so the re-run went ahead.</p>
+<p>A separate mechanics test ran the new code once on real weather values with <strong>simulated case counts</strong>, before launch (D21). It was then deleted.</p>
+<hr>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">7. Limitations</h2>
+<ul>
+<li><strong>Season size.</strong> No model can predict whether a season will be big or small. This is the largest source of error (2014 under-predicted by about 2.3–2.9×; 2025 over-predicted by about 3.2–3.5×). Weather at lags of 0–16 weeks did not supply that information here.</li>
+<li><strong>Reporting delays.</strong> The share of a year’s cases reported inside weeks 22–44 fell from a median of 89% (2006–2012) to 71% (2020–2025). Model errors drift the same way (C7). S5 shows the “no added skill” conclusion holds in both periods. SW was reliably worse only in 2015–2025.</li>
+<li><strong>Over-confident statewide bands.</strong> S’s and SW’s 90% statewide bands held only 79% of weeks. Figure 4’s intervals are approximate (C5).</li>
+<li><strong>Small 2026 test.</strong> One season, 14 weeks, 84 cases, early season only, with the last four weeks excluded as incomplete.</li>
+<li><strong>Things weather cannot capture.</strong> Bird immunity after big outbreak years, mosquito control, human behaviour and testing practice all change season size, and none is in the models. Drought (S8) did not help. Drought effects beyond 16 weeks were not tested.</li>
+<li><strong>Testing design.</strong> Leave-one-season-out is not a true forecast. The forward-in-time check (S1) gave the same answer, more strongly.</li>
+<li><strong>Precision.</strong> All the gains are tiny, well under 1% of probability per county-week. “Did not help” is a robust reading. “Reliably hurt” depends on the score, the period and the testing design.</li>
+<li><strong>Figure 4 extremes.</strong> The fall in predicted risk for sustained heavy rain (over about 20 mm every week) and for very cold or very hot sustained temperatures lies where data are sparse, and its intervals are very wide.</li>
+<li><strong>Software.</strong> The fix removes the D20 problem: the fit, both prediction routes and simulated known effects now agree. The 3 redundant columns per surface remain; they are handled by the penalty and affect nothing scored.</li>
+</ul>
+<hr>
+</section>
+<section id="key-numbers-for-the-write-up-corrected-run" class="level2">
+<h2 class="anchored" data-anchor-id="key-numbers-for-the-write-up-corrected-run">8. Key numbers for the write-up (corrected run)</h2>
+<p>All log-score gains are per county-week, relative to the season-only model S, from 20 held-out seasons (2006–2025) unless stated otherwise.</p>
+<ul>
+<li><strong>Data:</strong> 58 counties × weeks 22–44 × 20 seasons = 26,680 county-weeks; 92% have zero cases.</li>
+<li><strong>Figure 1</strong> (11 counties; unchanged):
+<ul>
+<li>largest raw correlation: temperature 0.28 (10 weeks earlier), humidity 0.21, precipitation −0.16 (15 weeks);</li>
+<li>after removing the seasonal pattern: all |r| ≤ 0.045.</li>
+</ul></li>
+<li><strong>R1 (SW vs S):</strong> −0.0021, 95% [−0.0046, +0.0003]; SW beat S in 8 of 20 seasons. Does not pass.</li>
+<li><strong>R2 (98.3%):</strong> none passes.
+<ul>
+<li>temperature −0.0001 [−0.0020, +0.0020];</li>
+<li>humidity −0.0018 [−0.0036, +0.0000];</li>
+<li>precipitation −0.0001 [−0.0015, +0.0011].</li>
+</ul></li>
+<li><strong>R3 (W vs S):</strong> −0.0031, 95% [−0.0075, +0.0012]; 8 of 20 seasons.</li>
+<li><strong>Mean log scores:</strong> S −0.2914; SW − H −0.2917; SW − T −0.2934; SW − P −0.2934; SW −0.2935; W −0.2945.</li>
+<li><strong>Statewide:</strong>
+<ul>
+<li>weekly mean absolute error: S 7.6, SW 7.6 cases;</li>
+<li>90% band coverage: S 79%, SW 79%;</li>
+<li>peak-week error: 2–3 weeks.</li>
+</ul></li>
+<li><strong>Season size:</strong>
+<ul>
+<li>2014: 694 observed vs 239 (S) and 300 (SW) predicted;</li>
+<li>2025: 86 observed vs 278 and 304;</li>
+<li>correlation of predicted with observed season totals: S −0.75, SW −0.14.</li>
+</ul></li>
+<li><strong>Sensitivity (none passes):</strong>
+<ul>
+<li>S2 −0.0030 [−0.0054, −0.0007];</li>
+<li>S1 forward-in-time −0.0073 [−0.0132, −0.0021];</li>
+<li>S3 anomalies −0.0101 vs S;</li>
+<li>S8 drought −0.0040 vs SW [−0.0093, +0.0002];</li>
+<li>S6 CRPS, R1: −0.0007 [−0.0032, +0.0017];</li>
+<li>S5: R1 fails in 2006–2014 (+0.0004) and in 2015–2025 (−0.0042).</li>
+</ul></li>
+<li><strong>2026 (weeks 22–35):</strong> 84 observed; S predicted 82, SW 81; SW gain vs S +0.0036, above 16 of 20 past seasons’ gains and inside their range.</li>
+<li><strong>Figure 4 (SW):</strong>
+<ul>
+<li>26 °C in one week → about 1.2× predicted cases 6–8 weeks later;</li>
+<li>22–28 °C held for 17 weeks → 3–4× against 19 °C;</li>
+<li>16 mm of rain in one week → 1.1–1.24× predicted cases 11–16 weeks later;</li>
+<li>one humid week (8.6 g/kg) → at most about ±5%.</li>
+</ul></li>
+<li><strong>Reproducibility:</strong> largest difference 0.</li>
+<li><strong>The fix:</strong>
+<ul>
+<li>SW discrete vs exact prediction: 0.005 (was 1.00);</li>
+<li>two-surface models unchanged (≈10⁻⁵).</li>
+</ul></li>
+</ul>
+<hr>
+</section>
+<section id="what-was-run-and-how" class="level2">
+<h2 class="anchored" data-anchor-id="what-was-run-and-how">9. What was run, and how</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>What</th>
+<th>Fits</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Step 0</td>
+<td>D21 written in <code>DEVIATIONS.md</code></td>
+<td>—</td>
+<td>02:05</td>
+</tr>
+<tr class="even">
+<td>Step 1</td>
+<td><code>src/v2_lag_check.R</code> (simulated data); mechanics test (simulated cases)</td>
+<td>(test only)</td>
+<td>5 min</td>
+</tr>
+<tr class="odd">
+<td>Stage 2 main</td>
+<td>W, SW, SW − T, SW − H, SW − P × 20 seasons</td>
+<td>100</td>
+<td>28 min</td>
+</tr>
+<tr class="even">
+<td>Full fit</td>
+<td>SW on 2006–2025: checks C3 (in-sample), C5, C6</td>
+<td>1</td>
+<td>35 s</td>
+</tr>
+<tr class="odd">
+<td>S2</td>
+<td>Timing guard (41 s × 40 = 0.46 h, under 2 h), then S2-SW × 20</td>
+<td>20</td>
+<td>12 min</td>
+</tr>
+<tr class="even">
+<td>2026 test</td>
+<td>5 weather models on 2006–2025, scored on 2026; Figure 4 curves from SW</td>
+<td>5</td>
+<td>1.5 min</td>
+</tr>
+<tr class="odd">
+<td>S1</td>
+<td>SW, test seasons 2011–2025, each trained on earlier seasons</td>
+<td>15</td>
+<td>3.7 min</td>
+</tr>
+<tr class="even">
+<td>S3</td>
+<td>SW with weather anomalies × 20</td>
+<td>20</td>
+<td>9 min</td>
+</tr>
+<tr class="odd">
+<td>S8</td>
+<td>SW + drought × 20</td>
+<td>20</td>
+<td>14 min</td>
+</tr>
+<tr class="even">
+<td>Reproducibility</td>
+<td>SW 2014 refitted from scratch</td>
+<td>1</td>
+<td>0.4 min</td>
+</tr>
+<tr class="odd">
+<td>Summaries</td>
+<td>Stage 2 rules and checks; S5, S6 re-scoring; Stage 3 summaries; comparison table; figures</td>
+<td>—</td>
+<td>~1 min</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reused, not refitted</strong> (no weather term, so no lag matrix, as checked from their formulas in <code>src/v2_common.R</code>): - S: the 20 folds and the 2026 fit; - S1’s S folds; - S2’s S folds.</p>
+<section id="files" class="level3">
+<h3 class="anchored" data-anchor-id="files">Files</h3>
+<ul>
+<li><strong><code>outputs/stage3_v2/</code>:</strong>
+<ul>
+<li>this report and <code>MANIFEST.txt</code>;</li>
+<li>side-by-side: <code>comparison_original_vs_corrected.md</code> / <code>.csv</code>;</li>
+<li>all Stage 3 numbers: <code>stage3_results_log.txt</code>;</li>
+<li>sensitivity rules: <code>sensitivity_rules.csv</code>, <code>s1_/s3_/s8_season_logscores.csv</code>;</li>
+<li>2026: <code>final2026_*.csv</code> and <code>final2026/</code> (fits);</li>
+<li>Figure 4: <code>fig4_curves.csv</code>, <code>fig4_curves_discrete_vs_exact.csv</code>;</li>
+<li>Figure 2: <code>fig2_statewide_series.csv</code>;</li>
+<li>reproducibility: <code>repro_check.csv</code>, <code>repro_folds/</code>;</li>
+<li>Step 1: <code>lag_check.txt</code>, <code>lag_check_verdict.txt</code>;</li>
+<li>context table: <code>heldout_same_weeks_totals_SW.csv</code>;</li>
+<li>logs: <code>run_log.txt</code> (timestamped, with process IDs), <code>fit_stdout.txt</code>, <code>summarize_stdout.txt</code>, <code>lag_check_stdout.txt</code>.</li>
+</ul></li>
+<li><strong><code>outputs/stage2_v2/</code>:</strong> the corrected Stage 2 summary:
+<ul>
+<li><code>stage2_results_log.txt</code>;</li>
+<li><code>decision_rules.csv</code>, <code>logscore_gain_vs_S.csv</code>, <code>season_scores.csv</code>, <code>secondary_scores.csv</code>;</li>
+<li>checks <code>c2_*</code> to <code>c7_*</code>, including <code>c6_method.txt</code> and <code>c6_term_rank.csv</code>;</li>
+<li>S2: <code>s2_*</code>;</li>
+<li>full fit: <code>full_fit_*</code>.</li>
+</ul></li>
+<li><strong><code>outputs/folds_v2/</code>:</strong> 175 corrected fold sets (W, SW, SW − T/H/P, S2-SW, S1-SW, S3-SW, S8-SWD), each with four files.</li>
+<li><strong><code>outputs/figures_v2/</code>:</strong>
+<ul>
+<li>Figures 1–4 and the 2026 chart (PNG at 300 dpi, plus SVG). Figure 1 is copied unchanged;</li>
+<li><code>CAPTIONS.md</code>.</li>
+</ul></li>
+<li><strong>Code:</strong>
+<ul>
+<li><code>src/v2_common.R</code>: the only change to the model code, the separate lag copies;</li>
+<li><code>src/v2_fit.R</code>, <code>src/v2_full_fit_checks.R</code>;</li>
+<li><code>src/v2_lag_check.R</code>, <code>src/v2_mechanics_test.R</code>;</li>
+<li><code>src/v2_summarize_stage2.py</code>: runs <code>src/stage2_summarize.py</code> unchanged;</li>
+<li><code>src/v2_summarize_stage3.py</code>, <code>src/v2_figures.py</code>, <code>src/v2_compare.py</code>.</li>
+</ul></li>
+<li><strong>Rebuild:</strong> <code>STAGES=v2 bash model_prediction/run_all</code> (or simply <code>run_all</code>, which now includes v2). Finished fits are skipped.</li>
+</ul>
+</section>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

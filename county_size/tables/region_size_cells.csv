@@ -1,0 +1,7 @@
+size_group,region,n_counties,total_cases,person_years,counties,rate
+Large,Central Valley,8,1977,114368136,"Fresno, Kern, Merced, Placer, Sacramento, San Joaquin, Stanislaus, Tulare",1.7286
+Large,Southern California,6,3381,429360393,"Los Angeles, Orange, Riverside, San Bernardino, San Diego, Ventura",0.7875
+Large,Other California,12,204,174088004,"Alameda, Contra Costa, Marin, Monterey, San Francisco, San Luis Obispo, San Mateo, Santa Barbara, Santa Clara, Santa Cruz, Solano, Sonoma",0.1172
+Small,Central Valley,10,878,24002760,"Butte, Colusa, Glenn, Kings, Madera, Shasta, Sutter, Tehama, Yolo, Yuba",3.6579
+Small,Southern California,1,14,3529995,Imperial,0.3966
+Small,Other California,21,64,22202849,"Alpine, Amador, Calaveras, Del Norte, El Dorado, Humboldt, Inyo, Lake, Lassen, Mariposa, Mendocino, Modoc, Mono, Napa, Nevada, Plumas, San Benito, Sierra, Siskiyou, Trinity, Tuolumne",0.2883

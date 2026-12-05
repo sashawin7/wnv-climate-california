@@ -1,0 +1,5 @@
+"model","season","term","kprime","edf","kindex","pvalue","rule","flag","stage"
+"S",2008,"s(county)",58,50.2765131098558,NA,NA,"not applicable",FALSE,"initial"
+"S",2008,"s(week)",9,5.85372937284486,0.841773831386888,0.0025,"k.check",TRUE,"initial"
+"S",2008,"s(county)",58,50.2760037204322,NA,NA,"not applicable",FALSE,"after doubling"
+"S",2008,"s(week)",19,6.56792533386509,0.842108617549436,0.005,"k.check",TRUE,"after doubling"

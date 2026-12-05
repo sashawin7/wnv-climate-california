@@ -1,0 +1,4213 @@
+version,variable,lag_weeks,county,correlation
+raw,tavg,0,Butte,0.3037
+raw,tavg,0,Colusa,0.0892
+raw,tavg,0,Contra Costa,0.0766
+raw,tavg,0,Fresno,0.1999
+raw,tavg,0,Glenn,0.2059
+raw,tavg,0,Kern,0.2212
+raw,tavg,0,Kings,0.0692
+raw,tavg,0,Los Angeles,0.2006
+raw,tavg,0,Madera,0.1234
+raw,tavg,0,Merced,0.1417
+raw,tavg,0,Orange,0.2537
+raw,tavg,0,Placer,0.137
+raw,tavg,0,Riverside,0.1166
+raw,tavg,0,Sacramento,0.0874
+raw,tavg,0,San Bernardino,0.0668
+raw,tavg,0,San Diego,0.0956
+raw,tavg,0,San Joaquin,0.1887
+raw,tavg,0,Santa Clara,0.1315
+raw,tavg,0,Shasta,0.1201
+raw,tavg,0,Solano,0.0524
+raw,tavg,0,Stanislaus,0.2934
+raw,tavg,0,Sutter,0.101
+raw,tavg,0,Tehama,0.1105
+raw,tavg,0,Tulare,0.1655
+raw,tavg,0,Ventura,0.0842
+raw,tavg,0,Yolo,0.1461
+raw,tavg,0,Yuba,0.0608
+anomaly,tavg,0,Butte,-0.0542
+anomaly,tavg,0,Colusa,-0.0578
+anomaly,tavg,0,Contra Costa,-0.0574
+anomaly,tavg,0,Fresno,-0.0106
+anomaly,tavg,0,Glenn,-0.0376
+anomaly,tavg,0,Kern,0.0021
+anomaly,tavg,0,Kings,-0.0154
+anomaly,tavg,0,Los Angeles,0.0437
+anomaly,tavg,0,Madera,-0.0058
+anomaly,tavg,0,Merced,-0.0122
+anomaly,tavg,0,Orange,0.0608
+anomaly,tavg,0,Placer,-0.0067
+anomaly,tavg,0,Riverside,0.0102
+anomaly,tavg,0,Sacramento,-0.0177
+anomaly,tavg,0,San Bernardino,-0.0262
+anomaly,tavg,0,San Diego,0.0257
+anomaly,tavg,0,San Joaquin,0.0127
+anomaly,tavg,0,Santa Clara,0.0192
+anomaly,tavg,0,Shasta,-0.0089
+anomaly,tavg,0,Solano,-0.0055
+anomaly,tavg,0,Stanislaus,-0.0717
+anomaly,tavg,0,Sutter,-0.0417
+anomaly,tavg,0,Tehama,0.0442
+anomaly,tavg,0,Tulare,-0.0021
+anomaly,tavg,0,Ventura,0.0239
+anomaly,tavg,0,Yolo,-0.0155
+anomaly,tavg,0,Yuba,-0.0363
+anomaly_minus_mean,tavg,0,Butte,-0.0326
+anomaly_minus_mean,tavg,0,Colusa,-0.033
+anomaly_minus_mean,tavg,0,Contra Costa,-0.0352
+anomaly_minus_mean,tavg,0,Fresno,0.0089
+anomaly_minus_mean,tavg,0,Glenn,-0.0175
+anomaly_minus_mean,tavg,0,Kern,0.0037
+anomaly_minus_mean,tavg,0,Kings,-0.0015
+anomaly_minus_mean,tavg,0,Los Angeles,0.0082
+anomaly_minus_mean,tavg,0,Madera,0.0062
+anomaly_minus_mean,tavg,0,Merced,-0.0036
+anomaly_minus_mean,tavg,0,Orange,0.0398
+anomaly_minus_mean,tavg,0,Placer,-0.0034
+anomaly_minus_mean,tavg,0,Riverside,0.0119
+anomaly_minus_mean,tavg,0,Sacramento,-0.0098
+anomaly_minus_mean,tavg,0,San Bernardino,-0.0389
+anomaly_minus_mean,tavg,0,San Diego,0.014
+anomaly_minus_mean,tavg,0,San Joaquin,0.0121
+anomaly_minus_mean,tavg,0,Santa Clara,0.0151
+anomaly_minus_mean,tavg,0,Shasta,-0.0042
+anomaly_minus_mean,tavg,0,Solano,0.0048
+anomaly_minus_mean,tavg,0,Stanislaus,-0.0447
+anomaly_minus_mean,tavg,0,Sutter,-0.0245
+anomaly_minus_mean,tavg,0,Tehama,0.0287
+anomaly_minus_mean,tavg,0,Tulare,-0.0026
+anomaly_minus_mean,tavg,0,Ventura,0.0097
+anomaly_minus_mean,tavg,0,Yolo,0.0022
+anomaly_minus_mean,tavg,0,Yuba,-0.0236
+anomaly_no_wk52_53,tavg,0,Butte,-0.0551
+anomaly_no_wk52_53,tavg,0,Colusa,-0.0587
+anomaly_no_wk52_53,tavg,0,Contra Costa,-0.0898
+anomaly_no_wk52_53,tavg,0,Fresno,-0.0198
+anomaly_no_wk52_53,tavg,0,Glenn,-0.0364
+anomaly_no_wk52_53,tavg,0,Kern,-0.0058
+anomaly_no_wk52_53,tavg,0,Kings,-0.0062
+anomaly_no_wk52_53,tavg,0,Los Angeles,0.0445
+anomaly_no_wk52_53,tavg,0,Madera,-0.0059
+anomaly_no_wk52_53,tavg,0,Merced,-0.0171
+anomaly_no_wk52_53,tavg,0,Orange,0.0836
+anomaly_no_wk52_53,tavg,0,Placer,-0.0069
+anomaly_no_wk52_53,tavg,0,Riverside,0.0091
+anomaly_no_wk52_53,tavg,0,Sacramento,-0.0336
+anomaly_no_wk52_53,tavg,0,San Bernardino,-0.0274
+anomaly_no_wk52_53,tavg,0,San Diego,0.0351
+anomaly_no_wk52_53,tavg,0,San Joaquin,0.0066
+anomaly_no_wk52_53,tavg,0,Santa Clara,0.0151
+anomaly_no_wk52_53,tavg,0,Shasta,-0.0091
+anomaly_no_wk52_53,tavg,0,Solano,-0.0071
+anomaly_no_wk52_53,tavg,0,Stanislaus,-0.0725
+anomaly_no_wk52_53,tavg,0,Sutter,-0.0519
+anomaly_no_wk52_53,tavg,0,Tehama,0.045
+anomaly_no_wk52_53,tavg,0,Tulare,-0.0302
+anomaly_no_wk52_53,tavg,0,Ventura,0.0274
+anomaly_no_wk52_53,tavg,0,Yolo,-0.0198
+anomaly_no_wk52_53,tavg,0,Yuba,-0.0326
+raw,tavg,1,Butte,0.3444
+raw,tavg,1,Colusa,0.1115
+raw,tavg,1,Contra Costa,0.1172
+raw,tavg,1,Fresno,0.2566
+raw,tavg,1,Glenn,0.224
+raw,tavg,1,Kern,0.275
+raw,tavg,1,Kings,0.0873
+raw,tavg,1,Los Angeles,0.2673
+raw,tavg,1,Madera,0.1512
+raw,tavg,1,Merced,0.1998
+raw,tavg,1,Orange,0.3006
+raw,tavg,1,Placer,0.1716
+raw,tavg,1,Riverside,0.1631
+raw,tavg,1,Sacramento,0.1218
+raw,tavg,1,San Bernardino,0.1207
+raw,tavg,1,San Diego,0.1186
+raw,tavg,1,San Joaquin,0.2257
+raw,tavg,1,Santa Clara,0.1318
+raw,tavg,1,Shasta,0.1372
+raw,tavg,1,Solano,0.0673
+raw,tavg,1,Stanislaus,0.3513
+raw,tavg,1,Sutter,0.134
+raw,tavg,1,Tehama,0.1141
+raw,tavg,1,Tulare,0.1987
+raw,tavg,1,Ventura,0.1057
+raw,tavg,1,Yolo,0.1793
+raw,tavg,1,Yuba,0.0884
+anomaly,tavg,1,Butte,-0.003
+anomaly,tavg,1,Colusa,-0.0277
+anomaly,tavg,1,Contra Costa,-0.0347
+anomaly,tavg,1,Fresno,0.0392
+anomaly,tavg,1,Glenn,-0.0655
+anomaly,tavg,1,Kern,-0.002
+anomaly,tavg,1,Kings,-0.0441
+anomaly,tavg,1,Los Angeles,0.0403
+anomaly,tavg,1,Madera,-0.0172
+anomaly,tavg,1,Merced,0.0614
+anomaly,tavg,1,Orange,0.0446
+anomaly,tavg,1,Placer,-0.0129
+anomaly,tavg,1,Riverside,-0.0204
+anomaly,tavg,1,Sacramento,-0.0481
+anomaly,tavg,1,San Bernardino,-0.004
+anomaly,tavg,1,San Diego,0.0054
+anomaly,tavg,1,San Joaquin,-0.0008
+anomaly,tavg,1,Santa Clara,0.0215
+anomaly,tavg,1,Shasta,-0.0274
+anomaly,tavg,1,Solano,-0.0293
+anomaly,tavg,1,Stanislaus,-0.0409
+anomaly,tavg,1,Sutter,-0.0289
+anomaly,tavg,1,Tehama,-0.0028
+anomaly,tavg,1,Tulare,-0.0285
+anomaly,tavg,1,Ventura,0.0298
+anomaly,tavg,1,Yolo,0.0134
+anomaly,tavg,1,Yuba,-0.0126
+anomaly_minus_mean,tavg,1,Butte,0.0028
+anomaly_minus_mean,tavg,1,Colusa,-0.0108
+anomaly_minus_mean,tavg,1,Contra Costa,-0.0218
+anomaly_minus_mean,tavg,1,Fresno,0.03
+anomaly_minus_mean,tavg,1,Glenn,-0.0409
+anomaly_minus_mean,tavg,1,Kern,-0.0013
+anomaly_minus_mean,tavg,1,Kings,-0.0332
+anomaly_minus_mean,tavg,1,Los Angeles,0.0426
+anomaly_minus_mean,tavg,1,Madera,0.0001
+anomaly_minus_mean,tavg,1,Merced,0.0539
+anomaly_minus_mean,tavg,1,Orange,0.0391
+anomaly_minus_mean,tavg,1,Placer,0.0021
+anomaly_minus_mean,tavg,1,Riverside,-0.0139
+anomaly_minus_mean,tavg,1,Sacramento,-0.0379
+anomaly_minus_mean,tavg,1,San Bernardino,-0.0071
+anomaly_minus_mean,tavg,1,San Diego,-0.0039
+anomaly_minus_mean,tavg,1,San Joaquin,-0.0023
+anomaly_minus_mean,tavg,1,Santa Clara,0.0095
+anomaly_minus_mean,tavg,1,Shasta,-0.0182
+anomaly_minus_mean,tavg,1,Solano,-0.0182
+anomaly_minus_mean,tavg,1,Stanislaus,-0.0476
+anomaly_minus_mean,tavg,1,Sutter,-0.0188
+anomaly_minus_mean,tavg,1,Tehama,-0.0022
+anomaly_minus_mean,tavg,1,Tulare,-0.0153
+anomaly_minus_mean,tavg,1,Ventura,0.0218
+anomaly_minus_mean,tavg,1,Yolo,0.0057
+anomaly_minus_mean,tavg,1,Yuba,-0.0102
+anomaly_no_wk52_53,tavg,1,Butte,-0.0031
+anomaly_no_wk52_53,tavg,1,Colusa,-0.0282
+anomaly_no_wk52_53,tavg,1,Contra Costa,-0.0547
+anomaly_no_wk52_53,tavg,1,Fresno,0.0334
+anomaly_no_wk52_53,tavg,1,Glenn,-0.0574
+anomaly_no_wk52_53,tavg,1,Kern,-0.0095
+anomaly_no_wk52_53,tavg,1,Kings,-0.0414
+anomaly_no_wk52_53,tavg,1,Los Angeles,0.0412
+anomaly_no_wk52_53,tavg,1,Madera,-0.0175
+anomaly_no_wk52_53,tavg,1,Merced,0.0659
+anomaly_no_wk52_53,tavg,1,Orange,0.0602
+anomaly_no_wk52_53,tavg,1,Placer,-0.0131
+anomaly_no_wk52_53,tavg,1,Riverside,-0.0156
+anomaly_no_wk52_53,tavg,1,Sacramento,-0.0426
+anomaly_no_wk52_53,tavg,1,San Bernardino,-0.0024
+anomaly_no_wk52_53,tavg,1,San Diego,0.0159
+anomaly_no_wk52_53,tavg,1,San Joaquin,0.0006
+anomaly_no_wk52_53,tavg,1,Santa Clara,0.0096
+anomaly_no_wk52_53,tavg,1,Shasta,-0.0279
+anomaly_no_wk52_53,tavg,1,Solano,-0.0324
+anomaly_no_wk52_53,tavg,1,Stanislaus,-0.0484
+anomaly_no_wk52_53,tavg,1,Sutter,-0.0386
+anomaly_no_wk52_53,tavg,1,Tehama,-0.0028
+anomaly_no_wk52_53,tavg,1,Tulare,-0.0457
+anomaly_no_wk52_53,tavg,1,Ventura,0.0366
+anomaly_no_wk52_53,tavg,1,Yolo,0.0147
+anomaly_no_wk52_53,tavg,1,Yuba,-0.006
+raw,tavg,2,Butte,0.3742
+raw,tavg,2,Colusa,0.1307
+raw,tavg,2,Contra Costa,0.157
+raw,tavg,2,Fresno,0.2898
+raw,tavg,2,Glenn,0.2373
+raw,tavg,2,Kern,0.3249
+raw,tavg,2,Kings,0.133
+raw,tavg,2,Los Angeles,0.3297
+raw,tavg,2,Madera,0.1835
+raw,tavg,2,Merced,0.224
+raw,tavg,2,Orange,0.3211
+raw,tavg,2,Placer,0.1947
+raw,tavg,2,Riverside,0.2174
+raw,tavg,2,Sacramento,0.1429
+raw,tavg,2,San Bernardino,0.1666
+raw,tavg,2,San Diego,0.1346
+raw,tavg,2,San Joaquin,0.2391
+raw,tavg,2,Santa Clara,0.1373
+raw,tavg,2,Shasta,0.1524
+raw,tavg,2,Solano,0.0889
+raw,tavg,2,Stanislaus,0.3994
+raw,tavg,2,Sutter,0.1573
+raw,tavg,2,Tehama,0.1326
+raw,tavg,2,Tulare,0.2426
+raw,tavg,2,Ventura,0.117
+raw,tavg,2,Yolo,0.1982
+raw,tavg,2,Yuba,0.1125
+anomaly,tavg,2,Butte,-0.0138
+anomaly,tavg,2,Colusa,-0.0253
+anomaly,tavg,2,Contra Costa,-0.0006
+anomaly,tavg,2,Fresno,-0.0052
+anomaly,tavg,2,Glenn,-0.0855
+anomaly,tavg,2,Kern,-0.0076
+anomaly,tavg,2,Kings,0.0199
+anomaly,tavg,2,Los Angeles,0.013
+anomaly,tavg,2,Madera,-0.0345
+anomaly,tavg,2,Merced,0.0875
+anomaly,tavg,2,Orange,0.0297
+anomaly,tavg,2,Placer,-0.0131
+anomaly,tavg,2,Riverside,-0.0046
+anomaly,tavg,2,Sacramento,-0.0956
+anomaly,tavg,2,San Bernardino,-0.0134
+anomaly,tavg,2,San Diego,-0.0333
+anomaly,tavg,2,San Joaquin,-0.0599
+anomaly,tavg,2,Santa Clara,-0.0339
+anomaly,tavg,2,Shasta,-0.0328
+anomaly,tavg,2,Solano,-0.0004
+anomaly,tavg,2,Stanislaus,-0.0094
+anomaly,tavg,2,Sutter,-0.0184
+anomaly,tavg,2,Tehama,-0.027
+anomaly,tavg,2,Tulare,-0.009
+anomaly,tavg,2,Ventura,0.0318
+anomaly,tavg,2,Yolo,-0.004
+anomaly,tavg,2,Yuba,-0.016
+anomaly_minus_mean,tavg,2,Butte,0.003
+anomaly_minus_mean,tavg,2,Colusa,-0.0049
+anomaly_minus_mean,tavg,2,Contra Costa,0.0065
+anomaly_minus_mean,tavg,2,Fresno,-0.0135
+anomaly_minus_mean,tavg,2,Glenn,-0.0406
+anomaly_minus_mean,tavg,2,Kern,-0.0065
+anomaly_minus_mean,tavg,2,Kings,0.0182
+anomaly_minus_mean,tavg,2,Los Angeles,0.0106
+anomaly_minus_mean,tavg,2,Madera,-0.0225
+anomaly_minus_mean,tavg,2,Merced,0.0741
+anomaly_minus_mean,tavg,2,Orange,0.0416
+anomaly_minus_mean,tavg,2,Placer,-0.0063
+anomaly_minus_mean,tavg,2,Riverside,0.0043
+anomaly_minus_mean,tavg,2,Sacramento,-0.0767
+anomaly_minus_mean,tavg,2,San Bernardino,-0.0243
+anomaly_minus_mean,tavg,2,San Diego,-0.0317
+anomaly_minus_mean,tavg,2,San Joaquin,-0.053
+anomaly_minus_mean,tavg,2,Santa Clara,-0.0187
+anomaly_minus_mean,tavg,2,Shasta,-0.0255
+anomaly_minus_mean,tavg,2,Solano,0.002
+anomaly_minus_mean,tavg,2,Stanislaus,-0.0037
+anomaly_minus_mean,tavg,2,Sutter,-0.0058
+anomaly_minus_mean,tavg,2,Tehama,-0.0143
+anomaly_minus_mean,tavg,2,Tulare,-0.0037
+anomaly_minus_mean,tavg,2,Ventura,0.006
+anomaly_minus_mean,tavg,2,Yolo,-0.0057
+anomaly_minus_mean,tavg,2,Yuba,-0.0028
+anomaly_no_wk52_53,tavg,2,Butte,-0.014
+anomaly_no_wk52_53,tavg,2,Colusa,-0.0258
+anomaly_no_wk52_53,tavg,2,Contra Costa,-0.0205
+anomaly_no_wk52_53,tavg,2,Fresno,-0.0032
+anomaly_no_wk52_53,tavg,2,Glenn,-0.077
+anomaly_no_wk52_53,tavg,2,Kern,-0.0094
+anomaly_no_wk52_53,tavg,2,Kings,0.0007
+anomaly_no_wk52_53,tavg,2,Los Angeles,0.0208
+anomaly_no_wk52_53,tavg,2,Madera,-0.035
+anomaly_no_wk52_53,tavg,2,Merced,0.0879
+anomaly_no_wk52_53,tavg,2,Orange,0.0526
+anomaly_no_wk52_53,tavg,2,Placer,-0.0134
+anomaly_no_wk52_53,tavg,2,Riverside,-0.0061
+anomaly_no_wk52_53,tavg,2,Sacramento,-0.0997
+anomaly_no_wk52_53,tavg,2,San Bernardino,0.0096
+anomaly_no_wk52_53,tavg,2,San Diego,-0.0056
+anomaly_no_wk52_53,tavg,2,San Joaquin,-0.0568
+anomaly_no_wk52_53,tavg,2,Santa Clara,-0.0377
+anomaly_no_wk52_53,tavg,2,Shasta,-0.0334
+anomaly_no_wk52_53,tavg,2,Solano,-0.0219
+anomaly_no_wk52_53,tavg,2,Stanislaus,-0.004
+anomaly_no_wk52_53,tavg,2,Sutter,-0.0308
+anomaly_no_wk52_53,tavg,2,Tehama,-0.0275
+anomaly_no_wk52_53,tavg,2,Tulare,-0.0101
+anomaly_no_wk52_53,tavg,2,Ventura,0.0297
+anomaly_no_wk52_53,tavg,2,Yolo,-0.0054
+anomaly_no_wk52_53,tavg,2,Yuba,-0.0163
+raw,tavg,3,Butte,0.3966
+raw,tavg,3,Colusa,0.1495
+raw,tavg,3,Contra Costa,0.1847
+raw,tavg,3,Fresno,0.3212
+raw,tavg,3,Glenn,0.2465
+raw,tavg,3,Kern,0.3669
+raw,tavg,3,Kings,0.1568
+raw,tavg,3,Los Angeles,0.4025
+raw,tavg,3,Madera,0.1968
+raw,tavg,3,Merced,0.2393
+raw,tavg,3,Orange,0.3652
+raw,tavg,3,Placer,0.2165
+raw,tavg,3,Riverside,0.2681
+raw,tavg,3,Sacramento,0.1884
+raw,tavg,3,San Bernardino,0.2184
+raw,tavg,3,San Diego,0.1754
+raw,tavg,3,San Joaquin,0.2698
+raw,tavg,3,Santa Clara,0.1662
+raw,tavg,3,Shasta,0.1738
+raw,tavg,3,Solano,0.1186
+raw,tavg,3,Stanislaus,0.4397
+raw,tavg,3,Sutter,0.1855
+raw,tavg,3,Tehama,0.1637
+raw,tavg,3,Tulare,0.2716
+raw,tavg,3,Ventura,0.127
+raw,tavg,3,Yolo,0.2192
+raw,tavg,3,Yuba,0.1308
+anomaly,tavg,3,Butte,0.0164
+anomaly,tavg,3,Colusa,-0.0048
+anomaly,tavg,3,Contra Costa,0.0253
+anomaly,tavg,3,Fresno,-0.0271
+anomaly,tavg,3,Glenn,-0.0886
+anomaly,tavg,3,Kern,-0.0333
+anomaly,tavg,3,Kings,0.0096
+anomaly,tavg,3,Los Angeles,0.0265
+anomaly,tavg,3,Madera,-0.0287
+anomaly,tavg,3,Merced,0.0565
+anomaly,tavg,3,Orange,0.0465
+anomaly,tavg,3,Placer,-0.0253
+anomaly,tavg,3,Riverside,-0.0136
+anomaly,tavg,3,Sacramento,-0.0449
+anomaly,tavg,3,San Bernardino,0.0122
+anomaly,tavg,3,San Diego,-0.0074
+anomaly,tavg,3,San Joaquin,-0.0774
+anomaly,tavg,3,Santa Clara,-0.0014
+anomaly,tavg,3,Shasta,-0.0222
+anomaly,tavg,3,Solano,0.0315
+anomaly,tavg,3,Stanislaus,0.0083
+anomaly,tavg,3,Sutter,0.0059
+anomaly,tavg,3,Tehama,0.0192
+anomaly,tavg,3,Tulare,-0.0022
+anomaly,tavg,3,Ventura,0.003
+anomaly,tavg,3,Yolo,-0.0128
+anomaly,tavg,3,Yuba,0.0021
+anomaly_minus_mean,tavg,3,Butte,0.023
+anomaly_minus_mean,tavg,3,Colusa,-0.0027
+anomaly_minus_mean,tavg,3,Contra Costa,0.0066
+anomaly_minus_mean,tavg,3,Fresno,-0.0452
+anomaly_minus_mean,tavg,3,Glenn,-0.0569
+anomaly_minus_mean,tavg,3,Kern,-0.027
+anomaly_minus_mean,tavg,3,Kings,0.0041
+anomaly_minus_mean,tavg,3,Los Angeles,0.0338
+anomaly_minus_mean,tavg,3,Madera,-0.02
+anomaly_minus_mean,tavg,3,Merced,0.0417
+anomaly_minus_mean,tavg,3,Orange,0.0276
+anomaly_minus_mean,tavg,3,Placer,-0.0098
+anomaly_minus_mean,tavg,3,Riverside,-0.0148
+anomaly_minus_mean,tavg,3,Sacramento,-0.0336
+anomaly_minus_mean,tavg,3,San Bernardino,0.0053
+anomaly_minus_mean,tavg,3,San Diego,-0.0173
+anomaly_minus_mean,tavg,3,San Joaquin,-0.072
+anomaly_minus_mean,tavg,3,Santa Clara,-0.0011
+anomaly_minus_mean,tavg,3,Shasta,-0.014
+anomaly_minus_mean,tavg,3,Solano,0.016
+anomaly_minus_mean,tavg,3,Stanislaus,0.0057
+anomaly_minus_mean,tavg,3,Sutter,0.0035
+anomaly_minus_mean,tavg,3,Tehama,0.0074
+anomaly_minus_mean,tavg,3,Tulare,-0.0102
+anomaly_minus_mean,tavg,3,Ventura,-0.0041
+anomaly_minus_mean,tavg,3,Yolo,-0.0265
+anomaly_minus_mean,tavg,3,Yuba,-0.0054
+anomaly_no_wk52_53,tavg,3,Butte,0.0167
+anomaly_no_wk52_53,tavg,3,Colusa,-0.0049
+anomaly_no_wk52_53,tavg,3,Contra Costa,-0.0086
+anomaly_no_wk52_53,tavg,3,Fresno,-0.0217
+anomaly_no_wk52_53,tavg,3,Glenn,-0.0881
+anomaly_no_wk52_53,tavg,3,Kern,-0.0374
+anomaly_no_wk52_53,tavg,3,Kings,0.0056
+anomaly_no_wk52_53,tavg,3,Los Angeles,0.0219
+anomaly_no_wk52_53,tavg,3,Madera,-0.0292
+anomaly_no_wk52_53,tavg,3,Merced,0.0698
+anomaly_no_wk52_53,tavg,3,Orange,0.0444
+anomaly_no_wk52_53,tavg,3,Placer,-0.0257
+anomaly_no_wk52_53,tavg,3,Riverside,-0.0238
+anomaly_no_wk52_53,tavg,3,Sacramento,-0.0537
+anomaly_no_wk52_53,tavg,3,San Bernardino,0.0168
+anomaly_no_wk52_53,tavg,3,San Diego,-0.0034
+anomaly_no_wk52_53,tavg,3,San Joaquin,-0.0789
+anomaly_no_wk52_53,tavg,3,Santa Clara,-0.0105
+anomaly_no_wk52_53,tavg,3,Shasta,-0.0225
+anomaly_no_wk52_53,tavg,3,Solano,0.0245
+anomaly_no_wk52_53,tavg,3,Stanislaus,0.0022
+anomaly_no_wk52_53,tavg,3,Sutter,-0.0058
+anomaly_no_wk52_53,tavg,3,Tehama,0.0195
+anomaly_no_wk52_53,tavg,3,Tulare,-0.0059
+anomaly_no_wk52_53,tavg,3,Ventura,0.0085
+anomaly_no_wk52_53,tavg,3,Yolo,-0.0326
+anomaly_no_wk52_53,tavg,3,Yuba,0.0075
+raw,tavg,4,Butte,0.4155
+raw,tavg,4,Colusa,0.1667
+raw,tavg,4,Contra Costa,0.2012
+raw,tavg,4,Fresno,0.357
+raw,tavg,4,Glenn,0.2724
+raw,tavg,4,Kern,0.4059
+raw,tavg,4,Kings,0.1924
+raw,tavg,4,Los Angeles,0.464
+raw,tavg,4,Madera,0.2326
+raw,tavg,4,Merced,0.2514
+raw,tavg,4,Orange,0.4094
+raw,tavg,4,Placer,0.2532
+raw,tavg,4,Riverside,0.3183
+raw,tavg,4,Sacramento,0.2264
+raw,tavg,4,San Bernardino,0.2547
+raw,tavg,4,San Diego,0.2096
+raw,tavg,4,San Joaquin,0.3282
+raw,tavg,4,Santa Clara,0.1873
+raw,tavg,4,Shasta,0.1777
+raw,tavg,4,Solano,0.1271
+raw,tavg,4,Stanislaus,0.4646
+raw,tavg,4,Sutter,0.2087
+raw,tavg,4,Tehama,0.182
+raw,tavg,4,Tulare,0.3035
+raw,tavg,4,Ventura,0.1422
+raw,tavg,4,Yolo,0.2589
+raw,tavg,4,Yuba,0.1487
+anomaly,tavg,4,Butte,-0.0003
+anomaly,tavg,4,Colusa,0.02
+anomaly,tavg,4,Contra Costa,0.014
+anomaly,tavg,4,Fresno,-0.0203
+anomaly,tavg,4,Glenn,-0.0185
+anomaly,tavg,4,Kern,-0.0072
+anomaly,tavg,4,Kings,0.05
+anomaly,tavg,4,Los Angeles,0.0673
+anomaly,tavg,4,Madera,0.026
+anomaly,tavg,4,Merced,0.0257
+anomaly,tavg,4,Orange,0.0979
+anomaly,tavg,4,Placer,0.0144
+anomaly,tavg,4,Riverside,0.0087
+anomaly,tavg,4,Sacramento,-0.0146
+anomaly,tavg,4,San Bernardino,-0.0293
+anomaly,tavg,4,San Diego,0.0034
+anomaly,tavg,4,San Joaquin,0.0457
+anomaly,tavg,4,Santa Clara,0.0328
+anomaly,tavg,4,Shasta,-0.0632
+anomaly,tavg,4,Solano,0.0182
+anomaly,tavg,4,Stanislaus,-0.0063
+anomaly,tavg,4,Sutter,0.0273
+anomaly,tavg,4,Tehama,0.0419
+anomaly,tavg,4,Tulare,0.0176
+anomaly,tavg,4,Ventura,0.043
+anomaly,tavg,4,Yolo,0.0499
+anomaly,tavg,4,Yuba,-0.0056
+anomaly_minus_mean,tavg,4,Butte,0.006
+anomaly_minus_mean,tavg,4,Colusa,0.013
+anomaly_minus_mean,tavg,4,Contra Costa,0.011
+anomaly_minus_mean,tavg,4,Fresno,-0.0258
+anomaly_minus_mean,tavg,4,Glenn,-0.0193
+anomaly_minus_mean,tavg,4,Kern,-0.0202
+anomaly_minus_mean,tavg,4,Kings,0.0378
+anomaly_minus_mean,tavg,4,Los Angeles,0.0535
+anomaly_minus_mean,tavg,4,Madera,0.0224
+anomaly_minus_mean,tavg,4,Merced,0.0236
+anomaly_minus_mean,tavg,4,Orange,0.0792
+anomaly_minus_mean,tavg,4,Placer,0.0208
+anomaly_minus_mean,tavg,4,Riverside,0.0019
+anomaly_minus_mean,tavg,4,Sacramento,-0.013
+anomaly_minus_mean,tavg,4,San Bernardino,-0.0176
+anomaly_minus_mean,tavg,4,San Diego,-0.0114
+anomaly_minus_mean,tavg,4,San Joaquin,0.03
+anomaly_minus_mean,tavg,4,Santa Clara,0.0248
+anomaly_minus_mean,tavg,4,Shasta,-0.0368
+anomaly_minus_mean,tavg,4,Solano,0.0246
+anomaly_minus_mean,tavg,4,Stanislaus,-0.0154
+anomaly_minus_mean,tavg,4,Sutter,0.0146
+anomaly_minus_mean,tavg,4,Tehama,0.0277
+anomaly_minus_mean,tavg,4,Tulare,0.0038
+anomaly_minus_mean,tavg,4,Ventura,0.014
+anomaly_minus_mean,tavg,4,Yolo,0.0386
+anomaly_minus_mean,tavg,4,Yuba,-0.0063
+anomaly_no_wk52_53,tavg,4,Butte,-0.0003
+anomaly_no_wk52_53,tavg,4,Colusa,0.0203
+anomaly_no_wk52_53,tavg,4,Contra Costa,0.0063
+anomaly_no_wk52_53,tavg,4,Fresno,-0.0144
+anomaly_no_wk52_53,tavg,4,Glenn,-0.0265
+anomaly_no_wk52_53,tavg,4,Kern,0.0036
+anomaly_no_wk52_53,tavg,4,Kings,0.0551
+anomaly_no_wk52_53,tavg,4,Los Angeles,0.0712
+anomaly_no_wk52_53,tavg,4,Madera,0.0265
+anomaly_no_wk52_53,tavg,4,Merced,0.031
+anomaly_no_wk52_53,tavg,4,Orange,0.0893
+anomaly_no_wk52_53,tavg,4,Placer,0.0146
+anomaly_no_wk52_53,tavg,4,Riverside,0.0085
+anomaly_no_wk52_53,tavg,4,Sacramento,-0.0196
+anomaly_no_wk52_53,tavg,4,San Bernardino,-0.0168
+anomaly_no_wk52_53,tavg,4,San Diego,-0.0045
+anomaly_no_wk52_53,tavg,4,San Joaquin,0.0397
+anomaly_no_wk52_53,tavg,4,Santa Clara,0.0291
+anomaly_no_wk52_53,tavg,4,Shasta,-0.0642
+anomaly_no_wk52_53,tavg,4,Solano,0.0106
+anomaly_no_wk52_53,tavg,4,Stanislaus,-0.0014
+anomaly_no_wk52_53,tavg,4,Sutter,0.0226
+anomaly_no_wk52_53,tavg,4,Tehama,0.0426
+anomaly_no_wk52_53,tavg,4,Tulare,0.014
+anomaly_no_wk52_53,tavg,4,Ventura,0.0596
+anomaly_no_wk52_53,tavg,4,Yolo,0.0353
+anomaly_no_wk52_53,tavg,4,Yuba,0.003
+raw,tavg,5,Butte,0.4219
+raw,tavg,5,Colusa,0.1684
+raw,tavg,5,Contra Costa,0.2347
+raw,tavg,5,Fresno,0.384
+raw,tavg,5,Glenn,0.2891
+raw,tavg,5,Kern,0.4369
+raw,tavg,5,Kings,0.1965
+raw,tavg,5,Los Angeles,0.5033
+raw,tavg,5,Madera,0.2545
+raw,tavg,5,Merced,0.2652
+raw,tavg,5,Orange,0.41
+raw,tavg,5,Placer,0.256
+raw,tavg,5,Riverside,0.3567
+raw,tavg,5,Sacramento,0.2567
+raw,tavg,5,San Bernardino,0.2759
+raw,tavg,5,San Diego,0.2443
+raw,tavg,5,San Joaquin,0.3255
+raw,tavg,5,Santa Clara,0.2072
+raw,tavg,5,Shasta,0.2051
+raw,tavg,5,Solano,0.1359
+raw,tavg,5,Stanislaus,0.4764
+raw,tavg,5,Sutter,0.2245
+raw,tavg,5,Tehama,0.2026
+raw,tavg,5,Tulare,0.3077
+raw,tavg,5,Ventura,0.1474
+raw,tavg,5,Yolo,0.2864
+raw,tavg,5,Yuba,0.1683
+anomaly,tavg,5,Butte,-0.0106
+anomaly,tavg,5,Colusa,-0.0036
+anomaly,tavg,5,Contra Costa,0.0497
+anomaly,tavg,5,Fresno,-0.0154
+anomaly,tavg,5,Glenn,0.0217
+anomaly,tavg,5,Kern,0.001
+anomaly,tavg,5,Kings,-0.0014
+anomaly,tavg,5,Los Angeles,0.0417
+anomaly,tavg,5,Madera,0.0697
+anomaly,tavg,5,Merced,0.047
+anomaly,tavg,5,Orange,0.0257
+anomaly,tavg,5,Placer,-0.0358
+anomaly,tavg,5,Riverside,-0.0045
+anomaly,tavg,5,Sacramento,-0.0338
+anomaly,tavg,5,San Bernardino,-0.0787
+anomaly,tavg,5,San Diego,0.0328
+anomaly,tavg,5,San Joaquin,-0.0509
+anomaly,tavg,5,Santa Clara,0.0715
+anomaly,tavg,5,Shasta,0.0148
+anomaly,tavg,5,Solano,0.0002
+anomaly,tavg,5,Stanislaus,-0.0278
+anomaly,tavg,5,Sutter,0.0134
+anomaly,tavg,5,Tehama,0.0403
+anomaly,tavg,5,Tulare,-0.0628
+anomaly,tavg,5,Ventura,0.0067
+anomaly,tavg,5,Yolo,0.0387
+anomaly,tavg,5,Yuba,0.0194
+anomaly_minus_mean,tavg,5,Butte,-0.0011
+anomaly_minus_mean,tavg,5,Colusa,0.0032
+anomaly_minus_mean,tavg,5,Contra Costa,0.0406
+anomaly_minus_mean,tavg,5,Fresno,-0.0204
+anomaly_minus_mean,tavg,5,Glenn,0.0137
+anomaly_minus_mean,tavg,5,Kern,-0.0157
+anomaly_minus_mean,tavg,5,Kings,-0.0032
+anomaly_minus_mean,tavg,5,Los Angeles,0.0536
+anomaly_minus_mean,tavg,5,Madera,0.0345
+anomaly_minus_mean,tavg,5,Merced,0.0259
+anomaly_minus_mean,tavg,5,Orange,0.0225
+anomaly_minus_mean,tavg,5,Placer,-0.0115
+anomaly_minus_mean,tavg,5,Riverside,0.0023
+anomaly_minus_mean,tavg,5,Sacramento,-0.0336
+anomaly_minus_mean,tavg,5,San Bernardino,-0.0657
+anomaly_minus_mean,tavg,5,San Diego,0.0137
+anomaly_minus_mean,tavg,5,San Joaquin,-0.0351
+anomaly_minus_mean,tavg,5,Santa Clara,0.0397
+anomaly_minus_mean,tavg,5,Shasta,-0.0043
+anomaly_minus_mean,tavg,5,Solano,0.0069
+anomaly_minus_mean,tavg,5,Stanislaus,-0.0368
+anomaly_minus_mean,tavg,5,Sutter,0.0172
+anomaly_minus_mean,tavg,5,Tehama,0.0211
+anomaly_minus_mean,tavg,5,Tulare,-0.045
+anomaly_minus_mean,tavg,5,Ventura,-0.006
+anomaly_minus_mean,tavg,5,Yolo,0.0307
+anomaly_minus_mean,tavg,5,Yuba,0.0093
+anomaly_no_wk52_53,tavg,5,Butte,-0.0108
+anomaly_no_wk52_53,tavg,5,Colusa,-0.0037
+anomaly_no_wk52_53,tavg,5,Contra Costa,0.0584
+anomaly_no_wk52_53,tavg,5,Fresno,0.0015
+anomaly_no_wk52_53,tavg,5,Glenn,0.015
+anomaly_no_wk52_53,tavg,5,Kern,0.0097
+anomaly_no_wk52_53,tavg,5,Kings,-0.0015
+anomaly_no_wk52_53,tavg,5,Los Angeles,0.0622
+anomaly_no_wk52_53,tavg,5,Madera,0.0709
+anomaly_no_wk52_53,tavg,5,Merced,0.0541
+anomaly_no_wk52_53,tavg,5,Orange,0.0306
+anomaly_no_wk52_53,tavg,5,Placer,-0.0364
+anomaly_no_wk52_53,tavg,5,Riverside,0.007
+anomaly_no_wk52_53,tavg,5,Sacramento,-0.03
+anomaly_no_wk52_53,tavg,5,San Bernardino,-0.0676
+anomaly_no_wk52_53,tavg,5,San Diego,0.0354
+anomaly_no_wk52_53,tavg,5,San Joaquin,-0.0422
+anomaly_no_wk52_53,tavg,5,Santa Clara,0.071
+anomaly_no_wk52_53,tavg,5,Shasta,0.015
+anomaly_no_wk52_53,tavg,5,Solano,0.0125
+anomaly_no_wk52_53,tavg,5,Stanislaus,-0.021
+anomaly_no_wk52_53,tavg,5,Sutter,0.0165
+anomaly_no_wk52_53,tavg,5,Tehama,0.0409
+anomaly_no_wk52_53,tavg,5,Tulare,-0.0501
+anomaly_no_wk52_53,tavg,5,Ventura,0.0154
+anomaly_no_wk52_53,tavg,5,Yolo,0.0453
+anomaly_no_wk52_53,tavg,5,Yuba,0.0546
+raw,tavg,6,Butte,0.4265
+raw,tavg,6,Colusa,0.1764
+raw,tavg,6,Contra Costa,0.2115
+raw,tavg,6,Fresno,0.4142
+raw,tavg,6,Glenn,0.2892
+raw,tavg,6,Kern,0.4668
+raw,tavg,6,Kings,0.2287
+raw,tavg,6,Los Angeles,0.5631
+raw,tavg,6,Madera,0.2431
+raw,tavg,6,Merced,0.2599
+raw,tavg,6,Orange,0.4465
+raw,tavg,6,Placer,0.2786
+raw,tavg,6,Riverside,0.3902
+raw,tavg,6,Sacramento,0.2614
+raw,tavg,6,San Bernardino,0.3278
+raw,tavg,6,San Diego,0.2453
+raw,tavg,6,San Joaquin,0.3405
+raw,tavg,6,Santa Clara,0.1849
+raw,tavg,6,Shasta,0.2237
+raw,tavg,6,Solano,0.1257
+raw,tavg,6,Stanislaus,0.5062
+raw,tavg,6,Sutter,0.2384
+raw,tavg,6,Tehama,0.203
+raw,tavg,6,Tulare,0.3429
+raw,tavg,6,Ventura,0.1631
+raw,tavg,6,Yolo,0.2967
+raw,tavg,6,Yuba,0.1646
+anomaly,tavg,6,Butte,-0.005
+anomaly,tavg,6,Colusa,0.0073
+anomaly,tavg,6,Contra Costa,-0.0879
+anomaly,tavg,6,Fresno,0.032
+anomaly,tavg,6,Glenn,0.0129
+anomaly,tavg,6,Kern,-0.006
+anomaly,tavg,6,Kings,0.0435
+anomaly,tavg,6,Los Angeles,0.0966
+anomaly,tavg,6,Madera,-0.0098
+anomaly,tavg,6,Merced,-0.0213
+anomaly,tavg,6,Orange,0.0961
+anomaly,tavg,6,Placer,-0.0004
+anomaly,tavg,6,Riverside,-0.0028
+anomaly,tavg,6,Sacramento,-0.0866
+anomaly,tavg,6,San Bernardino,0.0077
+anomaly,tavg,6,San Diego,-0.025
+anomaly,tavg,6,San Joaquin,-0.0406
+anomaly,tavg,6,Santa Clara,-0.004
+anomaly,tavg,6,Shasta,0.0407
+anomaly,tavg,6,Solano,-0.0261
+anomaly,tavg,6,Stanislaus,0.0264
+anomaly,tavg,6,Sutter,0.0341
+anomaly,tavg,6,Tehama,0.0448
+anomaly,tavg,6,Tulare,0.0131
+anomaly,tavg,6,Ventura,0.0304
+anomaly,tavg,6,Yolo,0.0228
+anomaly,tavg,6,Yuba,-0.0477
+anomaly_minus_mean,tavg,6,Butte,0.0131
+anomaly_minus_mean,tavg,6,Colusa,0.0048
+anomaly_minus_mean,tavg,6,Contra Costa,-0.0633
+anomaly_minus_mean,tavg,6,Fresno,0.0172
+anomaly_minus_mean,tavg,6,Glenn,0.0003
+anomaly_minus_mean,tavg,6,Kern,0.0123
+anomaly_minus_mean,tavg,6,Kings,0.0204
+anomaly_minus_mean,tavg,6,Los Angeles,0.0766
+anomaly_minus_mean,tavg,6,Madera,-0.0137
+anomaly_minus_mean,tavg,6,Merced,-0.0188
+anomaly_minus_mean,tavg,6,Orange,0.0681
+anomaly_minus_mean,tavg,6,Placer,0.004
+anomaly_minus_mean,tavg,6,Riverside,0.0089
+anomaly_minus_mean,tavg,6,Sacramento,-0.052
+anomaly_minus_mean,tavg,6,San Bernardino,0.0042
+anomaly_minus_mean,tavg,6,San Diego,-0.0286
+anomaly_minus_mean,tavg,6,San Joaquin,-0.0364
+anomaly_minus_mean,tavg,6,Santa Clara,0.0066
+anomaly_minus_mean,tavg,6,Shasta,0.0177
+anomaly_minus_mean,tavg,6,Solano,-0.0128
+anomaly_minus_mean,tavg,6,Stanislaus,0.022
+anomaly_minus_mean,tavg,6,Sutter,0.0157
+anomaly_minus_mean,tavg,6,Tehama,0.0255
+anomaly_minus_mean,tavg,6,Tulare,0.0041
+anomaly_minus_mean,tavg,6,Ventura,0.0064
+anomaly_minus_mean,tavg,6,Yolo,0.022
+anomaly_minus_mean,tavg,6,Yuba,-0.028
+anomaly_no_wk52_53,tavg,6,Butte,-0.0051
+anomaly_no_wk52_53,tavg,6,Colusa,0.0074
+anomaly_no_wk52_53,tavg,6,Contra Costa,-0.1023
+anomaly_no_wk52_53,tavg,6,Fresno,0.0334
+anomaly_no_wk52_53,tavg,6,Glenn,0.0039
+anomaly_no_wk52_53,tavg,6,Kern,0.0036
+anomaly_no_wk52_53,tavg,6,Kings,0.0454
+anomaly_no_wk52_53,tavg,6,Los Angeles,0.1045
+anomaly_no_wk52_53,tavg,6,Madera,-0.01
+anomaly_no_wk52_53,tavg,6,Merced,-0.0125
+anomaly_no_wk52_53,tavg,6,Orange,0.0955
+anomaly_no_wk52_53,tavg,6,Placer,-0.0004
+anomaly_no_wk52_53,tavg,6,Riverside,-0.0063
+anomaly_no_wk52_53,tavg,6,Sacramento,-0.0815
+anomaly_no_wk52_53,tavg,6,San Bernardino,0.0149
+anomaly_no_wk52_53,tavg,6,San Diego,-0.0337
+anomaly_no_wk52_53,tavg,6,San Joaquin,-0.0358
+anomaly_no_wk52_53,tavg,6,Santa Clara,-0.0147
+anomaly_no_wk52_53,tavg,6,Shasta,0.0414
+anomaly_no_wk52_53,tavg,6,Solano,-0.0455
+anomaly_no_wk52_53,tavg,6,Stanislaus,0.0291
+anomaly_no_wk52_53,tavg,6,Sutter,0.0264
+anomaly_no_wk52_53,tavg,6,Tehama,0.0456
+anomaly_no_wk52_53,tavg,6,Tulare,0.0003
+anomaly_no_wk52_53,tavg,6,Ventura,0.0222
+anomaly_no_wk52_53,tavg,6,Yolo,0.0206
+anomaly_no_wk52_53,tavg,6,Yuba,-0.0493
+raw,tavg,7,Butte,0.4266
+raw,tavg,7,Colusa,0.1551
+raw,tavg,7,Contra Costa,0.2416
+raw,tavg,7,Fresno,0.4119
+raw,tavg,7,Glenn,0.2913
+raw,tavg,7,Kern,0.4783
+raw,tavg,7,Kings,0.2377
+raw,tavg,7,Los Angeles,0.5741
+raw,tavg,7,Madera,0.2524
+raw,tavg,7,Merced,0.2861
+raw,tavg,7,Orange,0.4316
+raw,tavg,7,Placer,0.2925
+raw,tavg,7,Riverside,0.4135
+raw,tavg,7,Sacramento,0.3157
+raw,tavg,7,San Bernardino,0.3427
+raw,tavg,7,San Diego,0.2527
+raw,tavg,7,San Joaquin,0.3694
+raw,tavg,7,Santa Clara,0.2058
+raw,tavg,7,Shasta,0.2072
+raw,tavg,7,Solano,0.1656
+raw,tavg,7,Stanislaus,0.5035
+raw,tavg,7,Sutter,0.2433
+raw,tavg,7,Tehama,0.1903
+raw,tavg,7,Tulare,0.3444
+raw,tavg,7,Ventura,0.1733
+raw,tavg,7,Yolo,0.303
+raw,tavg,7,Yuba,0.1949
+anomaly,tavg,7,Butte,0.0369
+anomaly,tavg,7,Colusa,-0.0486
+anomaly,tavg,7,Contra Costa,0.008
+anomaly,tavg,7,Fresno,-0.0323
+anomaly,tavg,7,Glenn,0.02
+anomaly,tavg,7,Kern,-0.0248
+anomaly,tavg,7,Kings,0.0358
+anomaly,tavg,7,Los Angeles,0.0465
+anomaly,tavg,7,Madera,0.0015
+anomaly,tavg,7,Merced,0.0334
+anomaly,tavg,7,Orange,0.0476
+anomaly,tavg,7,Placer,0.0198
+anomaly,tavg,7,Riverside,-0.023
+anomaly,tavg,7,Sacramento,0.0295
+anomaly,tavg,7,San Bernardino,-0.0275
+anomaly,tavg,7,San Diego,-0.0251
+anomaly,tavg,7,San Joaquin,0.0036
+anomaly,tavg,7,Santa Clara,0.0224
+anomaly,tavg,7,Shasta,-0.0448
+anomaly,tavg,7,Solano,0.0716
+anomaly,tavg,7,Stanislaus,0.015
+anomaly,tavg,7,Sutter,-0.0108
+anomaly,tavg,7,Tehama,-0.0312
+anomaly,tavg,7,Tulare,-0.0202
+anomaly,tavg,7,Ventura,0.0636
+anomaly,tavg,7,Yolo,0.0257
+anomaly,tavg,7,Yuba,0.0353
+anomaly_minus_mean,tavg,7,Butte,0.0481
+anomaly_minus_mean,tavg,7,Colusa,-0.028
+anomaly_minus_mean,tavg,7,Contra Costa,0.0076
+anomaly_minus_mean,tavg,7,Fresno,-0.0167
+anomaly_minus_mean,tavg,7,Glenn,0.0162
+anomaly_minus_mean,tavg,7,Kern,-0.0124
+anomaly_minus_mean,tavg,7,Kings,0.0197
+anomaly_minus_mean,tavg,7,Los Angeles,0.0452
+anomaly_minus_mean,tavg,7,Madera,-0.0083
+anomaly_minus_mean,tavg,7,Merced,0.0219
+anomaly_minus_mean,tavg,7,Orange,0.0314
+anomaly_minus_mean,tavg,7,Placer,0.0053
+anomaly_minus_mean,tavg,7,Riverside,-0.0231
+anomaly_minus_mean,tavg,7,Sacramento,0.012
+anomaly_minus_mean,tavg,7,San Bernardino,-0.0389
+anomaly_minus_mean,tavg,7,San Diego,-0.0179
+anomaly_minus_mean,tavg,7,San Joaquin,0.0026
+anomaly_minus_mean,tavg,7,Santa Clara,0.0117
+anomaly_minus_mean,tavg,7,Shasta,-0.0251
+anomaly_minus_mean,tavg,7,Solano,0.0341
+anomaly_minus_mean,tavg,7,Stanislaus,0.0171
+anomaly_minus_mean,tavg,7,Sutter,-0.001
+anomaly_minus_mean,tavg,7,Tehama,-0.022
+anomaly_minus_mean,tavg,7,Tulare,-0.0208
+anomaly_minus_mean,tavg,7,Ventura,0.0189
+anomaly_minus_mean,tavg,7,Yolo,0.029
+anomaly_minus_mean,tavg,7,Yuba,0.0159
+anomaly_no_wk52_53,tavg,7,Butte,0.0376
+anomaly_no_wk52_53,tavg,7,Colusa,-0.0494
+anomaly_no_wk52_53,tavg,7,Contra Costa,0.0171
+anomaly_no_wk52_53,tavg,7,Fresno,-0.0292
+anomaly_no_wk52_53,tavg,7,Glenn,0.0201
+anomaly_no_wk52_53,tavg,7,Kern,-0.0153
+anomaly_no_wk52_53,tavg,7,Kings,0.0278
+anomaly_no_wk52_53,tavg,7,Los Angeles,0.0628
+anomaly_no_wk52_53,tavg,7,Madera,0.0015
+anomaly_no_wk52_53,tavg,7,Merced,0.042
+anomaly_no_wk52_53,tavg,7,Orange,0.0562
+anomaly_no_wk52_53,tavg,7,Placer,0.0202
+anomaly_no_wk52_53,tavg,7,Riverside,-0.0136
+anomaly_no_wk52_53,tavg,7,Sacramento,0.0267
+anomaly_no_wk52_53,tavg,7,San Bernardino,-0.007
+anomaly_no_wk52_53,tavg,7,San Diego,-0.014
+anomaly_no_wk52_53,tavg,7,San Joaquin,0.0195
+anomaly_no_wk52_53,tavg,7,Santa Clara,0.0298
+anomaly_no_wk52_53,tavg,7,Shasta,-0.0456
+anomaly_no_wk52_53,tavg,7,Solano,0.0563
+anomaly_no_wk52_53,tavg,7,Stanislaus,0.0199
+anomaly_no_wk52_53,tavg,7,Sutter,-0.0117
+anomaly_no_wk52_53,tavg,7,Tehama,-0.0317
+anomaly_no_wk52_53,tavg,7,Tulare,-0.0053
+anomaly_no_wk52_53,tavg,7,Ventura,0.0496
+anomaly_no_wk52_53,tavg,7,Yolo,0.0288
+anomaly_no_wk52_53,tavg,7,Yuba,0.0467
+raw,tavg,8,Butte,0.4132
+raw,tavg,8,Colusa,0.1634
+raw,tavg,8,Contra Costa,0.254
+raw,tavg,8,Fresno,0.4235
+raw,tavg,8,Glenn,0.2718
+raw,tavg,8,Kern,0.4821
+raw,tavg,8,Kings,0.2465
+raw,tavg,8,Los Angeles,0.6002
+raw,tavg,8,Madera,0.2668
+raw,tavg,8,Merced,0.2923
+raw,tavg,8,Orange,0.458
+raw,tavg,8,Placer,0.2932
+raw,tavg,8,Riverside,0.4403
+raw,tavg,8,Sacramento,0.3162
+raw,tavg,8,San Bernardino,0.3676
+raw,tavg,8,San Diego,0.2641
+raw,tavg,8,San Joaquin,0.3807
+raw,tavg,8,Santa Clara,0.1873
+raw,tavg,8,Shasta,0.2346
+raw,tavg,8,Solano,0.1628
+raw,tavg,8,Stanislaus,0.489
+raw,tavg,8,Sutter,0.2406
+raw,tavg,8,Tehama,0.2135
+raw,tavg,8,Tulare,0.3502
+raw,tavg,8,Ventura,0.1575
+raw,tavg,8,Yolo,0.3166
+raw,tavg,8,Yuba,0.1961
+anomaly,tavg,8,Butte,0.0452
+anomaly,tavg,8,Colusa,-0.0195
+anomaly,tavg,8,Contra Costa,0.0246
+anomaly,tavg,8,Fresno,-0.0166
+anomaly,tavg,8,Glenn,-0.0265
+anomaly,tavg,8,Kern,-0.0331
+anomaly,tavg,8,Kings,0.0376
+anomaly,tavg,8,Los Angeles,0.069
+anomaly,tavg,8,Madera,0.0126
+anomaly,tavg,8,Merced,0.065
+anomaly,tavg,8,Orange,0.0897
+anomaly,tavg,8,Placer,0.0065
+anomaly,tavg,8,Riverside,-0.0042
+anomaly,tavg,8,Sacramento,-0.0212
+anomaly,tavg,8,San Bernardino,-0.0344
+anomaly,tavg,8,San Diego,-0.0239
+anomaly,tavg,8,San Joaquin,0.0369
+anomaly,tavg,8,Santa Clara,-0.0209
+anomaly,tavg,8,Shasta,0.0533
+anomaly,tavg,8,Solano,0.0361
+anomaly,tavg,8,Stanislaus,-0.0275
+anomaly,tavg,8,Sutter,-0.0161
+anomaly,tavg,8,Tehama,0.0465
+anomaly,tavg,8,Tulare,-0.0177
+anomaly,tavg,8,Ventura,0.0065
+anomaly,tavg,8,Yolo,0.0585
+anomaly,tavg,8,Yuba,-0.0201
+anomaly_minus_mean,tavg,8,Butte,0.0356
+anomaly_minus_mean,tavg,8,Colusa,-0.0096
+anomaly_minus_mean,tavg,8,Contra Costa,0.0232
+anomaly_minus_mean,tavg,8,Fresno,-0.0124
+anomaly_minus_mean,tavg,8,Glenn,-0.0238
+anomaly_minus_mean,tavg,8,Kern,-0.0275
+anomaly_minus_mean,tavg,8,Kings,0.0152
+anomaly_minus_mean,tavg,8,Los Angeles,0.0496
+anomaly_minus_mean,tavg,8,Madera,0.0057
+anomaly_minus_mean,tavg,8,Merced,0.0392
+anomaly_minus_mean,tavg,8,Orange,0.0821
+anomaly_minus_mean,tavg,8,Placer,0.0012
+anomaly_minus_mean,tavg,8,Riverside,-0.0101
+anomaly_minus_mean,tavg,8,Sacramento,-0.02
+anomaly_minus_mean,tavg,8,San Bernardino,-0.03
+anomaly_minus_mean,tavg,8,San Diego,-0.0137
+anomaly_minus_mean,tavg,8,San Joaquin,0.018
+anomaly_minus_mean,tavg,8,Santa Clara,-0.0164
+anomaly_minus_mean,tavg,8,Shasta,0.0265
+anomaly_minus_mean,tavg,8,Solano,0.0215
+anomaly_minus_mean,tavg,8,Stanislaus,-0.0071
+anomaly_minus_mean,tavg,8,Sutter,-0.0088
+anomaly_minus_mean,tavg,8,Tehama,0.0278
+anomaly_minus_mean,tavg,8,Tulare,-0.0099
+anomaly_minus_mean,tavg,8,Ventura,-0.0106
+anomaly_minus_mean,tavg,8,Yolo,0.0376
+anomaly_minus_mean,tavg,8,Yuba,-0.0102
+anomaly_no_wk52_53,tavg,8,Butte,0.046
+anomaly_no_wk52_53,tavg,8,Colusa,-0.0198
+anomaly_no_wk52_53,tavg,8,Contra Costa,0.0183
+anomaly_no_wk52_53,tavg,8,Fresno,-0.0037
+anomaly_no_wk52_53,tavg,8,Glenn,-0.016
+anomaly_no_wk52_53,tavg,8,Kern,-0.0341
+anomaly_no_wk52_53,tavg,8,Kings,0.0382
+anomaly_no_wk52_53,tavg,8,Los Angeles,0.0792
+anomaly_no_wk52_53,tavg,8,Madera,0.0128
+anomaly_no_wk52_53,tavg,8,Merced,0.0647
+anomaly_no_wk52_53,tavg,8,Orange,0.0971
+anomaly_no_wk52_53,tavg,8,Placer,0.0066
+anomaly_no_wk52_53,tavg,8,Riverside,-0.0064
+anomaly_no_wk52_53,tavg,8,Sacramento,-0.0224
+anomaly_no_wk52_53,tavg,8,San Bernardino,-0.0181
+anomaly_no_wk52_53,tavg,8,San Diego,0.0005
+anomaly_no_wk52_53,tavg,8,San Joaquin,0.0312
+anomaly_no_wk52_53,tavg,8,Santa Clara,-0.0143
+anomaly_no_wk52_53,tavg,8,Shasta,0.0542
+anomaly_no_wk52_53,tavg,8,Solano,0.0413
+anomaly_no_wk52_53,tavg,8,Stanislaus,-0.0206
+anomaly_no_wk52_53,tavg,8,Sutter,-0.0193
+anomaly_no_wk52_53,tavg,8,Tehama,0.0473
+anomaly_no_wk52_53,tavg,8,Tulare,-0.0128
+anomaly_no_wk52_53,tavg,8,Ventura,0.0076
+anomaly_no_wk52_53,tavg,8,Yolo,0.0557
+anomaly_no_wk52_53,tavg,8,Yuba,-0.0027
+raw,tavg,9,Butte,0.3898
+raw,tavg,9,Colusa,0.1697
+raw,tavg,9,Contra Costa,0.2685
+raw,tavg,9,Fresno,0.428
+raw,tavg,9,Glenn,0.2785
+raw,tavg,9,Kern,0.4859
+raw,tavg,9,Kings,0.2459
+raw,tavg,9,Los Angeles,0.6047
+raw,tavg,9,Madera,0.259
+raw,tavg,9,Merced,0.2742
+raw,tavg,9,Orange,0.4563
+raw,tavg,9,Placer,0.2879
+raw,tavg,9,Riverside,0.4545
+raw,tavg,9,Sacramento,0.313
+raw,tavg,9,San Bernardino,0.3841
+raw,tavg,9,San Diego,0.2833
+raw,tavg,9,San Joaquin,0.3734
+raw,tavg,9,Santa Clara,0.1944
+raw,tavg,9,Shasta,0.2203
+raw,tavg,9,Solano,0.1608
+raw,tavg,9,Stanislaus,0.4969
+raw,tavg,9,Sutter,0.253
+raw,tavg,9,Tehama,0.213
+raw,tavg,9,Tulare,0.3507
+raw,tavg,9,Ventura,0.1579
+raw,tavg,9,Yolo,0.3041
+raw,tavg,9,Yuba,0.2041
+anomaly,tavg,9,Butte,0.0421
+anomaly,tavg,9,Colusa,0.0012
+anomaly,tavg,9,Contra Costa,0.0376
+anomaly,tavg,9,Fresno,-0.0044
+anomaly,tavg,9,Glenn,0.0623
+anomaly,tavg,9,Kern,-0.043
+anomaly,tavg,9,Kings,0.0272
+anomaly,tavg,9,Los Angeles,0.0454
+anomaly,tavg,9,Madera,-0.0044
+anomaly,tavg,9,Merced,-0.0158
+anomaly,tavg,9,Orange,0.1161
+anomaly,tavg,9,Placer,-0.0291
+anomaly,tavg,9,Riverside,-0.0081
+anomaly,tavg,9,Sacramento,-0.076
+anomaly,tavg,9,San Bernardino,-0.039
+anomaly,tavg,9,San Diego,0.0373
+anomaly,tavg,9,San Joaquin,-0.0115
+anomaly,tavg,9,Santa Clara,0.0344
+anomaly,tavg,9,Shasta,0.0413
+anomaly,tavg,9,Solano,0.013
+anomaly,tavg,9,Stanislaus,0.029
+anomaly,tavg,9,Sutter,0.0213
+anomaly,tavg,9,Tehama,0.0616
+anomaly,tavg,9,Tulare,-0.0162
+anomaly,tavg,9,Ventura,-0.0126
+anomaly,tavg,9,Yolo,-0.005
+anomaly,tavg,9,Yuba,0.0203
+anomaly_minus_mean,tavg,9,Butte,0.0171
+anomaly_minus_mean,tavg,9,Colusa,-0.0056
+anomaly_minus_mean,tavg,9,Contra Costa,0.035
+anomaly_minus_mean,tavg,9,Fresno,-0.0058
+anomaly_minus_mean,tavg,9,Glenn,0.0267
+anomaly_minus_mean,tavg,9,Kern,-0.031
+anomaly_minus_mean,tavg,9,Kings,0.0026
+anomaly_minus_mean,tavg,9,Los Angeles,0.0336
+anomaly_minus_mean,tavg,9,Madera,-0.0135
+anomaly_minus_mean,tavg,9,Merced,-0.0061
+anomaly_minus_mean,tavg,9,Orange,0.0897
+anomaly_minus_mean,tavg,9,Placer,-0.0189
+anomaly_minus_mean,tavg,9,Riverside,-0.0065
+anomaly_minus_mean,tavg,9,Sacramento,-0.0467
+anomaly_minus_mean,tavg,9,San Bernardino,-0.0236
+anomaly_minus_mean,tavg,9,San Diego,0.0149
+anomaly_minus_mean,tavg,9,San Joaquin,-0.01
+anomaly_minus_mean,tavg,9,Santa Clara,0.0161
+anomaly_minus_mean,tavg,9,Shasta,0.0177
+anomaly_minus_mean,tavg,9,Solano,0.0058
+anomaly_minus_mean,tavg,9,Stanislaus,0.0213
+anomaly_minus_mean,tavg,9,Sutter,0.012
+anomaly_minus_mean,tavg,9,Tehama,0.0234
+anomaly_minus_mean,tavg,9,Tulare,-0.0221
+anomaly_minus_mean,tavg,9,Ventura,-0.0124
+anomaly_minus_mean,tavg,9,Yolo,-0.0068
+anomaly_minus_mean,tavg,9,Yuba,0.0049
+anomaly_no_wk52_53,tavg,9,Butte,0.0428
+anomaly_no_wk52_53,tavg,9,Colusa,0.0012
+anomaly_no_wk52_53,tavg,9,Contra Costa,0.0466
+anomaly_no_wk52_53,tavg,9,Fresno,0.0074
+anomaly_no_wk52_53,tavg,9,Glenn,0.0599
+anomaly_no_wk52_53,tavg,9,Kern,-0.0313
+anomaly_no_wk52_53,tavg,9,Kings,0.0065
+anomaly_no_wk52_53,tavg,9,Los Angeles,0.0571
+anomaly_no_wk52_53,tavg,9,Madera,-0.0045
+anomaly_no_wk52_53,tavg,9,Merced,-0.0078
+anomaly_no_wk52_53,tavg,9,Orange,0.1251
+anomaly_no_wk52_53,tavg,9,Placer,-0.0296
+anomaly_no_wk52_53,tavg,9,Riverside,-0.024
+anomaly_no_wk52_53,tavg,9,Sacramento,-0.0623
+anomaly_no_wk52_53,tavg,9,San Bernardino,-0.026
+anomaly_no_wk52_53,tavg,9,San Diego,0.0407
+anomaly_no_wk52_53,tavg,9,San Joaquin,0.0111
+anomaly_no_wk52_53,tavg,9,Santa Clara,0.0583
+anomaly_no_wk52_53,tavg,9,Shasta,0.042
+anomaly_no_wk52_53,tavg,9,Solano,0.0078
+anomaly_no_wk52_53,tavg,9,Stanislaus,0.0286
+anomaly_no_wk52_53,tavg,9,Sutter,0.0205
+anomaly_no_wk52_53,tavg,9,Tehama,0.0626
+anomaly_no_wk52_53,tavg,9,Tulare,-0.0176
+anomaly_no_wk52_53,tavg,9,Ventura,-0.0095
+anomaly_no_wk52_53,tavg,9,Yolo,0.0259
+anomaly_no_wk52_53,tavg,9,Yuba,0.0269
+raw,tavg,10,Butte,0.3682
+raw,tavg,10,Colusa,0.1675
+raw,tavg,10,Contra Costa,0.2783
+raw,tavg,10,Fresno,0.4243
+raw,tavg,10,Glenn,0.2497
+raw,tavg,10,Kern,0.489
+raw,tavg,10,Kings,0.2466
+raw,tavg,10,Los Angeles,0.6134
+raw,tavg,10,Madera,0.2453
+raw,tavg,10,Merced,0.2713
+raw,tavg,10,Orange,0.4351
+raw,tavg,10,Placer,0.2805
+raw,tavg,10,Riverside,0.4547
+raw,tavg,10,Sacramento,0.3116
+raw,tavg,10,San Bernardino,0.4064
+raw,tavg,10,San Diego,0.2667
+raw,tavg,10,San Joaquin,0.3695
+raw,tavg,10,Santa Clara,0.2017
+raw,tavg,10,Shasta,0.2099
+raw,tavg,10,Solano,0.1608
+raw,tavg,10,Stanislaus,0.4745
+raw,tavg,10,Sutter,0.2403
+raw,tavg,10,Tehama,0.2047
+raw,tavg,10,Tulare,0.3433
+raw,tavg,10,Ventura,0.1567
+raw,tavg,10,Yolo,0.305
+raw,tavg,10,Yuba,0.202
+anomaly,tavg,10,Butte,0.0227
+anomaly,tavg,10,Colusa,0.0293
+anomaly,tavg,10,Contra Costa,0.0756
+anomaly,tavg,10,Fresno,0.0226
+anomaly,tavg,10,Glenn,0.0258
+anomaly,tavg,10,Kern,0.0252
+anomaly,tavg,10,Kings,0.0347
+anomaly,tavg,10,Los Angeles,0.0873
+anomaly,tavg,10,Madera,-0.0332
+anomaly,tavg,10,Merced,0.0066
+anomaly,tavg,10,Orange,0.115
+anomaly,tavg,10,Placer,-0.018
+anomaly,tavg,10,Riverside,-0.0119
+anomaly,tavg,10,Sacramento,-0.0406
+anomaly,tavg,10,San Bernardino,0.0247
+anomaly,tavg,10,San Diego,-0.0081
+anomaly,tavg,10,San Joaquin,0.0096
+anomaly,tavg,10,Santa Clara,0.0568
+anomaly,tavg,10,Shasta,0.0339
+anomaly,tavg,10,Solano,0.0383
+anomaly,tavg,10,Stanislaus,0.0154
+anomaly,tavg,10,Sutter,0.0042
+anomaly,tavg,10,Tehama,0.0261
+anomaly,tavg,10,Tulare,-0.0023
+anomaly,tavg,10,Ventura,0.0133
+anomaly,tavg,10,Yolo,0.0416
+anomaly,tavg,10,Yuba,0.0345
+anomaly_minus_mean,tavg,10,Butte,0.0268
+anomaly_minus_mean,tavg,10,Colusa,0.0051
+anomaly_minus_mean,tavg,10,Contra Costa,0.053
+anomaly_minus_mean,tavg,10,Fresno,0.0065
+anomaly_minus_mean,tavg,10,Glenn,0.0022
+anomaly_minus_mean,tavg,10,Kern,0.0144
+anomaly_minus_mean,tavg,10,Kings,0.0055
+anomaly_minus_mean,tavg,10,Los Angeles,0.0448
+anomaly_minus_mean,tavg,10,Madera,-0.0391
+anomaly_minus_mean,tavg,10,Merced,0.0035
+anomaly_minus_mean,tavg,10,Orange,0.0558
+anomaly_minus_mean,tavg,10,Placer,-0.0152
+anomaly_minus_mean,tavg,10,Riverside,-0.0135
+anomaly_minus_mean,tavg,10,Sacramento,-0.0446
+anomaly_minus_mean,tavg,10,San Bernardino,0.0189
+anomaly_minus_mean,tavg,10,San Diego,-0.012
+anomaly_minus_mean,tavg,10,San Joaquin,0.0108
+anomaly_minus_mean,tavg,10,Santa Clara,0.0395
+anomaly_minus_mean,tavg,10,Shasta,0.0209
+anomaly_minus_mean,tavg,10,Solano,0.0193
+anomaly_minus_mean,tavg,10,Stanislaus,0.0052
+anomaly_minus_mean,tavg,10,Sutter,-0.0064
+anomaly_minus_mean,tavg,10,Tehama,0.0045
+anomaly_minus_mean,tavg,10,Tulare,-0.015
+anomaly_minus_mean,tavg,10,Ventura,-0.0039
+anomaly_minus_mean,tavg,10,Yolo,0.0187
+anomaly_minus_mean,tavg,10,Yuba,0.0191
+anomaly_no_wk52_53,tavg,10,Butte,0.0231
+anomaly_no_wk52_53,tavg,10,Colusa,0.0298
+anomaly_no_wk52_53,tavg,10,Contra Costa,0.0519
+anomaly_no_wk52_53,tavg,10,Fresno,0.0232
+anomaly_no_wk52_53,tavg,10,Glenn,0.0232
+anomaly_no_wk52_53,tavg,10,Kern,0.0055
+anomaly_no_wk52_53,tavg,10,Kings,0.0134
+anomaly_no_wk52_53,tavg,10,Los Angeles,0.0712
+anomaly_no_wk52_53,tavg,10,Madera,-0.0338
+anomaly_no_wk52_53,tavg,10,Merced,0.0113
+anomaly_no_wk52_53,tavg,10,Orange,0.1144
+anomaly_no_wk52_53,tavg,10,Placer,-0.0183
+anomaly_no_wk52_53,tavg,10,Riverside,-0.0318
+anomaly_no_wk52_53,tavg,10,Sacramento,-0.0659
+anomaly_no_wk52_53,tavg,10,San Bernardino,0.0103
+anomaly_no_wk52_53,tavg,10,San Diego,-0.003
+anomaly_no_wk52_53,tavg,10,San Joaquin,0.0078
+anomaly_no_wk52_53,tavg,10,Santa Clara,0.0654
+anomaly_no_wk52_53,tavg,10,Shasta,0.0345
+anomaly_no_wk52_53,tavg,10,Solano,0.0392
+anomaly_no_wk52_53,tavg,10,Stanislaus,0.0069
+anomaly_no_wk52_53,tavg,10,Sutter,-0.0003
+anomaly_no_wk52_53,tavg,10,Tehama,0.0265
+anomaly_no_wk52_53,tavg,10,Tulare,-0.0298
+anomaly_no_wk52_53,tavg,10,Ventura,0.0163
+anomaly_no_wk52_53,tavg,10,Yolo,0.0286
+anomaly_no_wk52_53,tavg,10,Yuba,0.0297
+raw,tavg,11,Butte,0.3278
+raw,tavg,11,Colusa,0.1654
+raw,tavg,11,Contra Costa,0.2479
+raw,tavg,11,Fresno,0.4005
+raw,tavg,11,Glenn,0.2233
+raw,tavg,11,Kern,0.4693
+raw,tavg,11,Kings,0.2481
+raw,tavg,11,Los Angeles,0.5901
+raw,tavg,11,Madera,0.2447
+raw,tavg,11,Merced,0.2576
+raw,tavg,11,Orange,0.4161
+raw,tavg,11,Placer,0.287
+raw,tavg,11,Riverside,0.4483
+raw,tavg,11,Sacramento,0.3133
+raw,tavg,11,San Bernardino,0.3977
+raw,tavg,11,San Diego,0.2738
+raw,tavg,11,San Joaquin,0.3299
+raw,tavg,11,Santa Clara,0.1622
+raw,tavg,11,Shasta,0.2166
+raw,tavg,11,Solano,0.1441
+raw,tavg,11,Stanislaus,0.4415
+raw,tavg,11,Sutter,0.215
+raw,tavg,11,Tehama,0.1984
+raw,tavg,11,Tulare,0.3289
+raw,tavg,11,Ventura,0.1444
+raw,tavg,11,Yolo,0.3033
+raw,tavg,11,Yuba,0.1974
+anomaly,tavg,11,Butte,-0.0007
+anomaly,tavg,11,Colusa,0.0464
+anomaly,tavg,11,Contra Costa,0.0001
+anomaly,tavg,11,Fresno,-0.0252
+anomaly,tavg,11,Glenn,0.0043
+anomaly,tavg,11,Kern,-0.003
+anomaly,tavg,11,Kings,0.0295
+anomaly,tavg,11,Los Angeles,0.0501
+anomaly,tavg,11,Madera,-0.04
+anomaly,tavg,11,Merced,-0.0248
+anomaly,tavg,11,Orange,0.09
+anomaly,tavg,11,Placer,0.0645
+anomaly,tavg,11,Riverside,-0.0186
+anomaly,tavg,11,Sacramento,-0.0306
+anomaly,tavg,11,San Bernardino,0.0027
+anomaly,tavg,11,San Diego,0.0387
+anomaly,tavg,11,San Joaquin,-0.0663
+anomaly,tavg,11,Santa Clara,-0.0116
+anomaly,tavg,11,Shasta,0.0867
+anomaly,tavg,11,Solano,-0.0061
+anomaly,tavg,11,Stanislaus,-0.0035
+anomaly,tavg,11,Sutter,-0.0289
+anomaly,tavg,11,Tehama,0.0421
+anomaly,tavg,11,Tulare,-0.0074
+anomaly,tavg,11,Ventura,-0.0013
+anomaly,tavg,11,Yolo,0.0582
+anomaly,tavg,11,Yuba,0.0266
+anomaly_minus_mean,tavg,11,Butte,-0.0131
+anomaly_minus_mean,tavg,11,Colusa,0.0266
+anomaly_minus_mean,tavg,11,Contra Costa,-0.0039
+anomaly_minus_mean,tavg,11,Fresno,-0.017
+anomaly_minus_mean,tavg,11,Glenn,-0.0041
+anomaly_minus_mean,tavg,11,Kern,0.0139
+anomaly_minus_mean,tavg,11,Kings,0.009
+anomaly_minus_mean,tavg,11,Los Angeles,0.0239
+anomaly_minus_mean,tavg,11,Madera,-0.0375
+anomaly_minus_mean,tavg,11,Merced,-0.0113
+anomaly_minus_mean,tavg,11,Orange,0.0596
+anomaly_minus_mean,tavg,11,Placer,0.0382
+anomaly_minus_mean,tavg,11,Riverside,-0.0062
+anomaly_minus_mean,tavg,11,Sacramento,-0.0277
+anomaly_minus_mean,tavg,11,San Bernardino,0.012
+anomaly_minus_mean,tavg,11,San Diego,0.0107
+anomaly_minus_mean,tavg,11,San Joaquin,-0.0543
+anomaly_minus_mean,tavg,11,Santa Clara,-0.0075
+anomaly_minus_mean,tavg,11,Shasta,0.0541
+anomaly_minus_mean,tavg,11,Solano,-0.0005
+anomaly_minus_mean,tavg,11,Stanislaus,0.0046
+anomaly_minus_mean,tavg,11,Sutter,-0.0285
+anomaly_minus_mean,tavg,11,Tehama,0.0084
+anomaly_minus_mean,tavg,11,Tulare,-0.0076
+anomaly_minus_mean,tavg,11,Ventura,-0.0004
+anomaly_minus_mean,tavg,11,Yolo,0.0383
+anomaly_minus_mean,tavg,11,Yuba,0.0232
+anomaly_no_wk52_53,tavg,11,Butte,-0.0007
+anomaly_no_wk52_53,tavg,11,Colusa,0.0472
+anomaly_no_wk52_53,tavg,11,Contra Costa,-0.0304
+anomaly_no_wk52_53,tavg,11,Fresno,-0.042
+anomaly_no_wk52_53,tavg,11,Glenn,0.0079
+anomaly_no_wk52_53,tavg,11,Kern,-0.0227
+anomaly_no_wk52_53,tavg,11,Kings,0.0126
+anomaly_no_wk52_53,tavg,11,Los Angeles,0.0274
+anomaly_no_wk52_53,tavg,11,Madera,-0.0407
+anomaly_no_wk52_53,tavg,11,Merced,-0.0232
+anomaly_no_wk52_53,tavg,11,Orange,0.0884
+anomaly_no_wk52_53,tavg,11,Placer,0.0656
+anomaly_no_wk52_53,tavg,11,Riverside,-0.0493
+anomaly_no_wk52_53,tavg,11,Sacramento,-0.0472
+anomaly_no_wk52_53,tavg,11,San Bernardino,-0.004
+anomaly_no_wk52_53,tavg,11,San Diego,0.0419
+anomaly_no_wk52_53,tavg,11,San Joaquin,-0.0657
+anomaly_no_wk52_53,tavg,11,Santa Clara,-0.0178
+anomaly_no_wk52_53,tavg,11,Shasta,0.0882
+anomaly_no_wk52_53,tavg,11,Solano,-0.0102
+anomaly_no_wk52_53,tavg,11,Stanislaus,-0.0126
+anomaly_no_wk52_53,tavg,11,Sutter,-0.0398
+anomaly_no_wk52_53,tavg,11,Tehama,0.0428
+anomaly_no_wk52_53,tavg,11,Tulare,-0.0317
+anomaly_no_wk52_53,tavg,11,Ventura,-0.0036
+anomaly_no_wk52_53,tavg,11,Yolo,0.0643
+anomaly_no_wk52_53,tavg,11,Yuba,0.013
+raw,tavg,12,Butte,0.2935
+raw,tavg,12,Colusa,0.1433
+raw,tavg,12,Contra Costa,0.2567
+raw,tavg,12,Fresno,0.3892
+raw,tavg,12,Glenn,0.205
+raw,tavg,12,Kern,0.4518
+raw,tavg,12,Kings,0.2297
+raw,tavg,12,Los Angeles,0.5737
+raw,tavg,12,Madera,0.2299
+raw,tavg,12,Merced,0.2395
+raw,tavg,12,Orange,0.3791
+raw,tavg,12,Placer,0.2556
+raw,tavg,12,Riverside,0.4355
+raw,tavg,12,Sacramento,0.3057
+raw,tavg,12,San Bernardino,0.3784
+raw,tavg,12,San Diego,0.2684
+raw,tavg,12,San Joaquin,0.3083
+raw,tavg,12,Santa Clara,0.172
+raw,tavg,12,Shasta,0.192
+raw,tavg,12,Solano,0.1402
+raw,tavg,12,Stanislaus,0.4179
+raw,tavg,12,Sutter,0.2229
+raw,tavg,12,Tehama,0.1886
+raw,tavg,12,Tulare,0.3059
+raw,tavg,12,Ventura,0.138
+raw,tavg,12,Yolo,0.2838
+raw,tavg,12,Yuba,0.167
+anomaly,tavg,12,Butte,0.0102
+anomaly,tavg,12,Colusa,0.0159
+anomaly,tavg,12,Contra Costa,0.0323
+anomaly,tavg,12,Fresno,0.0125
+anomaly,tavg,12,Glenn,0.0231
+anomaly,tavg,12,Kern,0.0134
+anomaly,tavg,12,Kings,-0.0301
+anomaly,tavg,12,Los Angeles,0.0679
+anomaly,tavg,12,Madera,-0.0198
+anomaly,tavg,12,Merced,-0.0222
+anomaly,tavg,12,Orange,0.0758
+anomaly,tavg,12,Placer,-0.008
+anomaly,tavg,12,Riverside,-0.025
+anomaly,tavg,12,Sacramento,-0.0038
+anomaly,tavg,12,San Bernardino,-0.0526
+anomaly,tavg,12,San Diego,0.0583
+anomaly,tavg,12,San Joaquin,-0.0736
+anomaly,tavg,12,Santa Clara,0.0449
+anomaly,tavg,12,Shasta,0.0396
+anomaly,tavg,12,Solano,0.0008
+anomaly,tavg,12,Stanislaus,0.0224
+anomaly,tavg,12,Sutter,0.0248
+anomaly,tavg,12,Tehama,0.0346
+anomaly,tavg,12,Tulare,-0.0389
+anomaly,tavg,12,Ventura,0.0042
+anomaly,tavg,12,Yolo,0.0458
+anomaly,tavg,12,Yuba,-0.0178
+anomaly_minus_mean,tavg,12,Butte,0.0061
+anomaly_minus_mean,tavg,12,Colusa,0.0028
+anomaly_minus_mean,tavg,12,Contra Costa,0.0343
+anomaly_minus_mean,tavg,12,Fresno,0.0042
+anomaly_minus_mean,tavg,12,Glenn,0.0004
+anomaly_minus_mean,tavg,12,Kern,0.008
+anomaly_minus_mean,tavg,12,Kings,-0.02
+anomaly_minus_mean,tavg,12,Los Angeles,0.0403
+anomaly_minus_mean,tavg,12,Madera,-0.02
+anomaly_minus_mean,tavg,12,Merced,-0.0126
+anomaly_minus_mean,tavg,12,Orange,0.0516
+anomaly_minus_mean,tavg,12,Placer,-0.0136
+anomaly_minus_mean,tavg,12,Riverside,-0.018
+anomaly_minus_mean,tavg,12,Sacramento,-0.0233
+anomaly_minus_mean,tavg,12,San Bernardino,-0.0383
+anomaly_minus_mean,tavg,12,San Diego,0.0162
+anomaly_minus_mean,tavg,12,San Joaquin,-0.0647
+anomaly_minus_mean,tavg,12,Santa Clara,0.0258
+anomaly_minus_mean,tavg,12,Shasta,0.0163
+anomaly_minus_mean,tavg,12,Solano,0.0057
+anomaly_minus_mean,tavg,12,Stanislaus,0.0263
+anomaly_minus_mean,tavg,12,Sutter,0.0077
+anomaly_minus_mean,tavg,12,Tehama,0.0168
+anomaly_minus_mean,tavg,12,Tulare,-0.0248
+anomaly_minus_mean,tavg,12,Ventura,-0.0097
+anomaly_minus_mean,tavg,12,Yolo,0.0325
+anomaly_minus_mean,tavg,12,Yuba,-0.017
+anomaly_no_wk52_53,tavg,12,Butte,0.0103
+anomaly_no_wk52_53,tavg,12,Colusa,0.0162
+anomaly_no_wk52_53,tavg,12,Contra Costa,0.008
+anomaly_no_wk52_53,tavg,12,Fresno,0.0014
+anomaly_no_wk52_53,tavg,12,Glenn,0.0293
+anomaly_no_wk52_53,tavg,12,Kern,0.0058
+anomaly_no_wk52_53,tavg,12,Kings,-0.0311
+anomaly_no_wk52_53,tavg,12,Los Angeles,0.0555
+anomaly_no_wk52_53,tavg,12,Madera,-0.0201
+anomaly_no_wk52_53,tavg,12,Merced,-0.0134
+anomaly_no_wk52_53,tavg,12,Orange,0.0648
+anomaly_no_wk52_53,tavg,12,Placer,-0.0082
+anomaly_no_wk52_53,tavg,12,Riverside,-0.0396
+anomaly_no_wk52_53,tavg,12,Sacramento,-0.0324
+anomaly_no_wk52_53,tavg,12,San Bernardino,-0.0477
+anomaly_no_wk52_53,tavg,12,San Diego,0.0557
+anomaly_no_wk52_53,tavg,12,San Joaquin,-0.0771
+anomaly_no_wk52_53,tavg,12,Santa Clara,0.0265
+anomaly_no_wk52_53,tavg,12,Shasta,0.0403
+anomaly_no_wk52_53,tavg,12,Solano,0.0074
+anomaly_no_wk52_53,tavg,12,Stanislaus,0.018
+anomaly_no_wk52_53,tavg,12,Sutter,0.023
+anomaly_no_wk52_53,tavg,12,Tehama,0.0352
+anomaly_no_wk52_53,tavg,12,Tulare,-0.059
+anomaly_no_wk52_53,tavg,12,Ventura,0.0144
+anomaly_no_wk52_53,tavg,12,Yolo,0.0382
+anomaly_no_wk52_53,tavg,12,Yuba,-0.0031
+raw,sph,0,Butte,0.1038
+raw,sph,0,Colusa,0.0151
+raw,sph,0,Contra Costa,0.0678
+raw,sph,0,Fresno,0.147
+raw,sph,0,Glenn,0.0667
+raw,sph,0,Kern,0.1602
+raw,sph,0,Kings,0.0603
+raw,sph,0,Los Angeles,0.0846
+raw,sph,0,Madera,0.0398
+raw,sph,0,Merced,0.0768
+raw,sph,0,Orange,0.1825
+raw,sph,0,Placer,0.0395
+raw,sph,0,Riverside,0.0714
+raw,sph,0,Sacramento,0.0238
+raw,sph,0,San Bernardino,0.0834
+raw,sph,0,San Diego,0.0919
+raw,sph,0,San Joaquin,0.103
+raw,sph,0,Santa Clara,0.0893
+raw,sph,0,Shasta,0.0222
+raw,sph,0,Solano,0.0586
+raw,sph,0,Stanislaus,0.158
+raw,sph,0,Sutter,0.0681
+raw,sph,0,Tehama,-0.0389
+raw,sph,0,Tulare,0.0987
+raw,sph,0,Ventura,0.0269
+raw,sph,0,Yolo,0.0178
+raw,sph,0,Yuba,-0.0218
+anomaly,sph,0,Butte,-0.0091
+anomaly,sph,0,Colusa,-0.0301
+anomaly,sph,0,Contra Costa,0.0353
+anomaly,sph,0,Fresno,0.0416
+anomaly,sph,0,Glenn,-0.0465
+anomaly,sph,0,Kern,0.0583
+anomaly,sph,0,Kings,0.0102
+anomaly,sph,0,Los Angeles,0.0378
+anomaly,sph,0,Madera,-0.0311
+anomaly,sph,0,Merced,0.0022
+anomaly,sph,0,Orange,0.0687
+anomaly,sph,0,Placer,-0.0054
+anomaly,sph,0,Riverside,-0.0206
+anomaly,sph,0,Sacramento,-0.0219
+anomaly,sph,0,San Bernardino,0.0214
+anomaly,sph,0,San Diego,0.0332
+anomaly,sph,0,San Joaquin,-0.0312
+anomaly,sph,0,Santa Clara,0.0421
+anomaly,sph,0,Shasta,-0.0464
+anomaly,sph,0,Solano,0.0221
+anomaly,sph,0,Stanislaus,-0.0443
+anomaly,sph,0,Sutter,0.0092
+anomaly,sph,0,Tehama,-0.0817
+anomaly,sph,0,Tulare,0.044
+anomaly,sph,0,Ventura,-0.034
+anomaly,sph,0,Yolo,-0.0614
+anomaly,sph,0,Yuba,-0.0521
+anomaly_minus_mean,sph,0,Butte,-0.0109
+anomaly_minus_mean,sph,0,Colusa,-0.0188
+anomaly_minus_mean,sph,0,Contra Costa,0.0337
+anomaly_minus_mean,sph,0,Fresno,0.0446
+anomaly_minus_mean,sph,0,Glenn,-0.0308
+anomaly_minus_mean,sph,0,Kern,0.0702
+anomaly_minus_mean,sph,0,Kings,0.0172
+anomaly_minus_mean,sph,0,Los Angeles,0.031
+anomaly_minus_mean,sph,0,Madera,-0.023
+anomaly_minus_mean,sph,0,Merced,-0.0034
+anomaly_minus_mean,sph,0,Orange,0.0751
+anomaly_minus_mean,sph,0,Placer,-0.0027
+anomaly_minus_mean,sph,0,Riverside,-0.006
+anomaly_minus_mean,sph,0,Sacramento,-0.0297
+anomaly_minus_mean,sph,0,San Bernardino,0.0401
+anomaly_minus_mean,sph,0,San Diego,0.0449
+anomaly_minus_mean,sph,0,San Joaquin,-0.0329
+anomaly_minus_mean,sph,0,Santa Clara,0.029
+anomaly_minus_mean,sph,0,Shasta,-0.0222
+anomaly_minus_mean,sph,0,Solano,0.0025
+anomaly_minus_mean,sph,0,Stanislaus,-0.0551
+anomaly_minus_mean,sph,0,Sutter,0.0142
+anomaly_minus_mean,sph,0,Tehama,-0.0499
+anomaly_minus_mean,sph,0,Tulare,0.0396
+anomaly_minus_mean,sph,0,Ventura,-0.0126
+anomaly_minus_mean,sph,0,Yolo,-0.0626
+anomaly_minus_mean,sph,0,Yuba,-0.0254
+anomaly_no_wk52_53,sph,0,Butte,-0.0092
+anomaly_no_wk52_53,sph,0,Colusa,-0.0306
+anomaly_no_wk52_53,sph,0,Contra Costa,0.013
+anomaly_no_wk52_53,sph,0,Fresno,0.0242
+anomaly_no_wk52_53,sph,0,Glenn,-0.0524
+anomaly_no_wk52_53,sph,0,Kern,0.0609
+anomaly_no_wk52_53,sph,0,Kings,0.0182
+anomaly_no_wk52_53,sph,0,Los Angeles,0.0273
+anomaly_no_wk52_53,sph,0,Madera,-0.0317
+anomaly_no_wk52_53,sph,0,Merced,-0.0031
+anomaly_no_wk52_53,sph,0,Orange,0.0743
+anomaly_no_wk52_53,sph,0,Placer,-0.0055
+anomaly_no_wk52_53,sph,0,Riverside,-0.0161
+anomaly_no_wk52_53,sph,0,Sacramento,-0.0414
+anomaly_no_wk52_53,sph,0,San Bernardino,0.0245
+anomaly_no_wk52_53,sph,0,San Diego,0.0267
+anomaly_no_wk52_53,sph,0,San Joaquin,-0.0408
+anomaly_no_wk52_53,sph,0,Santa Clara,0.0187
+anomaly_no_wk52_53,sph,0,Shasta,-0.0471
+anomaly_no_wk52_53,sph,0,Solano,0.0228
+anomaly_no_wk52_53,sph,0,Stanislaus,-0.0437
+anomaly_no_wk52_53,sph,0,Sutter,0.0008
+anomaly_no_wk52_53,sph,0,Tehama,-0.083
+anomaly_no_wk52_53,sph,0,Tulare,0.0141
+anomaly_no_wk52_53,sph,0,Ventura,-0.0365
+anomaly_no_wk52_53,sph,0,Yolo,-0.0785
+anomaly_no_wk52_53,sph,0,Yuba,-0.0423
+raw,sph,1,Butte,0.1369
+raw,sph,1,Colusa,0.0457
+raw,sph,1,Contra Costa,0.0742
+raw,sph,1,Fresno,0.1863
+raw,sph,1,Glenn,0.1087
+raw,sph,1,Kern,0.1653
+raw,sph,1,Kings,0.0801
+raw,sph,1,Los Angeles,0.1587
+raw,sph,1,Madera,0.0601
+raw,sph,1,Merced,0.0844
+raw,sph,1,Orange,0.2314
+raw,sph,1,Placer,0.0457
+raw,sph,1,Riverside,0.1581
+raw,sph,1,Sacramento,0.0715
+raw,sph,1,San Bernardino,0.1436
+raw,sph,1,San Diego,0.0884
+raw,sph,1,San Joaquin,0.1654
+raw,sph,1,Santa Clara,0.0841
+raw,sph,1,Shasta,0.059
+raw,sph,1,Solano,0.0082
+raw,sph,1,Stanislaus,0.197
+raw,sph,1,Sutter,0.1139
+raw,sph,1,Tehama,-0.0353
+raw,sph,1,Tulare,0.1137
+raw,sph,1,Ventura,0.0405
+raw,sph,1,Yolo,0.0785
+raw,sph,1,Yuba,0.0205
+anomaly,sph,1,Butte,-0.0253
+anomaly,sph,1,Colusa,-0.0145
+anomaly,sph,1,Contra Costa,0.0024
+anomaly,sph,1,Fresno,0.029
+anomaly,sph,1,Glenn,-0.056
+anomaly,sph,1,Kern,0.0124
+anomaly,sph,1,Kings,0.0219
+anomaly,sph,1,Los Angeles,0.0634
+anomaly,sph,1,Madera,-0.0526
+anomaly,sph,1,Merced,-0.0042
+anomaly,sph,1,Orange,0.0729
+anomaly,sph,1,Placer,-0.0334
+anomaly,sph,1,Riverside,0.0248
+anomaly,sph,1,Sacramento,-0.0292
+anomaly,sph,1,San Bernardino,0.0473
+anomaly,sph,1,San Diego,-0.0104
+anomaly,sph,1,San Joaquin,0.0144
+anomaly,sph,1,Santa Clara,0.011
+anomaly,sph,1,Shasta,-0.005
+anomaly,sph,1,Solano,-0.0424
+anomaly,sph,1,Stanislaus,-0.0262
+anomaly,sph,1,Sutter,0.0585
+anomaly,sph,1,Tehama,-0.1063
+anomaly,sph,1,Tulare,0.0218
+anomaly,sph,1,Ventura,-0.0191
+anomaly,sph,1,Yolo,-0.0048
+anomaly,sph,1,Yuba,-0.0257
+anomaly_minus_mean,sph,1,Butte,-0.017
+anomaly_minus_mean,sph,1,Colusa,-0.0109
+anomaly_minus_mean,sph,1,Contra Costa,-0.0088
+anomaly_minus_mean,sph,1,Fresno,0.0466
+anomaly_minus_mean,sph,1,Glenn,-0.0473
+anomaly_minus_mean,sph,1,Kern,0.025
+anomaly_minus_mean,sph,1,Kings,0.0185
+anomaly_minus_mean,sph,1,Los Angeles,0.0508
+anomaly_minus_mean,sph,1,Madera,-0.0374
+anomaly_minus_mean,sph,1,Merced,-0.0125
+anomaly_minus_mean,sph,1,Orange,0.0679
+anomaly_minus_mean,sph,1,Placer,-0.0174
+anomaly_minus_mean,sph,1,Riverside,0.0382
+anomaly_minus_mean,sph,1,Sacramento,-0.0203
+anomaly_minus_mean,sph,1,San Bernardino,0.0618
+anomaly_minus_mean,sph,1,San Diego,0.0024
+anomaly_minus_mean,sph,1,San Joaquin,0.0049
+anomaly_minus_mean,sph,1,Santa Clara,0.0035
+anomaly_minus_mean,sph,1,Shasta,0.0043
+anomaly_minus_mean,sph,1,Solano,-0.0411
+anomaly_minus_mean,sph,1,Stanislaus,-0.0468
+anomaly_minus_mean,sph,1,Sutter,0.0394
+anomaly_minus_mean,sph,1,Tehama,-0.0646
+anomaly_minus_mean,sph,1,Tulare,0.0335
+anomaly_minus_mean,sph,1,Ventura,-0.0055
+anomaly_minus_mean,sph,1,Yolo,-0.0131
+anomaly_minus_mean,sph,1,Yuba,-0.012
+anomaly_no_wk52_53,sph,1,Butte,-0.0258
+anomaly_no_wk52_53,sph,1,Colusa,-0.0147
+anomaly_no_wk52_53,sph,1,Contra Costa,-0.0137
+anomaly_no_wk52_53,sph,1,Fresno,0.02
+anomaly_no_wk52_53,sph,1,Glenn,-0.0564
+anomaly_no_wk52_53,sph,1,Kern,0.0103
+anomaly_no_wk52_53,sph,1,Kings,0.0289
+anomaly_no_wk52_53,sph,1,Los Angeles,0.0623
+anomaly_no_wk52_53,sph,1,Madera,-0.0535
+anomaly_no_wk52_53,sph,1,Merced,0.0002
+anomaly_no_wk52_53,sph,1,Orange,0.0714
+anomaly_no_wk52_53,sph,1,Placer,-0.0339
+anomaly_no_wk52_53,sph,1,Riverside,0.0292
+anomaly_no_wk52_53,sph,1,Sacramento,-0.0324
+anomaly_no_wk52_53,sph,1,San Bernardino,0.0503
+anomaly_no_wk52_53,sph,1,San Diego,-0.0145
+anomaly_no_wk52_53,sph,1,San Joaquin,0.015
+anomaly_no_wk52_53,sph,1,Santa Clara,-0.0062
+anomaly_no_wk52_53,sph,1,Shasta,-0.0051
+anomaly_no_wk52_53,sph,1,Solano,-0.0509
+anomaly_no_wk52_53,sph,1,Stanislaus,-0.0358
+anomaly_no_wk52_53,sph,1,Sutter,0.0497
+anomaly_no_wk52_53,sph,1,Tehama,-0.1081
+anomaly_no_wk52_53,sph,1,Tulare,0.0125
+anomaly_no_wk52_53,sph,1,Ventura,-0.0179
+anomaly_no_wk52_53,sph,1,Yolo,-0.0117
+anomaly_no_wk52_53,sph,1,Yuba,-0.0171
+raw,sph,2,Butte,0.1693
+raw,sph,2,Colusa,0.068
+raw,sph,2,Contra Costa,0.0711
+raw,sph,2,Fresno,0.1828
+raw,sph,2,Glenn,0.1287
+raw,sph,2,Kern,0.2012
+raw,sph,2,Kings,0.0908
+raw,sph,2,Los Angeles,0.2297
+raw,sph,2,Madera,0.1029
+raw,sph,2,Merced,0.1324
+raw,sph,2,Orange,0.2714
+raw,sph,2,Placer,0.0841
+raw,sph,2,Riverside,0.2173
+raw,sph,2,Sacramento,0.0873
+raw,sph,2,San Bernardino,0.1803
+raw,sph,2,San Diego,0.1046
+raw,sph,2,San Joaquin,0.1562
+raw,sph,2,Santa Clara,0.0774
+raw,sph,2,Shasta,0.0414
+raw,sph,2,Solano,0.0473
+raw,sph,2,Stanislaus,0.225
+raw,sph,2,Sutter,0.1396
+raw,sph,2,Tehama,0.0481
+raw,sph,2,Tulare,0.1173
+raw,sph,2,Ventura,0.0701
+raw,sph,2,Yolo,0.1272
+raw,sph,2,Yuba,0.0399
+anomaly,sph,2,Butte,-0.0317
+anomaly,sph,2,Colusa,-0.0097
+anomaly,sph,2,Contra Costa,-0.0388
+anomaly,sph,2,Fresno,-0.0033
+anomaly,sph,2,Glenn,-0.0443
+anomaly,sph,2,Kern,-0.0141
+anomaly,sph,2,Kings,0.0129
+anomaly,sph,2,Los Angeles,0.042
+anomaly,sph,2,Madera,-0.0349
+anomaly,sph,2,Merced,0.0048
+anomaly,sph,2,Orange,0.0371
+anomaly,sph,2,Placer,0.0111
+anomaly,sph,2,Riverside,0.0475
+anomaly,sph,2,Sacramento,-0.0443
+anomaly,sph,2,San Bernardino,0.0328
+anomaly,sph,2,San Diego,-0.0551
+anomaly,sph,2,San Joaquin,-0.0293
+anomaly,sph,2,Santa Clara,-0.0394
+anomaly,sph,2,Shasta,-0.0592
+anomaly,sph,2,Solano,-0.035
+anomaly,sph,2,Stanislaus,-0.0532
+anomaly,sph,2,Sutter,0.0587
+anomaly,sph,2,Tehama,-0.0315
+anomaly,sph,2,Tulare,-0.0275
+anomaly,sph,2,Ventura,0.0043
+anomaly,sph,2,Yolo,0.0201
+anomaly,sph,2,Yuba,-0.0119
+anomaly_minus_mean,sph,2,Butte,-0.0273
+anomaly_minus_mean,sph,2,Colusa,-0.0039
+anomaly_minus_mean,sph,2,Contra Costa,-0.0382
+anomaly_minus_mean,sph,2,Fresno,-0.0033
+anomaly_minus_mean,sph,2,Glenn,-0.0337
+anomaly_minus_mean,sph,2,Kern,0.0068
+anomaly_minus_mean,sph,2,Kings,0.0099
+anomaly_minus_mean,sph,2,Los Angeles,0.0292
+anomaly_minus_mean,sph,2,Madera,-0.0127
+anomaly_minus_mean,sph,2,Merced,0.0073
+anomaly_minus_mean,sph,2,Orange,0.0525
+anomaly_minus_mean,sph,2,Placer,0.0021
+anomaly_minus_mean,sph,2,Riverside,0.0417
+anomaly_minus_mean,sph,2,Sacramento,-0.0266
+anomaly_minus_mean,sph,2,San Bernardino,0.0491
+anomaly_minus_mean,sph,2,San Diego,-0.0298
+anomaly_minus_mean,sph,2,San Joaquin,-0.0447
+anomaly_minus_mean,sph,2,Santa Clara,-0.038
+anomaly_minus_mean,sph,2,Shasta,-0.0474
+anomaly_minus_mean,sph,2,Solano,-0.0299
+anomaly_minus_mean,sph,2,Stanislaus,-0.0445
+anomaly_minus_mean,sph,2,Sutter,0.0352
+anomaly_minus_mean,sph,2,Tehama,-0.0205
+anomaly_minus_mean,sph,2,Tulare,-0.0083
+anomaly_minus_mean,sph,2,Ventura,-0.0006
+anomaly_minus_mean,sph,2,Yolo,-0.0041
+anomaly_minus_mean,sph,2,Yuba,-0.0151
+anomaly_no_wk52_53,sph,2,Butte,-0.0322
+anomaly_no_wk52_53,sph,2,Colusa,-0.0098
+anomaly_no_wk52_53,sph,2,Contra Costa,-0.0429
+anomaly_no_wk52_53,sph,2,Fresno,0.0011
+anomaly_no_wk52_53,sph,2,Glenn,-0.0423
+anomaly_no_wk52_53,sph,2,Kern,-0.0079
+anomaly_no_wk52_53,sph,2,Kings,0.0072
+anomaly_no_wk52_53,sph,2,Los Angeles,0.0484
+anomaly_no_wk52_53,sph,2,Madera,-0.0355
+anomaly_no_wk52_53,sph,2,Merced,-0.0005
+anomaly_no_wk52_53,sph,2,Orange,0.0499
+anomaly_no_wk52_53,sph,2,Placer,0.0112
+anomaly_no_wk52_53,sph,2,Riverside,0.0506
+anomaly_no_wk52_53,sph,2,Sacramento,-0.0388
+anomaly_no_wk52_53,sph,2,San Bernardino,0.0464
+anomaly_no_wk52_53,sph,2,San Diego,-0.0521
+anomaly_no_wk52_53,sph,2,San Joaquin,-0.03
+anomaly_no_wk52_53,sph,2,Santa Clara,-0.0322
+anomaly_no_wk52_53,sph,2,Shasta,-0.0602
+anomaly_no_wk52_53,sph,2,Solano,-0.0658
+anomaly_no_wk52_53,sph,2,Stanislaus,-0.0466
+anomaly_no_wk52_53,sph,2,Sutter,0.0489
+anomaly_no_wk52_53,sph,2,Tehama,-0.032
+anomaly_no_wk52_53,sph,2,Tulare,-0.0258
+anomaly_no_wk52_53,sph,2,Ventura,-0.0112
+anomaly_no_wk52_53,sph,2,Yolo,0.0099
+anomaly_no_wk52_53,sph,2,Yuba,-0.0251
+raw,sph,3,Butte,0.1961
+raw,sph,3,Colusa,0.0865
+raw,sph,3,Contra Costa,0.0997
+raw,sph,3,Fresno,0.2068
+raw,sph,3,Glenn,0.1599
+raw,sph,3,Kern,0.2346
+raw,sph,3,Kings,0.1002
+raw,sph,3,Los Angeles,0.3035
+raw,sph,3,Madera,0.1433
+raw,sph,3,Merced,0.108
+raw,sph,3,Orange,0.3324
+raw,sph,3,Placer,0.1098
+raw,sph,3,Riverside,0.2676
+raw,sph,3,Sacramento,0.1152
+raw,sph,3,San Bernardino,0.2164
+raw,sph,3,San Diego,0.1755
+raw,sph,3,San Joaquin,0.1948
+raw,sph,3,Santa Clara,0.1257
+raw,sph,3,Shasta,0.0658
+raw,sph,3,Solano,0.06
+raw,sph,3,Stanislaus,0.2559
+raw,sph,3,Sutter,0.1298
+raw,sph,3,Tehama,0.026
+raw,sph,3,Tulare,0.1408
+raw,sph,3,Ventura,0.1012
+raw,sph,3,Yolo,0.1597
+raw,sph,3,Yuba,0.05
+anomaly,sph,3,Butte,-0.0534
+anomaly,sph,3,Colusa,-0.0048
+anomaly,sph,3,Contra Costa,-0.0608
+anomaly,sph,3,Fresno,0.0014
+anomaly,sph,3,Glenn,-0.0365
+anomaly,sph,3,Kern,-0.0002
+anomaly,sph,3,Kings,0.0124
+anomaly,sph,3,Los Angeles,0.0712
+anomaly,sph,3,Madera,-0.0316
+anomaly,sph,3,Merced,-0.0598
+anomaly,sph,3,Orange,0.0851
+anomaly,sph,3,Placer,-0.0103
+anomaly,sph,3,Riverside,0.0401
+anomaly,sph,3,Sacramento,-0.0279
+anomaly,sph,3,San Bernardino,0.0507
+anomaly,sph,3,San Diego,0.0297
+anomaly,sph,3,San Joaquin,0.0075
+anomaly,sph,3,Santa Clara,0.0388
+anomaly,sph,3,Shasta,-0.0569
+anomaly,sph,3,Solano,-0.0197
+anomaly,sph,3,Stanislaus,-0.0249
+anomaly,sph,3,Sutter,0.0382
+anomaly,sph,3,Tehama,-0.0778
+anomaly,sph,3,Tulare,-0.053
+anomaly,sph,3,Ventura,0.0371
+anomaly,sph,3,Yolo,0.0062
+anomaly,sph,3,Yuba,-0.0235
+anomaly_minus_mean,sph,3,Butte,-0.0567
+anomaly_minus_mean,sph,3,Colusa,-0.0149
+anomaly_minus_mean,sph,3,Contra Costa,-0.0557
+anomaly_minus_mean,sph,3,Fresno,-0.0206
+anomaly_minus_mean,sph,3,Glenn,-0.0339
+anomaly_minus_mean,sph,3,Kern,0.0239
+anomaly_minus_mean,sph,3,Kings,0.0182
+anomaly_minus_mean,sph,3,Los Angeles,0.067
+anomaly_minus_mean,sph,3,Madera,-0.0138
+anomaly_minus_mean,sph,3,Merced,-0.0408
+anomaly_minus_mean,sph,3,Orange,0.0862
+anomaly_minus_mean,sph,3,Placer,0.0022
+anomaly_minus_mean,sph,3,Riverside,0.0509
+anomaly_minus_mean,sph,3,Sacramento,-0.0283
+anomaly_minus_mean,sph,3,San Bernardino,0.0713
+anomaly_minus_mean,sph,3,San Diego,0.0396
+anomaly_minus_mean,sph,3,San Joaquin,0.0003
+anomaly_minus_mean,sph,3,Santa Clara,0.0245
+anomaly_minus_mean,sph,3,Shasta,-0.041
+anomaly_minus_mean,sph,3,Solano,-0.0217
+anomaly_minus_mean,sph,3,Stanislaus,-0.032
+anomaly_minus_mean,sph,3,Sutter,0.0267
+anomaly_minus_mean,sph,3,Tehama,-0.0488
+anomaly_minus_mean,sph,3,Tulare,-0.0287
+anomaly_minus_mean,sph,3,Ventura,0.0197
+anomaly_minus_mean,sph,3,Yolo,-0.0007
+anomaly_minus_mean,sph,3,Yuba,-0.0127
+anomaly_no_wk52_53,sph,3,Butte,-0.0543
+anomaly_no_wk52_53,sph,3,Colusa,-0.0049
+anomaly_no_wk52_53,sph,3,Contra Costa,-0.0742
+anomaly_no_wk52_53,sph,3,Fresno,-0.0057
+anomaly_no_wk52_53,sph,3,Glenn,-0.0313
+anomaly_no_wk52_53,sph,3,Kern,0.0043
+anomaly_no_wk52_53,sph,3,Kings,0.0206
+anomaly_no_wk52_53,sph,3,Los Angeles,0.0716
+anomaly_no_wk52_53,sph,3,Madera,-0.0321
+anomaly_no_wk52_53,sph,3,Merced,-0.0573
+anomaly_no_wk52_53,sph,3,Orange,0.0863
+anomaly_no_wk52_53,sph,3,Placer,-0.0105
+anomaly_no_wk52_53,sph,3,Riverside,0.0585
+anomaly_no_wk52_53,sph,3,Sacramento,-0.0324
+anomaly_no_wk52_53,sph,3,San Bernardino,0.0642
+anomaly_no_wk52_53,sph,3,San Diego,0.0316
+anomaly_no_wk52_53,sph,3,San Joaquin,0.0116
+anomaly_no_wk52_53,sph,3,Santa Clara,0.0382
+anomaly_no_wk52_53,sph,3,Shasta,-0.0579
+anomaly_no_wk52_53,sph,3,Solano,-0.044
+anomaly_no_wk52_53,sph,3,Stanislaus,-0.0332
+anomaly_no_wk52_53,sph,3,Sutter,0.0277
+anomaly_no_wk52_53,sph,3,Tehama,-0.0791
+anomaly_no_wk52_53,sph,3,Tulare,-0.0565
+anomaly_no_wk52_53,sph,3,Ventura,0.0293
+anomaly_no_wk52_53,sph,3,Yolo,-0.0179
+anomaly_no_wk52_53,sph,3,Yuba,-0.0321
+raw,sph,4,Butte,0.2334
+raw,sph,4,Colusa,0.0956
+raw,sph,4,Contra Costa,0.1101
+raw,sph,4,Fresno,0.2178
+raw,sph,4,Glenn,0.1805
+raw,sph,4,Kern,0.2542
+raw,sph,4,Kings,0.0702
+raw,sph,4,Los Angeles,0.3473
+raw,sph,4,Madera,0.1959
+raw,sph,4,Merced,0.11
+raw,sph,4,Orange,0.3657
+raw,sph,4,Placer,0.1224
+raw,sph,4,Riverside,0.2891
+raw,sph,4,Sacramento,0.1111
+raw,sph,4,San Bernardino,0.245
+raw,sph,4,San Diego,0.1923
+raw,sph,4,San Joaquin,0.2226
+raw,sph,4,Santa Clara,0.1333
+raw,sph,4,Shasta,0.1107
+raw,sph,4,Solano,0.0724
+raw,sph,4,Stanislaus,0.2728
+raw,sph,4,Sutter,0.1229
+raw,sph,4,Tehama,0.0317
+raw,sph,4,Tulare,0.172
+raw,sph,4,Ventura,0.1308
+raw,sph,4,Yolo,0.1677
+raw,sph,4,Yuba,0.051
+anomaly,sph,4,Butte,-0.0525
+anomaly,sph,4,Colusa,-0.029
+anomaly,sph,4,Contra Costa,-0.0468
+anomaly,sph,4,Fresno,-0.0334
+anomaly,sph,4,Glenn,-0.023
+anomaly,sph,4,Kern,-0.0166
+anomaly,sph,4,Kings,-0.0534
+anomaly,sph,4,Los Angeles,0.0777
+anomaly,sph,4,Madera,0.0395
+anomaly,sph,4,Merced,-0.0591
+anomaly,sph,4,Orange,0.0796
+anomaly,sph,4,Placer,-0.0191
+anomaly,sph,4,Riverside,0.017
+anomaly,sph,4,Sacramento,-0.0457
+anomaly,sph,4,San Bernardino,0.0275
+anomaly,sph,4,San Diego,0.0143
+anomaly,sph,4,San Joaquin,0.003
+anomaly,sph,4,Santa Clara,0.04
+anomaly,sph,4,Shasta,-0.0314
+anomaly,sph,4,Solano,0.0111
+anomaly,sph,4,Stanislaus,-0.0262
+anomaly,sph,4,Sutter,0.0077
+anomaly,sph,4,Tehama,-0.0905
+anomaly,sph,4,Tulare,-0.0616
+anomaly,sph,4,Ventura,0.0493
+anomaly,sph,4,Yolo,-0.0103
+anomaly,sph,4,Yuba,-0.0306
+anomaly_minus_mean,sph,4,Butte,-0.067
+anomaly_minus_mean,sph,4,Colusa,-0.0324
+anomaly_minus_mean,sph,4,Contra Costa,-0.0444
+anomaly_minus_mean,sph,4,Fresno,-0.0274
+anomaly_minus_mean,sph,4,Glenn,-0.0284
+anomaly_minus_mean,sph,4,Kern,0.0061
+anomaly_minus_mean,sph,4,Kings,-0.0295
+anomaly_minus_mean,sph,4,Los Angeles,0.0728
+anomaly_minus_mean,sph,4,Madera,0.0404
+anomaly_minus_mean,sph,4,Merced,-0.049
+anomaly_minus_mean,sph,4,Orange,0.0727
+anomaly_minus_mean,sph,4,Placer,-0.0189
+anomaly_minus_mean,sph,4,Riverside,0.0288
+anomaly_minus_mean,sph,4,Sacramento,-0.0532
+anomaly_minus_mean,sph,4,San Bernardino,0.0472
+anomaly_minus_mean,sph,4,San Diego,0.0267
+anomaly_minus_mean,sph,4,San Joaquin,0.0026
+anomaly_minus_mean,sph,4,Santa Clara,0.0241
+anomaly_minus_mean,sph,4,Shasta,-0.0315
+anomaly_minus_mean,sph,4,Solano,-0.0131
+anomaly_minus_mean,sph,4,Stanislaus,-0.0385
+anomaly_minus_mean,sph,4,Sutter,0.0071
+anomaly_minus_mean,sph,4,Tehama,-0.0691
+anomaly_minus_mean,sph,4,Tulare,-0.0278
+anomaly_minus_mean,sph,4,Ventura,0.0327
+anomaly_minus_mean,sph,4,Yolo,-0.0073
+anomaly_minus_mean,sph,4,Yuba,-0.0272
+anomaly_no_wk52_53,sph,4,Butte,-0.0534
+anomaly_no_wk52_53,sph,4,Colusa,-0.0295
+anomaly_no_wk52_53,sph,4,Contra Costa,-0.0465
+anomaly_no_wk52_53,sph,4,Fresno,-0.0381
+anomaly_no_wk52_53,sph,4,Glenn,-0.0222
+anomaly_no_wk52_53,sph,4,Kern,-0.0032
+anomaly_no_wk52_53,sph,4,Kings,-0.0578
+anomaly_no_wk52_53,sph,4,Los Angeles,0.0793
+anomaly_no_wk52_53,sph,4,Madera,0.0402
+anomaly_no_wk52_53,sph,4,Merced,-0.0526
+anomaly_no_wk52_53,sph,4,Orange,0.0876
+anomaly_no_wk52_53,sph,4,Placer,-0.0194
+anomaly_no_wk52_53,sph,4,Riverside,0.0385
+anomaly_no_wk52_53,sph,4,Sacramento,-0.0538
+anomaly_no_wk52_53,sph,4,San Bernardino,0.0379
+anomaly_no_wk52_53,sph,4,San Diego,0.0169
+anomaly_no_wk52_53,sph,4,San Joaquin,0.0128
+anomaly_no_wk52_53,sph,4,Santa Clara,0.0246
+anomaly_no_wk52_53,sph,4,Shasta,-0.0319
+anomaly_no_wk52_53,sph,4,Solano,0.0063
+anomaly_no_wk52_53,sph,4,Stanislaus,-0.0212
+anomaly_no_wk52_53,sph,4,Sutter,0.0043
+anomaly_no_wk52_53,sph,4,Tehama,-0.0921
+anomaly_no_wk52_53,sph,4,Tulare,-0.0682
+anomaly_no_wk52_53,sph,4,Ventura,0.0542
+anomaly_no_wk52_53,sph,4,Yolo,-0.025
+anomaly_no_wk52_53,sph,4,Yuba,-0.0304
+raw,sph,5,Butte,0.2779
+raw,sph,5,Colusa,0.1087
+raw,sph,5,Contra Costa,0.1588
+raw,sph,5,Fresno,0.2666
+raw,sph,5,Glenn,0.1934
+raw,sph,5,Kern,0.2957
+raw,sph,5,Kings,0.0892
+raw,sph,5,Los Angeles,0.4001
+raw,sph,5,Madera,0.1862
+raw,sph,5,Merced,0.1446
+raw,sph,5,Orange,0.3981
+raw,sph,5,Placer,0.1666
+raw,sph,5,Riverside,0.3308
+raw,sph,5,Sacramento,0.1476
+raw,sph,5,San Bernardino,0.2665
+raw,sph,5,San Diego,0.2166
+raw,sph,5,San Joaquin,0.2423
+raw,sph,5,Santa Clara,0.1245
+raw,sph,5,Shasta,0.1032
+raw,sph,5,Solano,0.0833
+raw,sph,5,Stanislaus,0.2978
+raw,sph,5,Sutter,0.1318
+raw,sph,5,Tehama,0.0664
+raw,sph,5,Tulare,0.2061
+raw,sph,5,Ventura,0.1305
+raw,sph,5,Yolo,0.1827
+raw,sph,5,Yuba,0.0609
+anomaly,sph,5,Butte,-0.0129
+anomaly,sph,5,Colusa,0.0024
+anomaly,sph,5,Contra Costa,-0.0416
+anomaly,sph,5,Fresno,-0.0225
+anomaly,sph,5,Glenn,-0.0286
+anomaly,sph,5,Kern,-0.0016
+anomaly,sph,5,Kings,-0.0258
+anomaly,sph,5,Los Angeles,0.0644
+anomaly,sph,5,Madera,-0.0069
+anomaly,sph,5,Merced,-0.0549
+anomaly,sph,5,Orange,0.0947
+anomaly,sph,5,Placer,-0.0266
+anomaly,sph,5,Riverside,0.0623
+anomaly,sph,5,Sacramento,-0.0354
+anomaly,sph,5,San Bernardino,0.0239
+anomaly,sph,5,San Diego,0.0178
+anomaly,sph,5,San Joaquin,-0.0182
+anomaly,sph,5,Santa Clara,-0.0223
+anomaly,sph,5,Shasta,-0.0564
+anomaly,sph,5,Solano,0.0017
+anomaly,sph,5,Stanislaus,-0.0191
+anomaly,sph,5,Sutter,-0.0022
+anomaly,sph,5,Tehama,-0.0564
+anomaly,sph,5,Tulare,-0.0342
+anomaly,sph,5,Ventura,0.0228
+anomaly,sph,5,Yolo,-0.0153
+anomaly,sph,5,Yuba,-0.0425
+anomaly_minus_mean,sph,5,Butte,-0.0257
+anomaly_minus_mean,sph,5,Colusa,0.0127
+anomaly_minus_mean,sph,5,Contra Costa,-0.0271
+anomaly_minus_mean,sph,5,Fresno,-0.0046
+anomaly_minus_mean,sph,5,Glenn,-0.0224
+anomaly_minus_mean,sph,5,Kern,0.03
+anomaly_minus_mean,sph,5,Kings,-0.0169
+anomaly_minus_mean,sph,5,Los Angeles,0.0579
+anomaly_minus_mean,sph,5,Madera,0.0121
+anomaly_minus_mean,sph,5,Merced,-0.0382
+anomaly_minus_mean,sph,5,Orange,0.086
+anomaly_minus_mean,sph,5,Placer,-0.0077
+anomaly_minus_mean,sph,5,Riverside,0.0899
+anomaly_minus_mean,sph,5,Sacramento,-0.0464
+anomaly_minus_mean,sph,5,San Bernardino,0.04
+anomaly_minus_mean,sph,5,San Diego,0.0276
+anomaly_minus_mean,sph,5,San Joaquin,-0.0084
+anomaly_minus_mean,sph,5,Santa Clara,-0.0154
+anomaly_minus_mean,sph,5,Shasta,-0.0501
+anomaly_minus_mean,sph,5,Solano,-0.0086
+anomaly_minus_mean,sph,5,Stanislaus,-0.0239
+anomaly_minus_mean,sph,5,Sutter,-0.0052
+anomaly_minus_mean,sph,5,Tehama,-0.0334
+anomaly_minus_mean,sph,5,Tulare,0.0019
+anomaly_minus_mean,sph,5,Ventura,0.0215
+anomaly_minus_mean,sph,5,Yolo,-0.0123
+anomaly_minus_mean,sph,5,Yuba,-0.0367
+anomaly_no_wk52_53,sph,5,Butte,-0.0132
+anomaly_no_wk52_53,sph,5,Colusa,0.0025
+anomaly_no_wk52_53,sph,5,Contra Costa,-0.0289
+anomaly_no_wk52_53,sph,5,Fresno,-0.0064
+anomaly_no_wk52_53,sph,5,Glenn,-0.033
+anomaly_no_wk52_53,sph,5,Kern,0.0106
+anomaly_no_wk52_53,sph,5,Kings,-0.0349
+anomaly_no_wk52_53,sph,5,Los Angeles,0.0711
+anomaly_no_wk52_53,sph,5,Madera,-0.0071
+anomaly_no_wk52_53,sph,5,Merced,-0.0502
+anomaly_no_wk52_53,sph,5,Orange,0.0988
+anomaly_no_wk52_53,sph,5,Placer,-0.027
+anomaly_no_wk52_53,sph,5,Riverside,0.0688
+anomaly_no_wk52_53,sph,5,Sacramento,-0.0292
+anomaly_no_wk52_53,sph,5,San Bernardino,0.0341
+anomaly_no_wk52_53,sph,5,San Diego,0.0263
+anomaly_no_wk52_53,sph,5,San Joaquin,0.0039
+anomaly_no_wk52_53,sph,5,Santa Clara,-0.0061
+anomaly_no_wk52_53,sph,5,Shasta,-0.0573
+anomaly_no_wk52_53,sph,5,Solano,-0.0076
+anomaly_no_wk52_53,sph,5,Stanislaus,-0.0108
+anomaly_no_wk52_53,sph,5,Sutter,0.0003
+anomaly_no_wk52_53,sph,5,Tehama,-0.0574
+anomaly_no_wk52_53,sph,5,Tulare,-0.0189
+anomaly_no_wk52_53,sph,5,Ventura,0.0202
+anomaly_no_wk52_53,sph,5,Yolo,-0.0103
+anomaly_no_wk52_53,sph,5,Yuba,-0.0544
+raw,sph,6,Butte,0.2955
+raw,sph,6,Colusa,0.0933
+raw,sph,6,Contra Costa,0.1727
+raw,sph,6,Fresno,0.2788
+raw,sph,6,Glenn,0.1842
+raw,sph,6,Kern,0.2858
+raw,sph,6,Kings,0.1161
+raw,sph,6,Los Angeles,0.4577
+raw,sph,6,Madera,0.1872
+raw,sph,6,Merced,0.156
+raw,sph,6,Orange,0.4189
+raw,sph,6,Placer,0.1562
+raw,sph,6,Riverside,0.3652
+raw,sph,6,Sacramento,0.1972
+raw,sph,6,San Bernardino,0.2968
+raw,sph,6,San Diego,0.2203
+raw,sph,6,San Joaquin,0.2962
+raw,sph,6,Santa Clara,0.1794
+raw,sph,6,Shasta,0.1255
+raw,sph,6,Solano,0.1252
+raw,sph,6,Stanislaus,0.3233
+raw,sph,6,Sutter,0.1594
+raw,sph,6,Tehama,0.0924
+raw,sph,6,Tulare,0.1977
+raw,sph,6,Ventura,0.1232
+raw,sph,6,Yolo,0.2034
+raw,sph,6,Yuba,0.1082
+anomaly,sph,6,Butte,-0.0372
+anomaly,sph,6,Colusa,-0.017
+anomaly,sph,6,Contra Costa,-0.0372
+anomaly,sph,6,Fresno,-0.0179
+anomaly,sph,6,Glenn,-0.0472
+anomaly,sph,6,Kern,-0.0347
+anomaly,sph,6,Kings,-0.0447
+anomaly,sph,6,Los Angeles,0.0576
+anomaly,sph,6,Madera,-0.0098
+anomaly,sph,6,Merced,-0.0323
+anomaly,sph,6,Orange,0.0781
+anomaly,sph,6,Placer,-0.0606
+anomaly,sph,6,Riverside,0.052
+anomaly,sph,6,Sacramento,-0.0344
+anomaly,sph,6,San Bernardino,0.049
+anomaly,sph,6,San Diego,-0.0233
+anomaly,sph,6,San Joaquin,0.058
+anomaly,sph,6,Santa Clara,0.0536
+anomaly,sph,6,Shasta,-0.0401
+anomaly,sph,6,Solano,0.0133
+anomaly,sph,6,Stanislaus,0.0193
+anomaly,sph,6,Sutter,-0.0058
+anomaly,sph,6,Tehama,-0.0439
+anomaly,sph,6,Tulare,-0.0774
+anomaly,sph,6,Ventura,0.0238
+anomaly,sph,6,Yolo,0.0024
+anomaly,sph,6,Yuba,-0.0175
+anomaly_minus_mean,sph,6,Butte,-0.0324
+anomaly_minus_mean,sph,6,Colusa,-0.019
+anomaly_minus_mean,sph,6,Contra Costa,-0.0331
+anomaly_minus_mean,sph,6,Fresno,-0.0167
+anomaly_minus_mean,sph,6,Glenn,-0.0528
+anomaly_minus_mean,sph,6,Kern,-0.0146
+anomaly_minus_mean,sph,6,Kings,-0.0333
+anomaly_minus_mean,sph,6,Los Angeles,0.0511
+anomaly_minus_mean,sph,6,Madera,0.028
+anomaly_minus_mean,sph,6,Merced,-0.0279
+anomaly_minus_mean,sph,6,Orange,0.0815
+anomaly_minus_mean,sph,6,Placer,-0.0472
+anomaly_minus_mean,sph,6,Riverside,0.0669
+anomaly_minus_mean,sph,6,Sacramento,-0.0245
+anomaly_minus_mean,sph,6,San Bernardino,0.0654
+anomaly_minus_mean,sph,6,San Diego,-0.0073
+anomaly_minus_mean,sph,6,San Joaquin,0.0543
+anomaly_minus_mean,sph,6,Santa Clara,0.0276
+anomaly_minus_mean,sph,6,Shasta,-0.031
+anomaly_minus_mean,sph,6,Solano,-0.0051
+anomaly_minus_mean,sph,6,Stanislaus,0.0051
+anomaly_minus_mean,sph,6,Sutter,-0.0102
+anomaly_minus_mean,sph,6,Tehama,-0.0312
+anomaly_minus_mean,sph,6,Tulare,-0.0397
+anomaly_minus_mean,sph,6,Ventura,0.0204
+anomaly_minus_mean,sph,6,Yolo,-0.0052
+anomaly_minus_mean,sph,6,Yuba,-0.023
+anomaly_no_wk52_53,sph,6,Butte,-0.0378
+anomaly_no_wk52_53,sph,6,Colusa,-0.0173
+anomaly_no_wk52_53,sph,6,Contra Costa,-0.0434
+anomaly_no_wk52_53,sph,6,Fresno,-0.0181
+anomaly_no_wk52_53,sph,6,Glenn,-0.0482
+anomaly_no_wk52_53,sph,6,Kern,-0.0293
+anomaly_no_wk52_53,sph,6,Kings,-0.0532
+anomaly_no_wk52_53,sph,6,Los Angeles,0.0726
+anomaly_no_wk52_53,sph,6,Madera,-0.0099
+anomaly_no_wk52_53,sph,6,Merced,-0.0259
+anomaly_no_wk52_53,sph,6,Orange,0.0947
+anomaly_no_wk52_53,sph,6,Placer,-0.0616
+anomaly_no_wk52_53,sph,6,Riverside,0.0642
+anomaly_no_wk52_53,sph,6,Sacramento,-0.0319
+anomaly_no_wk52_53,sph,6,San Bernardino,0.0651
+anomaly_no_wk52_53,sph,6,San Diego,-0.0015
+anomaly_no_wk52_53,sph,6,San Joaquin,0.0608
+anomaly_no_wk52_53,sph,6,Santa Clara,0.049
+anomaly_no_wk52_53,sph,6,Shasta,-0.0408
+anomaly_no_wk52_53,sph,6,Solano,-0.0015
+anomaly_no_wk52_53,sph,6,Stanislaus,0.0212
+anomaly_no_wk52_53,sph,6,Sutter,-0.0116
+anomaly_no_wk52_53,sph,6,Tehama,-0.0446
+anomaly_no_wk52_53,sph,6,Tulare,-0.0835
+anomaly_no_wk52_53,sph,6,Ventura,0.0304
+anomaly_no_wk52_53,sph,6,Yolo,-0.0079
+anomaly_no_wk52_53,sph,6,Yuba,-0.0246
+raw,sph,7,Butte,0.2843
+raw,sph,7,Colusa,0.1201
+raw,sph,7,Contra Costa,0.204
+raw,sph,7,Fresno,0.2885
+raw,sph,7,Glenn,0.2212
+raw,sph,7,Kern,0.3153
+raw,sph,7,Kings,0.1379
+raw,sph,7,Los Angeles,0.509
+raw,sph,7,Madera,0.2057
+raw,sph,7,Merced,0.1942
+raw,sph,7,Orange,0.4415
+raw,sph,7,Placer,0.208
+raw,sph,7,Riverside,0.3865
+raw,sph,7,Sacramento,0.1642
+raw,sph,7,San Bernardino,0.315
+raw,sph,7,San Diego,0.2382
+raw,sph,7,San Joaquin,0.2945
+raw,sph,7,Santa Clara,0.1329
+raw,sph,7,Shasta,0.1322
+raw,sph,7,Solano,0.117
+raw,sph,7,Stanislaus,0.3079
+raw,sph,7,Sutter,0.1535
+raw,sph,7,Tehama,0.0987
+raw,sph,7,Tulare,0.273
+raw,sph,7,Ventura,0.1357
+raw,sph,7,Yolo,0.2541
+raw,sph,7,Yuba,0.1139
+anomaly,sph,7,Butte,-0.0703
+anomaly,sph,7,Colusa,-0.0036
+anomaly,sph,7,Contra Costa,0.0005
+anomaly,sph,7,Fresno,-0.0246
+anomaly,sph,7,Glenn,-0.0148
+anomaly,sph,7,Kern,-0.002
+anomaly,sph,7,Kings,-0.0052
+anomaly,sph,7,Los Angeles,0.1244
+anomaly,sph,7,Madera,-0.0037
+anomaly,sph,7,Merced,-0.001
+anomaly,sph,7,Orange,0.1037
+anomaly,sph,7,Placer,-0.0055
+anomaly,sph,7,Riverside,0.0569
+anomaly,sph,7,Sacramento,-0.0581
+anomaly,sph,7,San Bernardino,0.0587
+anomaly,sph,7,San Diego,0.0083
+anomaly,sph,7,San Joaquin,0.0578
+anomaly,sph,7,Santa Clara,0.002
+anomaly,sph,7,Shasta,-0.0632
+anomaly,sph,7,Solano,0.0157
+anomaly,sph,7,Stanislaus,-0.009
+anomaly,sph,7,Sutter,0.0022
+anomaly,sph,7,Tehama,-0.0469
+anomaly,sph,7,Tulare,0.0066
+anomaly,sph,7,Ventura,0.0062
+anomaly,sph,7,Yolo,0.0491
+anomaly,sph,7,Yuba,-0.008
+anomaly_minus_mean,sph,7,Butte,-0.0631
+anomaly_minus_mean,sph,7,Colusa,-0.0162
+anomaly_minus_mean,sph,7,Contra Costa,-0.0045
+anomaly_minus_mean,sph,7,Fresno,-0.014
+anomaly_minus_mean,sph,7,Glenn,-0.025
+anomaly_minus_mean,sph,7,Kern,-0.0065
+anomaly_minus_mean,sph,7,Kings,-0.0008
+anomaly_minus_mean,sph,7,Los Angeles,0.109
+anomaly_minus_mean,sph,7,Madera,0.012
+anomaly_minus_mean,sph,7,Merced,0.0013
+anomaly_minus_mean,sph,7,Orange,0.1013
+anomaly_minus_mean,sph,7,Placer,-0.0011
+anomaly_minus_mean,sph,7,Riverside,0.0775
+anomaly_minus_mean,sph,7,Sacramento,-0.0558
+anomaly_minus_mean,sph,7,San Bernardino,0.0659
+anomaly_minus_mean,sph,7,San Diego,0.012
+anomaly_minus_mean,sph,7,San Joaquin,0.0367
+anomaly_minus_mean,sph,7,Santa Clara,-0.0074
+anomaly_minus_mean,sph,7,Shasta,-0.0593
+anomaly_minus_mean,sph,7,Solano,0.0027
+anomaly_minus_mean,sph,7,Stanislaus,-0.0332
+anomaly_minus_mean,sph,7,Sutter,-0.0094
+anomaly_minus_mean,sph,7,Tehama,-0.0319
+anomaly_minus_mean,sph,7,Tulare,0.0229
+anomaly_minus_mean,sph,7,Ventura,0.0019
+anomaly_minus_mean,sph,7,Yolo,0.0348
+anomaly_minus_mean,sph,7,Yuba,-0.0193
+anomaly_no_wk52_53,sph,7,Butte,-0.0715
+anomaly_no_wk52_53,sph,7,Colusa,-0.0037
+anomaly_no_wk52_53,sph,7,Contra Costa,0.0173
+anomaly_no_wk52_53,sph,7,Fresno,-0.0337
+anomaly_no_wk52_53,sph,7,Glenn,-0.0217
+anomaly_no_wk52_53,sph,7,Kern,0.0054
+anomaly_no_wk52_53,sph,7,Kings,-0.0074
+anomaly_no_wk52_53,sph,7,Los Angeles,0.1409
+anomaly_no_wk52_53,sph,7,Madera,-0.0038
+anomaly_no_wk52_53,sph,7,Merced,0.0044
+anomaly_no_wk52_53,sph,7,Orange,0.1184
+anomaly_no_wk52_53,sph,7,Placer,-0.0056
+anomaly_no_wk52_53,sph,7,Riverside,0.0774
+anomaly_no_wk52_53,sph,7,Sacramento,-0.0651
+anomaly_no_wk52_53,sph,7,San Bernardino,0.0615
+anomaly_no_wk52_53,sph,7,San Diego,0.007
+anomaly_no_wk52_53,sph,7,San Joaquin,0.0658
+anomaly_no_wk52_53,sph,7,Santa Clara,0.0025
+anomaly_no_wk52_53,sph,7,Shasta,-0.0643
+anomaly_no_wk52_53,sph,7,Solano,0.0007
+anomaly_no_wk52_53,sph,7,Stanislaus,-0.0054
+anomaly_no_wk52_53,sph,7,Sutter,0.0038
+anomaly_no_wk52_53,sph,7,Tehama,-0.0477
+anomaly_no_wk52_53,sph,7,Tulare,0.0101
+anomaly_no_wk52_53,sph,7,Ventura,0.0058
+anomaly_no_wk52_53,sph,7,Yolo,0.041
+anomaly_no_wk52_53,sph,7,Yuba,-0.0122
+raw,sph,8,Butte,0.2923
+raw,sph,8,Colusa,0.1303
+raw,sph,8,Contra Costa,0.2281
+raw,sph,8,Fresno,0.305
+raw,sph,8,Glenn,0.2127
+raw,sph,8,Kern,0.3206
+raw,sph,8,Kings,0.1125
+raw,sph,8,Los Angeles,0.5246
+raw,sph,8,Madera,0.2209
+raw,sph,8,Merced,0.1936
+raw,sph,8,Orange,0.4583
+raw,sph,8,Placer,0.2157
+raw,sph,8,Riverside,0.4019
+raw,sph,8,Sacramento,0.1792
+raw,sph,8,San Bernardino,0.3202
+raw,sph,8,San Diego,0.2564
+raw,sph,8,San Joaquin,0.2545
+raw,sph,8,Santa Clara,0.1255
+raw,sph,8,Shasta,0.1758
+raw,sph,8,Solano,0.1186
+raw,sph,8,Stanislaus,0.2851
+raw,sph,8,Sutter,0.141
+raw,sph,8,Tehama,0.1143
+raw,sph,8,Tulare,0.2826
+raw,sph,8,Ventura,0.1471
+raw,sph,8,Yolo,0.2498
+raw,sph,8,Yuba,0.1097
+anomaly,sph,8,Butte,-0.0317
+anomaly,sph,8,Colusa,-0.0049
+anomaly,sph,8,Contra Costa,0.0163
+anomaly,sph,8,Fresno,-0.0256
+anomaly,sph,8,Glenn,-0.0322
+anomaly,sph,8,Kern,-0.0348
+anomaly,sph,8,Kings,-0.0566
+anomaly,sph,8,Los Angeles,0.0794
+anomaly,sph,8,Madera,0.0003
+anomaly,sph,8,Merced,0.0245
+anomaly,sph,8,Orange,0.1051
+anomaly,sph,8,Placer,-0.0009
+anomaly,sph,8,Riverside,0.0414
+anomaly,sph,8,Sacramento,-0.0688
+anomaly,sph,8,San Bernardino,0.0393
+anomaly,sph,8,San Diego,0.0382
+anomaly,sph,8,San Joaquin,0.0075
+anomaly,sph,8,Santa Clara,-0.0328
+anomaly,sph,8,Shasta,-0.0152
+anomaly,sph,8,Solano,0.0092
+anomaly,sph,8,Stanislaus,-0.0521
+anomaly,sph,8,Sutter,-0.0056
+anomaly,sph,8,Tehama,-0.0415
+anomaly,sph,8,Tulare,-0.0001
+anomaly,sph,8,Ventura,0.0132
+anomaly,sph,8,Yolo,0.0448
+anomaly,sph,8,Yuba,-0.0244
+anomaly_minus_mean,sph,8,Butte,-0.044
+anomaly_minus_mean,sph,8,Colusa,-0.0021
+anomaly_minus_mean,sph,8,Contra Costa,-0.0068
+anomaly_minus_mean,sph,8,Fresno,-0.0141
+anomaly_minus_mean,sph,8,Glenn,-0.039
+anomaly_minus_mean,sph,8,Kern,-0.0283
+anomaly_minus_mean,sph,8,Kings,-0.0395
+anomaly_minus_mean,sph,8,Los Angeles,0.0677
+anomaly_minus_mean,sph,8,Madera,0.0156
+anomaly_minus_mean,sph,8,Merced,-0.0004
+anomaly_minus_mean,sph,8,Orange,0.1098
+anomaly_minus_mean,sph,8,Placer,-0.0006
+anomaly_minus_mean,sph,8,Riverside,0.0305
+anomaly_minus_mean,sph,8,Sacramento,-0.0543
+anomaly_minus_mean,sph,8,San Bernardino,0.0596
+anomaly_minus_mean,sph,8,San Diego,0.0343
+anomaly_minus_mean,sph,8,San Joaquin,-0.0017
+anomaly_minus_mean,sph,8,Santa Clara,-0.0329
+anomaly_minus_mean,sph,8,Shasta,-0.0134
+anomaly_minus_mean,sph,8,Solano,0.0002
+anomaly_minus_mean,sph,8,Stanislaus,-0.0643
+anomaly_minus_mean,sph,8,Sutter,-0.0079
+anomaly_minus_mean,sph,8,Tehama,-0.0283
+anomaly_minus_mean,sph,8,Tulare,0.0224
+anomaly_minus_mean,sph,8,Ventura,0.0099
+anomaly_minus_mean,sph,8,Yolo,0.0269
+anomaly_minus_mean,sph,8,Yuba,-0.0261
+anomaly_no_wk52_53,sph,8,Butte,-0.0323
+anomaly_no_wk52_53,sph,8,Colusa,-0.0049
+anomaly_no_wk52_53,sph,8,Contra Costa,0.0322
+anomaly_no_wk52_53,sph,8,Fresno,-0.029
+anomaly_no_wk52_53,sph,8,Glenn,-0.0377
+anomaly_no_wk52_53,sph,8,Kern,-0.0203
+anomaly_no_wk52_53,sph,8,Kings,-0.0556
+anomaly_no_wk52_53,sph,8,Los Angeles,0.089
+anomaly_no_wk52_53,sph,8,Madera,0.0003
+anomaly_no_wk52_53,sph,8,Merced,0.0168
+anomaly_no_wk52_53,sph,8,Orange,0.1065
+anomaly_no_wk52_53,sph,8,Placer,-0.0009
+anomaly_no_wk52_53,sph,8,Riverside,0.0254
+anomaly_no_wk52_53,sph,8,Sacramento,-0.0669
+anomaly_no_wk52_53,sph,8,San Bernardino,0.0505
+anomaly_no_wk52_53,sph,8,San Diego,0.0361
+anomaly_no_wk52_53,sph,8,San Joaquin,0.0056
+anomaly_no_wk52_53,sph,8,Santa Clara,-0.0398
+anomaly_no_wk52_53,sph,8,Shasta,-0.0155
+anomaly_no_wk52_53,sph,8,Solano,-0.0011
+anomaly_no_wk52_53,sph,8,Stanislaus,-0.0454
+anomaly_no_wk52_53,sph,8,Sutter,-0.0063
+anomaly_no_wk52_53,sph,8,Tehama,-0.0423
+anomaly_no_wk52_53,sph,8,Tulare,0.0136
+anomaly_no_wk52_53,sph,8,Ventura,0.004
+anomaly_no_wk52_53,sph,8,Yolo,0.0413
+anomaly_no_wk52_53,sph,8,Yuba,-0.0197
+raw,sph,9,Butte,0.325
+raw,sph,9,Colusa,0.098
+raw,sph,9,Contra Costa,0.2318
+raw,sph,9,Fresno,0.3081
+raw,sph,9,Glenn,0.1916
+raw,sph,9,Kern,0.3365
+raw,sph,9,Kings,0.1122
+raw,sph,9,Los Angeles,0.5484
+raw,sph,9,Madera,0.2249
+raw,sph,9,Merced,0.1672
+raw,sph,9,Orange,0.4667
+raw,sph,9,Placer,0.2152
+raw,sph,9,Riverside,0.3949
+raw,sph,9,Sacramento,0.2027
+raw,sph,9,San Bernardino,0.3419
+raw,sph,9,San Diego,0.2559
+raw,sph,9,San Joaquin,0.2424
+raw,sph,9,Santa Clara,0.1695
+raw,sph,9,Shasta,0.178
+raw,sph,9,Solano,0.1373
+raw,sph,9,Stanislaus,0.2543
+raw,sph,9,Sutter,0.1497
+raw,sph,9,Tehama,0.1455
+raw,sph,9,Tulare,0.2578
+raw,sph,9,Ventura,0.1467
+raw,sph,9,Yolo,0.2335
+raw,sph,9,Yuba,0.1088
+anomaly,sph,9,Butte,0.008
+anomaly,sph,9,Colusa,-0.0329
+anomaly,sph,9,Contra Costa,0.041
+anomaly,sph,9,Fresno,-0.0092
+anomaly,sph,9,Glenn,-0.0329
+anomaly,sph,9,Kern,0.0073
+anomaly,sph,9,Kings,-0.0635
+anomaly,sph,9,Los Angeles,0.0613
+anomaly,sph,9,Madera,0.0103
+anomaly,sph,9,Merced,-0.0092
+anomaly,sph,9,Orange,0.1168
+anomaly,sph,9,Placer,-0.0272
+anomaly,sph,9,Riverside,0.0117
+anomaly,sph,9,Sacramento,-0.0245
+anomaly,sph,9,San Bernardino,0.0756
+anomaly,sph,9,San Diego,0.0182
+anomaly,sph,9,San Joaquin,0.0019
+anomaly,sph,9,Santa Clara,0.0327
+anomaly,sph,9,Shasta,0.0122
+anomaly,sph,9,Solano,0.0267
+anomaly,sph,9,Stanislaus,-0.0737
+anomaly,sph,9,Sutter,-0.0095
+anomaly,sph,9,Tehama,-0.0008
+anomaly,sph,9,Tulare,-0.0246
+anomaly,sph,9,Ventura,0.0121
+anomaly,sph,9,Yolo,0.0218
+anomaly,sph,9,Yuba,-0.0221
+anomaly_minus_mean,sph,9,Butte,-0.0055
+anomaly_minus_mean,sph,9,Colusa,-0.0179
+anomaly_minus_mean,sph,9,Contra Costa,0.0228
+anomaly_minus_mean,sph,9,Fresno,-0.0029
+anomaly_minus_mean,sph,9,Glenn,-0.0345
+anomaly_minus_mean,sph,9,Kern,0.0126
+anomaly_minus_mean,sph,9,Kings,-0.05
+anomaly_minus_mean,sph,9,Los Angeles,0.0399
+anomaly_minus_mean,sph,9,Madera,0.0177
+anomaly_minus_mean,sph,9,Merced,-0.0065
+anomaly_minus_mean,sph,9,Orange,0.1018
+anomaly_minus_mean,sph,9,Placer,-0.0184
+anomaly_minus_mean,sph,9,Riverside,0.0028
+anomaly_minus_mean,sph,9,Sacramento,-0.0107
+anomaly_minus_mean,sph,9,San Bernardino,0.0855
+anomaly_minus_mean,sph,9,San Diego,0.0277
+anomaly_minus_mean,sph,9,San Joaquin,-0.0053
+anomaly_minus_mean,sph,9,Santa Clara,0.0088
+anomaly_minus_mean,sph,9,Shasta,-0.0012
+anomaly_minus_mean,sph,9,Solano,0.0191
+anomaly_minus_mean,sph,9,Stanislaus,-0.0849
+anomaly_minus_mean,sph,9,Sutter,-0.0061
+anomaly_minus_mean,sph,9,Tehama,-0.0046
+anomaly_minus_mean,sph,9,Tulare,-0.0056
+anomaly_minus_mean,sph,9,Ventura,-0.0047
+anomaly_minus_mean,sph,9,Yolo,0.0164
+anomaly_minus_mean,sph,9,Yuba,-0.0153
+anomaly_no_wk52_53,sph,9,Butte,0.0081
+anomaly_no_wk52_53,sph,9,Colusa,-0.0335
+anomaly_no_wk52_53,sph,9,Contra Costa,0.0479
+anomaly_no_wk52_53,sph,9,Fresno,-0.0215
+anomaly_no_wk52_53,sph,9,Glenn,-0.0384
+anomaly_no_wk52_53,sph,9,Kern,0.0097
+anomaly_no_wk52_53,sph,9,Kings,-0.0874
+anomaly_no_wk52_53,sph,9,Los Angeles,0.0532
+anomaly_no_wk52_53,sph,9,Madera,0.0105
+anomaly_no_wk52_53,sph,9,Merced,-0.003
+anomaly_no_wk52_53,sph,9,Orange,0.1257
+anomaly_no_wk52_53,sph,9,Placer,-0.0276
+anomaly_no_wk52_53,sph,9,Riverside,0.0027
+anomaly_no_wk52_53,sph,9,Sacramento,-0.0279
+anomaly_no_wk52_53,sph,9,San Bernardino,0.09
+anomaly_no_wk52_53,sph,9,San Diego,0.022
+anomaly_no_wk52_53,sph,9,San Joaquin,0.0005
+anomaly_no_wk52_53,sph,9,Santa Clara,0.0256
+anomaly_no_wk52_53,sph,9,Shasta,0.0124
+anomaly_no_wk52_53,sph,9,Solano,-0.0008
+anomaly_no_wk52_53,sph,9,Stanislaus,-0.0803
+anomaly_no_wk52_53,sph,9,Sutter,-0.0176
+anomaly_no_wk52_53,sph,9,Tehama,-0.0008
+anomaly_no_wk52_53,sph,9,Tulare,-0.0242
+anomaly_no_wk52_53,sph,9,Ventura,-0.0047
+anomaly_no_wk52_53,sph,9,Yolo,-0.002
+anomaly_no_wk52_53,sph,9,Yuba,-0.0444
+raw,sph,10,Butte,0.3116
+raw,sph,10,Colusa,0.1166
+raw,sph,10,Contra Costa,0.2259
+raw,sph,10,Fresno,0.3072
+raw,sph,10,Glenn,0.1831
+raw,sph,10,Kern,0.3587
+raw,sph,10,Kings,0.1093
+raw,sph,10,Los Angeles,0.5692
+raw,sph,10,Madera,0.2
+raw,sph,10,Merced,0.1576
+raw,sph,10,Orange,0.4484
+raw,sph,10,Placer,0.2187
+raw,sph,10,Riverside,0.3868
+raw,sph,10,Sacramento,0.1886
+raw,sph,10,San Bernardino,0.3404
+raw,sph,10,San Diego,0.2664
+raw,sph,10,San Joaquin,0.2798
+raw,sph,10,Santa Clara,0.1618
+raw,sph,10,Shasta,0.151
+raw,sph,10,Solano,0.1198
+raw,sph,10,Stanislaus,0.2666
+raw,sph,10,Sutter,0.1592
+raw,sph,10,Tehama,0.1087
+raw,sph,10,Tulare,0.2692
+raw,sph,10,Ventura,0.1438
+raw,sph,10,Yolo,0.2107
+raw,sph,10,Yuba,0.1155
+anomaly,sph,10,Butte,-0.0199
+anomaly,sph,10,Colusa,-0.0232
+anomaly,sph,10,Contra Costa,0.0181
+anomaly,sph,10,Fresno,-0.0294
+anomaly,sph,10,Glenn,-0.0331
+anomaly,sph,10,Kern,0.0385
+anomaly,sph,10,Kings,-0.0703
+anomaly,sph,10,Los Angeles,0.0898
+anomaly,sph,10,Madera,-0.0335
+anomaly,sph,10,Merced,-0.0296
+anomaly,sph,10,Orange,0.0775
+anomaly,sph,10,Placer,-0.046
+anomaly,sph,10,Riverside,0.0152
+anomaly,sph,10,Sacramento,-0.0493
+anomaly,sph,10,San Bernardino,0.0657
+anomaly,sph,10,San Diego,0.0249
+anomaly,sph,10,San Joaquin,0.0256
+anomaly,sph,10,Santa Clara,0.0314
+anomaly,sph,10,Shasta,-0.0566
+anomaly,sph,10,Solano,-0.0082
+anomaly,sph,10,Stanislaus,-0.0576
+anomaly,sph,10,Sutter,0.0115
+anomaly,sph,10,Tehama,-0.0481
+anomaly,sph,10,Tulare,-0.0081
+anomaly,sph,10,Ventura,-0.0026
+anomaly,sph,10,Yolo,-0.0037
+anomaly,sph,10,Yuba,-0.0197
+anomaly_minus_mean,sph,10,Butte,-0.0204
+anomaly_minus_mean,sph,10,Colusa,-0.0135
+anomaly_minus_mean,sph,10,Contra Costa,0.0049
+anomaly_minus_mean,sph,10,Fresno,-0.0078
+anomaly_minus_mean,sph,10,Glenn,-0.0302
+anomaly_minus_mean,sph,10,Kern,0.04
+anomaly_minus_mean,sph,10,Kings,-0.0431
+anomaly_minus_mean,sph,10,Los Angeles,0.0617
+anomaly_minus_mean,sph,10,Madera,-0.02
+anomaly_minus_mean,sph,10,Merced,-0.0258
+anomaly_minus_mean,sph,10,Orange,0.0549
+anomaly_minus_mean,sph,10,Placer,-0.0384
+anomaly_minus_mean,sph,10,Riverside,0.0245
+anomaly_minus_mean,sph,10,Sacramento,-0.0438
+anomaly_minus_mean,sph,10,San Bernardino,0.0817
+anomaly_minus_mean,sph,10,San Diego,0.0298
+anomaly_minus_mean,sph,10,San Joaquin,0.02
+anomaly_minus_mean,sph,10,Santa Clara,0.0026
+anomaly_minus_mean,sph,10,Shasta,-0.0436
+anomaly_minus_mean,sph,10,Solano,-0.0204
+anomaly_minus_mean,sph,10,Stanislaus,-0.0601
+anomaly_minus_mean,sph,10,Sutter,-0.0037
+anomaly_minus_mean,sph,10,Tehama,-0.0447
+anomaly_minus_mean,sph,10,Tulare,0.0205
+anomaly_minus_mean,sph,10,Ventura,-0.0149
+anomaly_minus_mean,sph,10,Yolo,-0.0004
+anomaly_minus_mean,sph,10,Yuba,-0.021
+anomaly_no_wk52_53,sph,10,Butte,-0.0202
+anomaly_no_wk52_53,sph,10,Colusa,-0.0236
+anomaly_no_wk52_53,sph,10,Contra Costa,0.0159
+anomaly_no_wk52_53,sph,10,Fresno,-0.035
+anomaly_no_wk52_53,sph,10,Glenn,-0.0248
+anomaly_no_wk52_53,sph,10,Kern,0.0404
+anomaly_no_wk52_53,sph,10,Kings,-0.0871
+anomaly_no_wk52_53,sph,10,Los Angeles,0.0752
+anomaly_no_wk52_53,sph,10,Madera,-0.0341
+anomaly_no_wk52_53,sph,10,Merced,-0.0412
+anomaly_no_wk52_53,sph,10,Orange,0.0753
+anomaly_no_wk52_53,sph,10,Placer,-0.0468
+anomaly_no_wk52_53,sph,10,Riverside,0.016
+anomaly_no_wk52_53,sph,10,Sacramento,-0.0596
+anomaly_no_wk52_53,sph,10,San Bernardino,0.0711
+anomaly_no_wk52_53,sph,10,San Diego,0.0219
+anomaly_no_wk52_53,sph,10,San Joaquin,0.0171
+anomaly_no_wk52_53,sph,10,Santa Clara,0.0154
+anomaly_no_wk52_53,sph,10,Shasta,-0.0576
+anomaly_no_wk52_53,sph,10,Solano,-0.0087
+anomaly_no_wk52_53,sph,10,Stanislaus,-0.0644
+anomaly_no_wk52_53,sph,10,Sutter,0.0134
+anomaly_no_wk52_53,sph,10,Tehama,-0.0489
+anomaly_no_wk52_53,sph,10,Tulare,0.0026
+anomaly_no_wk52_53,sph,10,Ventura,0.0041
+anomaly_no_wk52_53,sph,10,Yolo,-0.0155
+anomaly_no_wk52_53,sph,10,Yuba,-0.039
+raw,sph,11,Butte,0.2965
+raw,sph,11,Colusa,0.1283
+raw,sph,11,Contra Costa,0.2039
+raw,sph,11,Fresno,0.2782
+raw,sph,11,Glenn,0.1678
+raw,sph,11,Kern,0.3396
+raw,sph,11,Kings,0.1518
+raw,sph,11,Los Angeles,0.5709
+raw,sph,11,Madera,0.1885
+raw,sph,11,Merced,0.1661
+raw,sph,11,Orange,0.4316
+raw,sph,11,Placer,0.2391
+raw,sph,11,Riverside,0.389
+raw,sph,11,Sacramento,0.201
+raw,sph,11,San Bernardino,0.2946
+raw,sph,11,San Diego,0.2805
+raw,sph,11,San Joaquin,0.2474
+raw,sph,11,Santa Clara,0.1232
+raw,sph,11,Shasta,0.1588
+raw,sph,11,Solano,0.1217
+raw,sph,11,Stanislaus,0.243
+raw,sph,11,Sutter,0.1435
+raw,sph,11,Tehama,0.1043
+raw,sph,11,Tulare,0.269
+raw,sph,11,Ventura,0.1518
+raw,sph,11,Yolo,0.2043
+raw,sph,11,Yuba,0.1315
+anomaly,sph,11,Butte,-0.0288
+anomaly,sph,11,Colusa,0.0171
+anomaly,sph,11,Contra Costa,-0.0149
+anomaly,sph,11,Fresno,-0.0808
+anomaly,sph,11,Glenn,-0.0238
+anomaly,sph,11,Kern,0.0027
+anomaly,sph,11,Kings,-0.001
+anomaly,sph,11,Los Angeles,0.0817
+anomaly,sph,11,Madera,-0.0296
+anomaly,sph,11,Merced,0.0022
+anomaly,sph,11,Orange,0.0532
+anomaly,sph,11,Placer,-0.0182
+anomaly,sph,11,Riverside,0.0404
+anomaly,sph,11,Sacramento,-0.0177
+anomaly,sph,11,San Bernardino,0.0319
+anomaly,sph,11,San Diego,0.0626
+anomaly,sph,11,San Joaquin,0.0265
+anomaly,sph,11,Santa Clara,-0.0039
+anomaly,sph,11,Shasta,-0.0318
+anomaly,sph,11,Solano,0.0039
+anomaly,sph,11,Stanislaus,-0.0685
+anomaly,sph,11,Sutter,-0.0144
+anomaly,sph,11,Tehama,-0.0731
+anomaly,sph,11,Tulare,0.0125
+anomaly,sph,11,Ventura,0.0527
+anomaly,sph,11,Yolo,0.0015
+anomaly,sph,11,Yuba,0.0316
+anomaly_minus_mean,sph,11,Butte,-0.0392
+anomaly_minus_mean,sph,11,Colusa,0.0109
+anomaly_minus_mean,sph,11,Contra Costa,-0.0095
+anomaly_minus_mean,sph,11,Fresno,-0.0446
+anomaly_minus_mean,sph,11,Glenn,-0.0244
+anomaly_minus_mean,sph,11,Kern,0.0125
+anomaly_minus_mean,sph,11,Kings,0.0154
+anomaly_minus_mean,sph,11,Los Angeles,0.071
+anomaly_minus_mean,sph,11,Madera,-0.0335
+anomaly_minus_mean,sph,11,Merced,-0.0045
+anomaly_minus_mean,sph,11,Orange,0.0555
+anomaly_minus_mean,sph,11,Placer,-0.0247
+anomaly_minus_mean,sph,11,Riverside,0.0554
+anomaly_minus_mean,sph,11,Sacramento,-0.0225
+anomaly_minus_mean,sph,11,San Bernardino,0.0205
+anomaly_minus_mean,sph,11,San Diego,0.0628
+anomaly_minus_mean,sph,11,San Joaquin,0.0176
+anomaly_minus_mean,sph,11,Santa Clara,-0.0063
+anomaly_minus_mean,sph,11,Shasta,-0.0265
+anomaly_minus_mean,sph,11,Solano,-0.0075
+anomaly_minus_mean,sph,11,Stanislaus,-0.0828
+anomaly_minus_mean,sph,11,Sutter,-0.0078
+anomaly_minus_mean,sph,11,Tehama,-0.0513
+anomaly_minus_mean,sph,11,Tulare,0.0193
+anomaly_minus_mean,sph,11,Ventura,0.0191
+anomaly_minus_mean,sph,11,Yolo,0.0015
+anomaly_minus_mean,sph,11,Yuba,0.0131
+anomaly_no_wk52_53,sph,11,Butte,-0.0293
+anomaly_no_wk52_53,sph,11,Colusa,0.0174
+anomaly_no_wk52_53,sph,11,Contra Costa,-0.0159
+anomaly_no_wk52_53,sph,11,Fresno,-0.0864
+anomaly_no_wk52_53,sph,11,Glenn,-0.0171
+anomaly_no_wk52_53,sph,11,Kern,0.0013
+anomaly_no_wk52_53,sph,11,Kings,0.0009
+anomaly_no_wk52_53,sph,11,Los Angeles,0.068
+anomaly_no_wk52_53,sph,11,Madera,-0.0302
+anomaly_no_wk52_53,sph,11,Merced,-0.0083
+anomaly_no_wk52_53,sph,11,Orange,0.0538
+anomaly_no_wk52_53,sph,11,Placer,-0.0185
+anomaly_no_wk52_53,sph,11,Riverside,0.0495
+anomaly_no_wk52_53,sph,11,Sacramento,-0.023
+anomaly_no_wk52_53,sph,11,San Bernardino,0.0249
+anomaly_no_wk52_53,sph,11,San Diego,0.0675
+anomaly_no_wk52_53,sph,11,San Joaquin,0.0285
+anomaly_no_wk52_53,sph,11,Santa Clara,-0.0021
+anomaly_no_wk52_53,sph,11,Shasta,-0.0323
+anomaly_no_wk52_53,sph,11,Solano,-0.0051
+anomaly_no_wk52_53,sph,11,Stanislaus,-0.0795
+anomaly_no_wk52_53,sph,11,Sutter,-0.0103
+anomaly_no_wk52_53,sph,11,Tehama,-0.0743
+anomaly_no_wk52_53,sph,11,Tulare,0.0234
+anomaly_no_wk52_53,sph,11,Ventura,0.0563
+anomaly_no_wk52_53,sph,11,Yolo,-0.0006
+anomaly_no_wk52_53,sph,11,Yuba,0.0059
+raw,sph,12,Butte,0.2767
+raw,sph,12,Colusa,0.0957
+raw,sph,12,Contra Costa,0.2012
+raw,sph,12,Fresno,0.2792
+raw,sph,12,Glenn,0.166
+raw,sph,12,Kern,0.3302
+raw,sph,12,Kings,0.112
+raw,sph,12,Los Angeles,0.5619
+raw,sph,12,Madera,0.1964
+raw,sph,12,Merced,0.143
+raw,sph,12,Orange,0.4119
+raw,sph,12,Placer,0.2379
+raw,sph,12,Riverside,0.3497
+raw,sph,12,Sacramento,0.1872
+raw,sph,12,San Bernardino,0.2971
+raw,sph,12,San Diego,0.2648
+raw,sph,12,San Joaquin,0.2149
+raw,sph,12,Santa Clara,0.1168
+raw,sph,12,Shasta,0.1713
+raw,sph,12,Solano,0.0928
+raw,sph,12,Stanislaus,0.2409
+raw,sph,12,Sutter,0.1544
+raw,sph,12,Tehama,0.1359
+raw,sph,12,Tulare,0.2674
+raw,sph,12,Ventura,0.1324
+raw,sph,12,Yolo,0.1977
+raw,sph,12,Yuba,0.136
+anomaly,sph,12,Butte,-0.0373
+anomaly,sph,12,Colusa,-0.0196
+anomaly,sph,12,Contra Costa,0.0114
+anomaly,sph,12,Fresno,-0.0636
+anomaly,sph,12,Glenn,-0.0221
+anomaly,sph,12,Kern,0.008
+anomaly,sph,12,Kings,-0.0331
+anomaly,sph,12,Los Angeles,0.0741
+anomaly,sph,12,Madera,0.0139
+anomaly,sph,12,Merced,-0.0003
+anomaly,sph,12,Orange,0.0394
+anomaly,sph,12,Placer,-0.0171
+anomaly,sph,12,Riverside,0.0002
+anomaly,sph,12,Sacramento,-0.0194
+anomaly,sph,12,San Bernardino,0.0612
+anomaly,sph,12,San Diego,0.0521
+anomaly,sph,12,San Joaquin,0.0003
+anomaly,sph,12,Santa Clara,0.0061
+anomaly,sph,12,Shasta,0.0091
+anomaly,sph,12,Solano,-0.028
+anomaly,sph,12,Stanislaus,-0.0345
+anomaly,sph,12,Sutter,0.002
+anomaly,sph,12,Tehama,0.0025
+anomaly,sph,12,Tulare,0.0083
+anomaly,sph,12,Ventura,-0.0006
+anomaly,sph,12,Yolo,0.0119
+anomaly,sph,12,Yuba,0.032
+anomaly_minus_mean,sph,12,Butte,-0.0348
+anomaly_minus_mean,sph,12,Colusa,-0.0098
+anomaly_minus_mean,sph,12,Contra Costa,-0.0041
+anomaly_minus_mean,sph,12,Fresno,-0.0423
+anomaly_minus_mean,sph,12,Glenn,-0.0171
+anomaly_minus_mean,sph,12,Kern,0.0049
+anomaly_minus_mean,sph,12,Kings,-0.013
+anomaly_minus_mean,sph,12,Los Angeles,0.0564
+anomaly_minus_mean,sph,12,Madera,0.0118
+anomaly_minus_mean,sph,12,Merced,-0.0068
+anomaly_minus_mean,sph,12,Orange,0.0347
+anomaly_minus_mean,sph,12,Placer,-0.0112
+anomaly_minus_mean,sph,12,Riverside,0.0033
+anomaly_minus_mean,sph,12,Sacramento,-0.024
+anomaly_minus_mean,sph,12,San Bernardino,0.0652
+anomaly_minus_mean,sph,12,San Diego,0.0455
+anomaly_minus_mean,sph,12,San Joaquin,0.001
+anomaly_minus_mean,sph,12,Santa Clara,0.001
+anomaly_minus_mean,sph,12,Shasta,-0.0059
+anomaly_minus_mean,sph,12,Solano,-0.0171
+anomaly_minus_mean,sph,12,Stanislaus,-0.0454
+anomaly_minus_mean,sph,12,Sutter,0.0042
+anomaly_minus_mean,sph,12,Tehama,-0.0079
+anomaly_minus_mean,sph,12,Tulare,0.0147
+anomaly_minus_mean,sph,12,Ventura,-0.0092
+anomaly_minus_mean,sph,12,Yolo,0.0033
+anomaly_minus_mean,sph,12,Yuba,0.0142
+anomaly_no_wk52_53,sph,12,Butte,-0.0379
+anomaly_no_wk52_53,sph,12,Colusa,-0.0199
+anomaly_no_wk52_53,sph,12,Contra Costa,0.0177
+anomaly_no_wk52_53,sph,12,Fresno,-0.0726
+anomaly_no_wk52_53,sph,12,Glenn,-0.0213
+anomaly_no_wk52_53,sph,12,Kern,0.0062
+anomaly_no_wk52_53,sph,12,Kings,-0.0381
+anomaly_no_wk52_53,sph,12,Los Angeles,0.0701
+anomaly_no_wk52_53,sph,12,Madera,0.0142
+anomaly_no_wk52_53,sph,12,Merced,0.0103
+anomaly_no_wk52_53,sph,12,Orange,0.0365
+anomaly_no_wk52_53,sph,12,Placer,-0.0174
+anomaly_no_wk52_53,sph,12,Riverside,0.0113
+anomaly_no_wk52_53,sph,12,Sacramento,-0.0128
+anomaly_no_wk52_53,sph,12,San Bernardino,0.0643
+anomaly_no_wk52_53,sph,12,San Diego,0.0406
+anomaly_no_wk52_53,sph,12,San Joaquin,0.0123
+anomaly_no_wk52_53,sph,12,Santa Clara,0.0212
+anomaly_no_wk52_53,sph,12,Shasta,0.0093
+anomaly_no_wk52_53,sph,12,Solano,-0.029
+anomaly_no_wk52_53,sph,12,Stanislaus,-0.0407
+anomaly_no_wk52_53,sph,12,Sutter,0.0005
+anomaly_no_wk52_53,sph,12,Tehama,0.0025
+anomaly_no_wk52_53,sph,12,Tulare,0.0064
+anomaly_no_wk52_53,sph,12,Ventura,0.0108
+anomaly_no_wk52_53,sph,12,Yolo,0.0187
+anomaly_no_wk52_53,sph,12,Yuba,0.02
+raw,prcp_total,0,Butte,-0.2008
+raw,prcp_total,0,Colusa,-0.082
+raw,prcp_total,0,Contra Costa,-0.0356
+raw,prcp_total,0,Fresno,-0.071
+raw,prcp_total,0,Glenn,-0.1707
+raw,prcp_total,0,Kern,-0.1249
+raw,prcp_total,0,Kings,-0.0526
+raw,prcp_total,0,Los Angeles,-0.0951
+raw,prcp_total,0,Madera,-0.1236
+raw,prcp_total,0,Merced,-0.1065
+raw,prcp_total,0,Orange,-0.0788
+raw,prcp_total,0,Placer,-0.0675
+raw,prcp_total,0,Riverside,-0.054
+raw,prcp_total,0,Sacramento,-0.054
+raw,prcp_total,0,San Bernardino,-0.0018
+raw,prcp_total,0,San Diego,-0.0137
+raw,prcp_total,0,San Joaquin,-0.1216
+raw,prcp_total,0,Santa Clara,-0.0755
+raw,prcp_total,0,Shasta,-0.0843
+raw,prcp_total,0,Solano,-0.0094
+raw,prcp_total,0,Stanislaus,-0.2149
+raw,prcp_total,0,Sutter,-0.0829
+raw,prcp_total,0,Tehama,-0.1245
+raw,prcp_total,0,Tulare,-0.0615
+raw,prcp_total,0,Ventura,-0.0158
+raw,prcp_total,0,Yolo,-0.123
+raw,prcp_total,0,Yuba,-0.064
+anomaly,prcp_total,0,Butte,0.0237
+anomaly,prcp_total,0,Colusa,-0.0053
+anomaly,prcp_total,0,Contra Costa,0.0241
+anomaly,prcp_total,0,Fresno,0.0717
+anomaly,prcp_total,0,Glenn,-0.0607
+anomaly,prcp_total,0,Kern,0.0054
+anomaly,prcp_total,0,Kings,-0.0247
+anomaly,prcp_total,0,Los Angeles,-0.0067
+anomaly,prcp_total,0,Madera,-0.0645
+anomaly,prcp_total,0,Merced,-0.0065
+anomaly,prcp_total,0,Orange,0.0049
+anomaly,prcp_total,0,Placer,0.021
+anomaly,prcp_total,0,Riverside,-0.0404
+anomaly,prcp_total,0,Sacramento,0.0144
+anomaly,prcp_total,0,San Bernardino,0.0124
+anomaly,prcp_total,0,San Diego,0.0158
+anomaly,prcp_total,0,San Joaquin,0.0011
+anomaly,prcp_total,0,Santa Clara,0.0088
+anomaly,prcp_total,0,Shasta,-0.005
+anomaly,prcp_total,0,Solano,0.0215
+anomaly,prcp_total,0,Stanislaus,-0.03
+anomaly,prcp_total,0,Sutter,-0.0198
+anomaly,prcp_total,0,Tehama,-0.1031
+anomaly,prcp_total,0,Tulare,0.0644
+anomaly,prcp_total,0,Ventura,0.0194
+anomaly,prcp_total,0,Yolo,-0.0221
+anomaly,prcp_total,0,Yuba,-0.0277
+anomaly_minus_mean,prcp_total,0,Butte,-0.0251
+anomaly_minus_mean,prcp_total,0,Colusa,-0.0881
+anomaly_minus_mean,prcp_total,0,Contra Costa,0.0128
+anomaly_minus_mean,prcp_total,0,Fresno,-0.0087
+anomaly_minus_mean,prcp_total,0,Glenn,-0.0769
+anomaly_minus_mean,prcp_total,0,Kern,-0.0625
+anomaly_minus_mean,prcp_total,0,Kings,-0.0699
+anomaly_minus_mean,prcp_total,0,Los Angeles,-0.0414
+anomaly_minus_mean,prcp_total,0,Madera,-0.0803
+anomaly_minus_mean,prcp_total,0,Merced,-0.0833
+anomaly_minus_mean,prcp_total,0,Orange,-0.0417
+anomaly_minus_mean,prcp_total,0,Placer,-0.0165
+anomaly_minus_mean,prcp_total,0,Riverside,-0.0323
+anomaly_minus_mean,prcp_total,0,Sacramento,-0.004
+anomaly_minus_mean,prcp_total,0,San Bernardino,0.0187
+anomaly_minus_mean,prcp_total,0,San Diego,-0.0065
+anomaly_minus_mean,prcp_total,0,San Joaquin,-0.0467
+anomaly_minus_mean,prcp_total,0,Santa Clara,-0.0319
+anomaly_minus_mean,prcp_total,0,Shasta,-0.0323
+anomaly_minus_mean,prcp_total,0,Solano,-0.0506
+anomaly_minus_mean,prcp_total,0,Stanislaus,-0.0547
+anomaly_minus_mean,prcp_total,0,Sutter,-0.0241
+anomaly_minus_mean,prcp_total,0,Tehama,-0.0711
+anomaly_minus_mean,prcp_total,0,Tulare,-0.0604
+anomaly_minus_mean,prcp_total,0,Ventura,-0.0092
+anomaly_minus_mean,prcp_total,0,Yolo,-0.0598
+anomaly_minus_mean,prcp_total,0,Yuba,-0.0543
+anomaly_no_wk52_53,prcp_total,0,Butte,0.0241
+anomaly_no_wk52_53,prcp_total,0,Colusa,-0.0055
+anomaly_no_wk52_53,prcp_total,0,Contra Costa,0.0207
+anomaly_no_wk52_53,prcp_total,0,Fresno,0.058
+anomaly_no_wk52_53,prcp_total,0,Glenn,-0.058
+anomaly_no_wk52_53,prcp_total,0,Kern,-0.0012
+anomaly_no_wk52_53,prcp_total,0,Kings,0.0017
+anomaly_no_wk52_53,prcp_total,0,Los Angeles,-0.0154
+anomaly_no_wk52_53,prcp_total,0,Madera,-0.0657
+anomaly_no_wk52_53,prcp_total,0,Merced,-0.0085
+anomaly_no_wk52_53,prcp_total,0,Orange,-0.0057
+anomaly_no_wk52_53,prcp_total,0,Placer,0.0213
+anomaly_no_wk52_53,prcp_total,0,Riverside,-0.035
+anomaly_no_wk52_53,prcp_total,0,Sacramento,-0.0145
+anomaly_no_wk52_53,prcp_total,0,San Bernardino,0.0157
+anomaly_no_wk52_53,prcp_total,0,San Diego,0.012
+anomaly_no_wk52_53,prcp_total,0,San Joaquin,-0.0086
+anomaly_no_wk52_53,prcp_total,0,Santa Clara,-0.0162
+anomaly_no_wk52_53,prcp_total,0,Shasta,-0.0051
+anomaly_no_wk52_53,prcp_total,0,Solano,0.0502
+anomaly_no_wk52_53,prcp_total,0,Stanislaus,-0.0304
+anomaly_no_wk52_53,prcp_total,0,Sutter,-0.0164
+anomaly_no_wk52_53,prcp_total,0,Tehama,-0.105
+anomaly_no_wk52_53,prcp_total,0,Tulare,0.0581
+anomaly_no_wk52_53,prcp_total,0,Ventura,0.0164
+anomaly_no_wk52_53,prcp_total,0,Yolo,-0.0282
+anomaly_no_wk52_53,prcp_total,0,Yuba,0.0009
+raw,prcp_total,1,Butte,-0.2288
+raw,prcp_total,1,Colusa,-0.0704
+raw,prcp_total,1,Contra Costa,-0.0411
+raw,prcp_total,1,Fresno,-0.1202
+raw,prcp_total,1,Glenn,-0.1711
+raw,prcp_total,1,Kern,-0.1715
+raw,prcp_total,1,Kings,-0.0325
+raw,prcp_total,1,Los Angeles,-0.1091
+raw,prcp_total,1,Madera,-0.0709
+raw,prcp_total,1,Merced,-0.1307
+raw,prcp_total,1,Orange,-0.1175
+raw,prcp_total,1,Placer,-0.1087
+raw,prcp_total,1,Riverside,-0.0261
+raw,prcp_total,1,Sacramento,-0.0913
+raw,prcp_total,1,San Bernardino,0.0052
+raw,prcp_total,1,San Diego,-0.0643
+raw,prcp_total,1,San Joaquin,-0.1285
+raw,prcp_total,1,Santa Clara,-0.0642
+raw,prcp_total,1,Shasta,-0.0862
+raw,prcp_total,1,Solano,-0.0631
+raw,prcp_total,1,Stanislaus,-0.2273
+raw,prcp_total,1,Sutter,-0.0774
+raw,prcp_total,1,Tehama,-0.1316
+raw,prcp_total,1,Tulare,-0.0984
+raw,prcp_total,1,Ventura,-0.0443
+raw,prcp_total,1,Yolo,-0.136
+raw,prcp_total,1,Yuba,-0.0588
+anomaly,prcp_total,1,Butte,0.014
+anomaly,prcp_total,1,Colusa,-0.0047
+anomaly,prcp_total,1,Contra Costa,0.0438
+anomaly,prcp_total,1,Fresno,0.024
+anomaly,prcp_total,1,Glenn,-0.0379
+anomaly,prcp_total,1,Kern,0.0034
+anomaly,prcp_total,1,Kings,0.0395
+anomaly,prcp_total,1,Los Angeles,0.0217
+anomaly,prcp_total,1,Madera,0.0315
+anomaly,prcp_total,1,Merced,-0.0217
+anomaly,prcp_total,1,Orange,-0.0055
+anomaly,prcp_total,1,Placer,-0.007
+anomaly,prcp_total,1,Riverside,0.0068
+anomaly,prcp_total,1,Sacramento,-0.0101
+anomaly,prcp_total,1,San Bernardino,0.0177
+anomaly,prcp_total,1,San Diego,-0.0252
+anomaly,prcp_total,1,San Joaquin,0.0441
+anomaly,prcp_total,1,Santa Clara,0.0368
+anomaly,prcp_total,1,Shasta,0.0134
+anomaly,prcp_total,1,Solano,-0.0191
+anomaly,prcp_total,1,Stanislaus,0.0155
+anomaly,prcp_total,1,Sutter,0.0353
+anomaly,prcp_total,1,Tehama,-0.0697
+anomaly,prcp_total,1,Tulare,0.023
+anomaly,prcp_total,1,Ventura,-0.0036
+anomaly,prcp_total,1,Yolo,-0.0187
+anomaly,prcp_total,1,Yuba,0.0146
+anomaly_minus_mean,prcp_total,1,Butte,-0.0654
+anomaly_minus_mean,prcp_total,1,Colusa,-0.1075
+anomaly_minus_mean,prcp_total,1,Contra Costa,-0.0205
+anomaly_minus_mean,prcp_total,1,Fresno,-0.0348
+anomaly_minus_mean,prcp_total,1,Glenn,-0.108
+anomaly_minus_mean,prcp_total,1,Kern,-0.0826
+anomaly_minus_mean,prcp_total,1,Kings,-0.1049
+anomaly_minus_mean,prcp_total,1,Los Angeles,-0.0567
+anomaly_minus_mean,prcp_total,1,Madera,-0.0533
+anomaly_minus_mean,prcp_total,1,Merced,-0.094
+anomaly_minus_mean,prcp_total,1,Orange,-0.0663
+anomaly_minus_mean,prcp_total,1,Placer,-0.0388
+anomaly_minus_mean,prcp_total,1,Riverside,0.0177
+anomaly_minus_mean,prcp_total,1,Sacramento,-0.0379
+anomaly_minus_mean,prcp_total,1,San Bernardino,0.0429
+anomaly_minus_mean,prcp_total,1,San Diego,-0.0265
+anomaly_minus_mean,prcp_total,1,San Joaquin,-0.0502
+anomaly_minus_mean,prcp_total,1,Santa Clara,-0.0342
+anomaly_minus_mean,prcp_total,1,Shasta,-0.0504
+anomaly_minus_mean,prcp_total,1,Solano,-0.0834
+anomaly_minus_mean,prcp_total,1,Stanislaus,-0.0384
+anomaly_minus_mean,prcp_total,1,Sutter,-0.0413
+anomaly_minus_mean,prcp_total,1,Tehama,-0.0443
+anomaly_minus_mean,prcp_total,1,Tulare,-0.0711
+anomaly_minus_mean,prcp_total,1,Ventura,-0.0457
+anomaly_minus_mean,prcp_total,1,Yolo,-0.0782
+anomaly_minus_mean,prcp_total,1,Yuba,-0.0331
+anomaly_no_wk52_53,prcp_total,1,Butte,0.0142
+anomaly_no_wk52_53,prcp_total,1,Colusa,-0.0048
+anomaly_no_wk52_53,prcp_total,1,Contra Costa,0.0292
+anomaly_no_wk52_53,prcp_total,1,Fresno,0.0238
+anomaly_no_wk52_53,prcp_total,1,Glenn,-0.0409
+anomaly_no_wk52_53,prcp_total,1,Kern,0.0068
+anomaly_no_wk52_53,prcp_total,1,Kings,0.0475
+anomaly_no_wk52_53,prcp_total,1,Los Angeles,0.025
+anomaly_no_wk52_53,prcp_total,1,Madera,0.032
+anomaly_no_wk52_53,prcp_total,1,Merced,-0.0184
+anomaly_no_wk52_53,prcp_total,1,Orange,-0.0152
+anomaly_no_wk52_53,prcp_total,1,Placer,-0.0071
+anomaly_no_wk52_53,prcp_total,1,Riverside,0.0051
+anomaly_no_wk52_53,prcp_total,1,Sacramento,-0.0122
+anomaly_no_wk52_53,prcp_total,1,San Bernardino,0.0189
+anomaly_no_wk52_53,prcp_total,1,San Diego,-0.0365
+anomaly_no_wk52_53,prcp_total,1,San Joaquin,0.0413
+anomaly_no_wk52_53,prcp_total,1,Santa Clara,0.0085
+anomaly_no_wk52_53,prcp_total,1,Shasta,0.0137
+anomaly_no_wk52_53,prcp_total,1,Solano,-0.0364
+anomaly_no_wk52_53,prcp_total,1,Stanislaus,0.0033
+anomaly_no_wk52_53,prcp_total,1,Sutter,0.024
+anomaly_no_wk52_53,prcp_total,1,Tehama,-0.0711
+anomaly_no_wk52_53,prcp_total,1,Tulare,0.04
+anomaly_no_wk52_53,prcp_total,1,Ventura,-0.0161
+anomaly_no_wk52_53,prcp_total,1,Yolo,-0.0487
+anomaly_no_wk52_53,prcp_total,1,Yuba,0.0195
+raw,prcp_total,2,Butte,-0.2359
+raw,prcp_total,2,Colusa,-0.1217
+raw,prcp_total,2,Contra Costa,-0.095
+raw,prcp_total,2,Fresno,-0.1646
+raw,prcp_total,2,Glenn,-0.1992
+raw,prcp_total,2,Kern,-0.1889
+raw,prcp_total,2,Kings,-0.0537
+raw,prcp_total,2,Los Angeles,-0.136
+raw,prcp_total,2,Madera,-0.1257
+raw,prcp_total,2,Merced,-0.1723
+raw,prcp_total,2,Orange,-0.143
+raw,prcp_total,2,Placer,-0.117
+raw,prcp_total,2,Riverside,0.0002
+raw,prcp_total,2,Sacramento,-0.1009
+raw,prcp_total,2,San Bernardino,-0.0034
+raw,prcp_total,2,San Diego,-0.0766
+raw,prcp_total,2,San Joaquin,-0.1621
+raw,prcp_total,2,Santa Clara,-0.0629
+raw,prcp_total,2,Shasta,-0.1151
+raw,prcp_total,2,Solano,-0.0621
+raw,prcp_total,2,Stanislaus,-0.2655
+raw,prcp_total,2,Sutter,-0.061
+raw,prcp_total,2,Tehama,-0.0972
+raw,prcp_total,2,Tulare,-0.1362
+raw,prcp_total,2,Ventura,-0.072
+raw,prcp_total,2,Yolo,-0.149
+raw,prcp_total,2,Yuba,-0.05
+anomaly,prcp_total,2,Butte,0.0437
+anomaly,prcp_total,2,Colusa,-0.0389
+anomaly,prcp_total,2,Contra Costa,0.0017
+anomaly,prcp_total,2,Fresno,0.0246
+anomaly,prcp_total,2,Glenn,-0.0539
+anomaly,prcp_total,2,Kern,-0.0133
+anomaly,prcp_total,2,Kings,0.0335
+anomaly,prcp_total,2,Los Angeles,0.0217
+anomaly,prcp_total,2,Madera,-0.0246
+anomaly,prcp_total,2,Merced,-0.0512
+anomaly,prcp_total,2,Orange,-0.0207
+anomaly,prcp_total,2,Placer,0.0102
+anomaly,prcp_total,2,Riverside,0.0439
+anomaly,prcp_total,2,Sacramento,0.02
+anomaly,prcp_total,2,San Bernardino,0.0204
+anomaly,prcp_total,2,San Diego,-0.0287
+anomaly,prcp_total,2,San Joaquin,0.0262
+anomaly,prcp_total,2,Santa Clara,0.0506
+anomaly,prcp_total,2,Shasta,0.0093
+anomaly,prcp_total,2,Solano,0.0043
+anomaly,prcp_total,2,Stanislaus,-0.0102
+anomaly,prcp_total,2,Sutter,0.0668
+anomaly,prcp_total,2,Tehama,-0.0136
+anomaly,prcp_total,2,Tulare,0.0309
+anomaly,prcp_total,2,Ventura,-0.0082
+anomaly,prcp_total,2,Yolo,-0.0157
+anomaly,prcp_total,2,Yuba,0.0346
+anomaly_minus_mean,prcp_total,2,Butte,-0.0519
+anomaly_minus_mean,prcp_total,2,Colusa,-0.1448
+anomaly_minus_mean,prcp_total,2,Contra Costa,-0.044
+anomaly_minus_mean,prcp_total,2,Fresno,-0.0857
+anomaly_minus_mean,prcp_total,2,Glenn,-0.1148
+anomaly_minus_mean,prcp_total,2,Kern,-0.1453
+anomaly_minus_mean,prcp_total,2,Kings,-0.0945
+anomaly_minus_mean,prcp_total,2,Los Angeles,-0.0744
+anomaly_minus_mean,prcp_total,2,Madera,-0.0757
+anomaly_minus_mean,prcp_total,2,Merced,-0.118
+anomaly_minus_mean,prcp_total,2,Orange,-0.1351
+anomaly_minus_mean,prcp_total,2,Placer,-0.05
+anomaly_minus_mean,prcp_total,2,Riverside,0.0132
+anomaly_minus_mean,prcp_total,2,Sacramento,-0.0175
+anomaly_minus_mean,prcp_total,2,San Bernardino,-0.0176
+anomaly_minus_mean,prcp_total,2,San Diego,-0.078
+anomaly_minus_mean,prcp_total,2,San Joaquin,-0.0448
+anomaly_minus_mean,prcp_total,2,Santa Clara,-0.0504
+anomaly_minus_mean,prcp_total,2,Shasta,-0.0803
+anomaly_minus_mean,prcp_total,2,Solano,-0.1014
+anomaly_minus_mean,prcp_total,2,Stanislaus,-0.0735
+anomaly_minus_mean,prcp_total,2,Sutter,-0.0593
+anomaly_minus_mean,prcp_total,2,Tehama,-0.057
+anomaly_minus_mean,prcp_total,2,Tulare,-0.101
+anomaly_minus_mean,prcp_total,2,Ventura,-0.0992
+anomaly_minus_mean,prcp_total,2,Yolo,-0.0914
+anomaly_minus_mean,prcp_total,2,Yuba,-0.085
+anomaly_no_wk52_53,prcp_total,2,Butte,0.0445
+anomaly_no_wk52_53,prcp_total,2,Colusa,-0.0397
+anomaly_no_wk52_53,prcp_total,2,Contra Costa,-0.0051
+anomaly_no_wk52_53,prcp_total,2,Fresno,0.0177
+anomaly_no_wk52_53,prcp_total,2,Glenn,-0.0542
+anomaly_no_wk52_53,prcp_total,2,Kern,-0.0109
+anomaly_no_wk52_53,prcp_total,2,Kings,0.0224
+anomaly_no_wk52_53,prcp_total,2,Los Angeles,0.0179
+anomaly_no_wk52_53,prcp_total,2,Madera,-0.0251
+anomaly_no_wk52_53,prcp_total,2,Merced,-0.0609
+anomaly_no_wk52_53,prcp_total,2,Orange,-0.036
+anomaly_no_wk52_53,prcp_total,2,Placer,0.0104
+anomaly_no_wk52_53,prcp_total,2,Riverside,0.0434
+anomaly_no_wk52_53,prcp_total,2,Sacramento,0.0144
+anomaly_no_wk52_53,prcp_total,2,San Bernardino,0.012
+anomaly_no_wk52_53,prcp_total,2,San Diego,-0.0559
+anomaly_no_wk52_53,prcp_total,2,San Joaquin,0.021
+anomaly_no_wk52_53,prcp_total,2,Santa Clara,0.0483
+anomaly_no_wk52_53,prcp_total,2,Shasta,0.0095
+anomaly_no_wk52_53,prcp_total,2,Solano,-0.0269
+anomaly_no_wk52_53,prcp_total,2,Stanislaus,-0.0038
+anomaly_no_wk52_53,prcp_total,2,Sutter,0.0568
+anomaly_no_wk52_53,prcp_total,2,Tehama,-0.0139
+anomaly_no_wk52_53,prcp_total,2,Tulare,0.0329
+anomaly_no_wk52_53,prcp_total,2,Ventura,-0.021
+anomaly_no_wk52_53,prcp_total,2,Yolo,-0.031
+anomaly_no_wk52_53,prcp_total,2,Yuba,0.015
+raw,prcp_total,3,Butte,-0.2783
+raw,prcp_total,3,Colusa,-0.1049
+raw,prcp_total,3,Contra Costa,-0.1441
+raw,prcp_total,3,Fresno,-0.2127
+raw,prcp_total,3,Glenn,-0.1726
+raw,prcp_total,3,Kern,-0.1919
+raw,prcp_total,3,Kings,-0.0741
+raw,prcp_total,3,Los Angeles,-0.1853
+raw,prcp_total,3,Madera,-0.1364
+raw,prcp_total,3,Merced,-0.1699
+raw,prcp_total,3,Orange,-0.1446
+raw,prcp_total,3,Placer,-0.1241
+raw,prcp_total,3,Riverside,-0.0189
+raw,prcp_total,3,Sacramento,-0.1534
+raw,prcp_total,3,San Bernardino,-0.0113
+raw,prcp_total,3,San Diego,-0.0381
+raw,prcp_total,3,San Joaquin,-0.2031
+raw,prcp_total,3,Santa Clara,-0.1147
+raw,prcp_total,3,Shasta,-0.1459
+raw,prcp_total,3,Solano,-0.0759
+raw,prcp_total,3,Stanislaus,-0.2929
+raw,prcp_total,3,Sutter,-0.0915
+raw,prcp_total,3,Tehama,-0.1514
+raw,prcp_total,3,Tulare,-0.1717
+raw,prcp_total,3,Ventura,-0.0618
+raw,prcp_total,3,Yolo,-0.1292
+raw,prcp_total,3,Yuba,-0.1129
+anomaly,prcp_total,3,Butte,-0.0237
+anomaly,prcp_total,3,Colusa,-0.0242
+anomaly,prcp_total,3,Contra Costa,-0.0446
+anomaly,prcp_total,3,Fresno,-0.0325
+anomaly,prcp_total,3,Glenn,-0.0015
+anomaly,prcp_total,3,Kern,0.0233
+anomaly,prcp_total,3,Kings,0.0181
+anomaly,prcp_total,3,Los Angeles,0.0087
+anomaly,prcp_total,3,Madera,-0.0106
+anomaly,prcp_total,3,Merced,-0.0234
+anomaly,prcp_total,3,Orange,0.0006
+anomaly,prcp_total,3,Placer,0.0027
+anomaly,prcp_total,3,Riverside,0.0199
+anomaly,prcp_total,3,Sacramento,-0.0329
+anomaly,prcp_total,3,San Bernardino,0.0117
+anomaly,prcp_total,3,San Diego,0.0165
+anomaly,prcp_total,3,San Joaquin,-0.012
+anomaly,prcp_total,3,Santa Clara,-0.015
+anomaly,prcp_total,3,Shasta,-0.0319
+anomaly,prcp_total,3,Solano,0.0077
+anomaly,prcp_total,3,Stanislaus,0.0102
+anomaly,prcp_total,3,Sutter,0.0323
+anomaly,prcp_total,3,Tehama,-0.0565
+anomaly,prcp_total,3,Tulare,-0.0262
+anomaly,prcp_total,3,Ventura,-0.0064
+anomaly,prcp_total,3,Yolo,0.0296
+anomaly,prcp_total,3,Yuba,-0.0227
+anomaly_minus_mean,prcp_total,3,Butte,-0.1033
+anomaly_minus_mean,prcp_total,3,Colusa,-0.1662
+anomaly_minus_mean,prcp_total,3,Contra Costa,-0.0896
+anomaly_minus_mean,prcp_total,3,Fresno,-0.1253
+anomaly_minus_mean,prcp_total,3,Glenn,-0.1106
+anomaly_minus_mean,prcp_total,3,Kern,-0.1109
+anomaly_minus_mean,prcp_total,3,Kings,-0.1524
+anomaly_minus_mean,prcp_total,3,Los Angeles,-0.0804
+anomaly_minus_mean,prcp_total,3,Madera,-0.0954
+anomaly_minus_mean,prcp_total,3,Merced,-0.1152
+anomaly_minus_mean,prcp_total,3,Orange,-0.1388
+anomaly_minus_mean,prcp_total,3,Placer,-0.0492
+anomaly_minus_mean,prcp_total,3,Riverside,-0.004
+anomaly_minus_mean,prcp_total,3,Sacramento,-0.0573
+anomaly_minus_mean,prcp_total,3,San Bernardino,-0.0469
+anomaly_minus_mean,prcp_total,3,San Diego,-0.0725
+anomaly_minus_mean,prcp_total,3,San Joaquin,-0.0756
+anomaly_minus_mean,prcp_total,3,Santa Clara,-0.0953
+anomaly_minus_mean,prcp_total,3,Shasta,-0.1011
+anomaly_minus_mean,prcp_total,3,Solano,-0.0836
+anomaly_minus_mean,prcp_total,3,Stanislaus,-0.0762
+anomaly_minus_mean,prcp_total,3,Sutter,-0.0568
+anomaly_minus_mean,prcp_total,3,Tehama,-0.1042
+anomaly_minus_mean,prcp_total,3,Tulare,-0.1293
+anomaly_minus_mean,prcp_total,3,Ventura,-0.0849
+anomaly_minus_mean,prcp_total,3,Yolo,-0.0626
+anomaly_minus_mean,prcp_total,3,Yuba,-0.0819
+anomaly_no_wk52_53,prcp_total,3,Butte,-0.0242
+anomaly_no_wk52_53,prcp_total,3,Colusa,-0.0247
+anomaly_no_wk52_53,prcp_total,3,Contra Costa,-0.0476
+anomaly_no_wk52_53,prcp_total,3,Fresno,-0.031
+anomaly_no_wk52_53,prcp_total,3,Glenn,0.0055
+anomaly_no_wk52_53,prcp_total,3,Kern,0.0311
+anomaly_no_wk52_53,prcp_total,3,Kings,0.0331
+anomaly_no_wk52_53,prcp_total,3,Los Angeles,0.0159
+anomaly_no_wk52_53,prcp_total,3,Madera,-0.0108
+anomaly_no_wk52_53,prcp_total,3,Merced,-0.032
+anomaly_no_wk52_53,prcp_total,3,Orange,0.0061
+anomaly_no_wk52_53,prcp_total,3,Placer,0.0027
+anomaly_no_wk52_53,prcp_total,3,Riverside,0.0327
+anomaly_no_wk52_53,prcp_total,3,Sacramento,-0.0246
+anomaly_no_wk52_53,prcp_total,3,San Bernardino,0.0129
+anomaly_no_wk52_53,prcp_total,3,San Diego,0.0149
+anomaly_no_wk52_53,prcp_total,3,San Joaquin,-0.0127
+anomaly_no_wk52_53,prcp_total,3,Santa Clara,0.0041
+anomaly_no_wk52_53,prcp_total,3,Shasta,-0.0324
+anomaly_no_wk52_53,prcp_total,3,Solano,-0.0186
+anomaly_no_wk52_53,prcp_total,3,Stanislaus,0.0113
+anomaly_no_wk52_53,prcp_total,3,Sutter,0.0209
+anomaly_no_wk52_53,prcp_total,3,Tehama,-0.0576
+anomaly_no_wk52_53,prcp_total,3,Tulare,-0.024
+anomaly_no_wk52_53,prcp_total,3,Ventura,-0.0059
+anomaly_no_wk52_53,prcp_total,3,Yolo,0.0143
+anomaly_no_wk52_53,prcp_total,3,Yuba,-0.039
+raw,prcp_total,4,Butte,-0.2849
+raw,prcp_total,4,Colusa,-0.1053
+raw,prcp_total,4,Contra Costa,-0.1438
+raw,prcp_total,4,Fresno,-0.1884
+raw,prcp_total,4,Glenn,-0.1822
+raw,prcp_total,4,Kern,-0.2212
+raw,prcp_total,4,Kings,-0.1386
+raw,prcp_total,4,Los Angeles,-0.2315
+raw,prcp_total,4,Madera,-0.1342
+raw,prcp_total,4,Merced,-0.1728
+raw,prcp_total,4,Orange,-0.1945
+raw,prcp_total,4,Placer,-0.1408
+raw,prcp_total,4,Riverside,-0.0628
+raw,prcp_total,4,Sacramento,-0.1794
+raw,prcp_total,4,San Bernardino,-0.0265
+raw,prcp_total,4,San Diego,-0.0652
+raw,prcp_total,4,San Joaquin,-0.1994
+raw,prcp_total,4,Santa Clara,-0.115
+raw,prcp_total,4,Shasta,-0.1352
+raw,prcp_total,4,Solano,-0.0986
+raw,prcp_total,4,Stanislaus,-0.3329
+raw,prcp_total,4,Sutter,-0.1302
+raw,prcp_total,4,Tehama,-0.1678
+raw,prcp_total,4,Tulare,-0.1846
+raw,prcp_total,4,Ventura,-0.0517
+raw,prcp_total,4,Yolo,-0.1749
+raw,prcp_total,4,Yuba,-0.0944
+anomaly,prcp_total,4,Butte,0.0178
+anomaly,prcp_total,4,Colusa,0.0168
+anomaly,prcp_total,4,Contra Costa,-0.0191
+anomaly,prcp_total,4,Fresno,-0.0038
+anomaly,prcp_total,4,Glenn,0.0105
+anomaly,prcp_total,4,Kern,0.0177
+anomaly,prcp_total,4,Kings,-0.0378
+anomaly,prcp_total,4,Los Angeles,-0.0294
+anomaly,prcp_total,4,Madera,-0.0042
+anomaly,prcp_total,4,Merced,-0.0193
+anomaly,prcp_total,4,Orange,-0.0356
+anomaly,prcp_total,4,Placer,0.0218
+anomaly,prcp_total,4,Riverside,-0.0181
+anomaly,prcp_total,4,Sacramento,-0.0401
+anomaly,prcp_total,4,San Bernardino,-0.0174
+anomaly,prcp_total,4,San Diego,-0.0097
+anomaly,prcp_total,4,San Joaquin,0.0101
+anomaly,prcp_total,4,Santa Clara,0.0064
+anomaly,prcp_total,4,Shasta,-0.0112
+anomaly,prcp_total,4,Solano,-0.0262
+anomaly,prcp_total,4,Stanislaus,-0.0284
+anomaly,prcp_total,4,Sutter,0.0058
+anomaly,prcp_total,4,Tehama,-0.0616
+anomaly,prcp_total,4,Tulare,-0.0148
+anomaly,prcp_total,4,Ventura,0.0192
+anomaly,prcp_total,4,Yolo,0.0019
+anomaly,prcp_total,4,Yuba,0.0059
+anomaly_minus_mean,prcp_total,4,Butte,-0.0927
+anomaly_minus_mean,prcp_total,4,Colusa,-0.1544
+anomaly_minus_mean,prcp_total,4,Contra Costa,-0.0942
+anomaly_minus_mean,prcp_total,4,Fresno,-0.0819
+anomaly_minus_mean,prcp_total,4,Glenn,-0.1328
+anomaly_minus_mean,prcp_total,4,Kern,-0.1303
+anomaly_minus_mean,prcp_total,4,Kings,-0.1927
+anomaly_minus_mean,prcp_total,4,Los Angeles,-0.1197
+anomaly_minus_mean,prcp_total,4,Madera,-0.109
+anomaly_minus_mean,prcp_total,4,Merced,-0.1513
+anomaly_minus_mean,prcp_total,4,Orange,-0.1769
+anomaly_minus_mean,prcp_total,4,Placer,-0.0757
+anomaly_minus_mean,prcp_total,4,Riverside,-0.0478
+anomaly_minus_mean,prcp_total,4,Sacramento,-0.0893
+anomaly_minus_mean,prcp_total,4,San Bernardino,-0.0763
+anomaly_minus_mean,prcp_total,4,San Diego,-0.1302
+anomaly_minus_mean,prcp_total,4,San Joaquin,-0.0846
+anomaly_minus_mean,prcp_total,4,Santa Clara,-0.1236
+anomaly_minus_mean,prcp_total,4,Shasta,-0.1042
+anomaly_minus_mean,prcp_total,4,Solano,-0.1276
+anomaly_minus_mean,prcp_total,4,Stanislaus,-0.1025
+anomaly_minus_mean,prcp_total,4,Sutter,-0.135
+anomaly_minus_mean,prcp_total,4,Tehama,-0.1175
+anomaly_minus_mean,prcp_total,4,Tulare,-0.1368
+anomaly_minus_mean,prcp_total,4,Ventura,-0.1084
+anomaly_minus_mean,prcp_total,4,Yolo,-0.1219
+anomaly_minus_mean,prcp_total,4,Yuba,-0.0956
+anomaly_no_wk52_53,prcp_total,4,Butte,0.0181
+anomaly_no_wk52_53,prcp_total,4,Colusa,0.0172
+anomaly_no_wk52_53,prcp_total,4,Contra Costa,-0.0166
+anomaly_no_wk52_53,prcp_total,4,Fresno,-0.0067
+anomaly_no_wk52_53,prcp_total,4,Glenn,0.0136
+anomaly_no_wk52_53,prcp_total,4,Kern,0.0272
+anomaly_no_wk52_53,prcp_total,4,Kings,-0.0201
+anomaly_no_wk52_53,prcp_total,4,Los Angeles,-0.0175
+anomaly_no_wk52_53,prcp_total,4,Madera,-0.0043
+anomaly_no_wk52_53,prcp_total,4,Merced,-0.01
+anomaly_no_wk52_53,prcp_total,4,Orange,-0.0146
+anomaly_no_wk52_53,prcp_total,4,Placer,0.0222
+anomaly_no_wk52_53,prcp_total,4,Riverside,0.0084
+anomaly_no_wk52_53,prcp_total,4,Sacramento,-0.0428
+anomaly_no_wk52_53,prcp_total,4,San Bernardino,0.0013
+anomaly_no_wk52_53,prcp_total,4,San Diego,0.0193
+anomaly_no_wk52_53,prcp_total,4,San Joaquin,0.0333
+anomaly_no_wk52_53,prcp_total,4,Santa Clara,0.0159
+anomaly_no_wk52_53,prcp_total,4,Shasta,-0.0114
+anomaly_no_wk52_53,prcp_total,4,Solano,-0.0415
+anomaly_no_wk52_53,prcp_total,4,Stanislaus,-0.0279
+anomaly_no_wk52_53,prcp_total,4,Sutter,0.0055
+anomaly_no_wk52_53,prcp_total,4,Tehama,-0.0628
+anomaly_no_wk52_53,prcp_total,4,Tulare,-0.0171
+anomaly_no_wk52_53,prcp_total,4,Ventura,0.0113
+anomaly_no_wk52_53,prcp_total,4,Yolo,-0.0014
+anomaly_no_wk52_53,prcp_total,4,Yuba,0.0092
+raw,prcp_total,5,Butte,-0.3069
+raw,prcp_total,5,Colusa,-0.1123
+raw,prcp_total,5,Contra Costa,-0.1542
+raw,prcp_total,5,Fresno,-0.2242
+raw,prcp_total,5,Glenn,-0.189
+raw,prcp_total,5,Kern,-0.2563
+raw,prcp_total,5,Kings,-0.0903
+raw,prcp_total,5,Los Angeles,-0.2524
+raw,prcp_total,5,Madera,-0.1384
+raw,prcp_total,5,Merced,-0.1681
+raw,prcp_total,5,Orange,-0.1637
+raw,prcp_total,5,Placer,-0.1451
+raw,prcp_total,5,Riverside,-0.0392
+raw,prcp_total,5,Sacramento,-0.1888
+raw,prcp_total,5,San Bernardino,0.0056
+raw,prcp_total,5,San Diego,-0.0577
+raw,prcp_total,5,San Joaquin,-0.2353
+raw,prcp_total,5,Santa Clara,-0.1152
+raw,prcp_total,5,Shasta,-0.1471
+raw,prcp_total,5,Solano,-0.0742
+raw,prcp_total,5,Stanislaus,-0.3247
+raw,prcp_total,5,Sutter,-0.1461
+raw,prcp_total,5,Tehama,-0.1439
+raw,prcp_total,5,Tulare,-0.1953
+raw,prcp_total,5,Ventura,-0.055
+raw,prcp_total,5,Yolo,-0.1875
+raw,prcp_total,5,Yuba,-0.1193
+anomaly,prcp_total,5,Butte,0.0045
+anomaly,prcp_total,5,Colusa,0.0094
+anomaly,prcp_total,5,Contra Costa,-0.0263
+anomaly,prcp_total,5,Fresno,-0.0033
+anomaly,prcp_total,5,Glenn,0.0034
+anomaly,prcp_total,5,Kern,-0.0116
+anomaly,prcp_total,5,Kings,0.0386
+anomaly,prcp_total,5,Los Angeles,-0.0102
+anomaly,prcp_total,5,Madera,0.0181
+anomaly,prcp_total,5,Merced,0.001
+anomaly,prcp_total,5,Orange,0.0365
+anomaly,prcp_total,5,Placer,0.0213
+anomaly,prcp_total,5,Riverside,0.0222
+anomaly,prcp_total,5,Sacramento,-0.005
+anomaly,prcp_total,5,San Bernardino,0.0385
+anomaly,prcp_total,5,San Diego,0.0184
+anomaly,prcp_total,5,San Joaquin,-0.0142
+anomaly,prcp_total,5,Santa Clara,0.0053
+anomaly,prcp_total,5,Shasta,-0.0141
+anomaly,prcp_total,5,Solano,0.0174
+anomaly,prcp_total,5,Stanislaus,0.0003
+anomaly,prcp_total,5,Sutter,-0.0008
+anomaly,prcp_total,5,Tehama,-0.0149
+anomaly,prcp_total,5,Tulare,-0.0207
+anomaly,prcp_total,5,Ventura,0.0394
+anomaly,prcp_total,5,Yolo,-0.0039
+anomaly,prcp_total,5,Yuba,-0.0095
+anomaly_minus_mean,prcp_total,5,Butte,-0.0848
+anomaly_minus_mean,prcp_total,5,Colusa,-0.1721
+anomaly_minus_mean,prcp_total,5,Contra Costa,-0.0951
+anomaly_minus_mean,prcp_total,5,Fresno,-0.0931
+anomaly_minus_mean,prcp_total,5,Glenn,-0.1411
+anomaly_minus_mean,prcp_total,5,Kern,-0.1489
+anomaly_minus_mean,prcp_total,5,Kings,-0.1596
+anomaly_minus_mean,prcp_total,5,Los Angeles,-0.1188
+anomaly_minus_mean,prcp_total,5,Madera,-0.1374
+anomaly_minus_mean,prcp_total,5,Merced,-0.1623
+anomaly_minus_mean,prcp_total,5,Orange,-0.1742
+anomaly_minus_mean,prcp_total,5,Placer,-0.0885
+anomaly_minus_mean,prcp_total,5,Riverside,-0.0075
+anomaly_minus_mean,prcp_total,5,Sacramento,-0.0742
+anomaly_minus_mean,prcp_total,5,San Bernardino,-0.0646
+anomaly_minus_mean,prcp_total,5,San Diego,-0.1379
+anomaly_minus_mean,prcp_total,5,San Joaquin,-0.0968
+anomaly_minus_mean,prcp_total,5,Santa Clara,-0.1131
+anomaly_minus_mean,prcp_total,5,Shasta,-0.1104
+anomaly_minus_mean,prcp_total,5,Solano,-0.104
+anomaly_minus_mean,prcp_total,5,Stanislaus,-0.0732
+anomaly_minus_mean,prcp_total,5,Sutter,-0.1405
+anomaly_minus_mean,prcp_total,5,Tehama,-0.1078
+anomaly_minus_mean,prcp_total,5,Tulare,-0.1295
+anomaly_minus_mean,prcp_total,5,Ventura,-0.166
+anomaly_minus_mean,prcp_total,5,Yolo,-0.1329
+anomaly_minus_mean,prcp_total,5,Yuba,-0.0959
+anomaly_no_wk52_53,prcp_total,5,Butte,0.0046
+anomaly_no_wk52_53,prcp_total,5,Colusa,0.0096
+anomaly_no_wk52_53,prcp_total,5,Contra Costa,-0.0368
+anomaly_no_wk52_53,prcp_total,5,Fresno,-0.0064
+anomaly_no_wk52_53,prcp_total,5,Glenn,0.0095
+anomaly_no_wk52_53,prcp_total,5,Kern,-0.0033
+anomaly_no_wk52_53,prcp_total,5,Kings,0.0243
+anomaly_no_wk52_53,prcp_total,5,Los Angeles,-0.0158
+anomaly_no_wk52_53,prcp_total,5,Madera,0.0185
+anomaly_no_wk52_53,prcp_total,5,Merced,0.0017
+anomaly_no_wk52_53,prcp_total,5,Orange,0.0376
+anomaly_no_wk52_53,prcp_total,5,Placer,0.0217
+anomaly_no_wk52_53,prcp_total,5,Riverside,0.0241
+anomaly_no_wk52_53,prcp_total,5,Sacramento,-0.0127
+anomaly_no_wk52_53,prcp_total,5,San Bernardino,0.0392
+anomaly_no_wk52_53,prcp_total,5,San Diego,0.019
+anomaly_no_wk52_53,prcp_total,5,San Joaquin,0.001
+anomaly_no_wk52_53,prcp_total,5,Santa Clara,0.0087
+anomaly_no_wk52_53,prcp_total,5,Shasta,-0.0144
+anomaly_no_wk52_53,prcp_total,5,Solano,0.0007
+anomaly_no_wk52_53,prcp_total,5,Stanislaus,0.0003
+anomaly_no_wk52_53,prcp_total,5,Sutter,-0.0075
+anomaly_no_wk52_53,prcp_total,5,Tehama,-0.0152
+anomaly_no_wk52_53,prcp_total,5,Tulare,-0.0272
+anomaly_no_wk52_53,prcp_total,5,Ventura,0.0309
+anomaly_no_wk52_53,prcp_total,5,Yolo,-0.0057
+anomaly_no_wk52_53,prcp_total,5,Yuba,-0.0215
+raw,prcp_total,6,Butte,-0.3137
+raw,prcp_total,6,Colusa,-0.1315
+raw,prcp_total,6,Contra Costa,-0.1338
+raw,prcp_total,6,Fresno,-0.2534
+raw,prcp_total,6,Glenn,-0.2002
+raw,prcp_total,6,Kern,-0.2702
+raw,prcp_total,6,Kings,-0.1777
+raw,prcp_total,6,Los Angeles,-0.2682
+raw,prcp_total,6,Madera,-0.1383
+raw,prcp_total,6,Merced,-0.1711
+raw,prcp_total,6,Orange,-0.2151
+raw,prcp_total,6,Placer,-0.1954
+raw,prcp_total,6,Riverside,-0.0222
+raw,prcp_total,6,Sacramento,-0.1753
+raw,prcp_total,6,San Bernardino,0.0256
+raw,prcp_total,6,San Diego,-0.1065
+raw,prcp_total,6,San Joaquin,-0.2303
+raw,prcp_total,6,Santa Clara,-0.1373
+raw,prcp_total,6,Shasta,-0.1546
+raw,prcp_total,6,Solano,-0.0918
+raw,prcp_total,6,Stanislaus,-0.3301
+raw,prcp_total,6,Sutter,-0.1735
+raw,prcp_total,6,Tehama,-0.1505
+raw,prcp_total,6,Tulare,-0.226
+raw,prcp_total,6,Ventura,-0.0809
+raw,prcp_total,6,Yolo,-0.1849
+raw,prcp_total,6,Yuba,-0.0952
+anomaly,prcp_total,6,Butte,0.0017
+anomaly,prcp_total,6,Colusa,-0.0236
+anomaly,prcp_total,6,Contra Costa,0.0322
+anomaly,prcp_total,6,Fresno,-0.0296
+anomaly,prcp_total,6,Glenn,-0.0081
+anomaly,prcp_total,6,Kern,-0.0168
+anomaly,prcp_total,6,Kings,-0.0659
+anomaly,prcp_total,6,Los Angeles,0.0131
+anomaly,prcp_total,6,Madera,0.0125
+anomaly,prcp_total,6,Merced,-0.0111
+anomaly,prcp_total,6,Orange,-0.0164
+anomaly,prcp_total,6,Placer,-0.0407
+anomaly,prcp_total,6,Riverside,0.0513
+anomaly,prcp_total,6,Sacramento,0.0165
+anomaly,prcp_total,6,San Bernardino,0.0807
+anomaly,prcp_total,6,San Diego,-0.0387
+anomaly,prcp_total,6,San Joaquin,0.0054
+anomaly,prcp_total,6,Santa Clara,-0.0328
+anomaly,prcp_total,6,Shasta,-0.0217
+anomaly,prcp_total,6,Solano,-0.0004
+anomaly,prcp_total,6,Stanislaus,0.0173
+anomaly,prcp_total,6,Sutter,-0.0455
+anomaly,prcp_total,6,Tehama,-0.0246
+anomaly,prcp_total,6,Tulare,-0.0502
+anomaly,prcp_total,6,Ventura,-0.001
+anomaly,prcp_total,6,Yolo,0.0046
+anomaly,prcp_total,6,Yuba,0.032
+anomaly_minus_mean,prcp_total,6,Butte,-0.0994
+anomaly_minus_mean,prcp_total,6,Colusa,-0.2102
+anomaly_minus_mean,prcp_total,6,Contra Costa,-0.1235
+anomaly_minus_mean,prcp_total,6,Fresno,-0.1381
+anomaly_minus_mean,prcp_total,6,Glenn,-0.1742
+anomaly_minus_mean,prcp_total,6,Kern,-0.1666
+anomaly_minus_mean,prcp_total,6,Kings,-0.2336
+anomaly_minus_mean,prcp_total,6,Los Angeles,-0.1089
+anomaly_minus_mean,prcp_total,6,Madera,-0.1325
+anomaly_minus_mean,prcp_total,6,Merced,-0.1909
+anomaly_minus_mean,prcp_total,6,Orange,-0.205
+anomaly_minus_mean,prcp_total,6,Placer,-0.1176
+anomaly_minus_mean,prcp_total,6,Riverside,-0.0466
+anomaly_minus_mean,prcp_total,6,Sacramento,-0.074
+anomaly_minus_mean,prcp_total,6,San Bernardino,-0.0708
+anomaly_minus_mean,prcp_total,6,San Diego,-0.1852
+anomaly_minus_mean,prcp_total,6,San Joaquin,-0.1004
+anomaly_minus_mean,prcp_total,6,Santa Clara,-0.1483
+anomaly_minus_mean,prcp_total,6,Shasta,-0.1077
+anomaly_minus_mean,prcp_total,6,Solano,-0.1804
+anomaly_minus_mean,prcp_total,6,Stanislaus,-0.0615
+anomaly_minus_mean,prcp_total,6,Sutter,-0.1583
+anomaly_minus_mean,prcp_total,6,Tehama,-0.1269
+anomaly_minus_mean,prcp_total,6,Tulare,-0.151
+anomaly_minus_mean,prcp_total,6,Ventura,-0.1794
+anomaly_minus_mean,prcp_total,6,Yolo,-0.1584
+anomaly_minus_mean,prcp_total,6,Yuba,-0.1552
+anomaly_no_wk52_53,prcp_total,6,Butte,0.0017
+anomaly_no_wk52_53,prcp_total,6,Colusa,-0.0241
+anomaly_no_wk52_53,prcp_total,6,Contra Costa,0.0274
+anomaly_no_wk52_53,prcp_total,6,Fresno,-0.0271
+anomaly_no_wk52_53,prcp_total,6,Glenn,-0.0003
+anomaly_no_wk52_53,prcp_total,6,Kern,-0.0202
+anomaly_no_wk52_53,prcp_total,6,Kings,-0.0524
+anomaly_no_wk52_53,prcp_total,6,Los Angeles,0.0181
+anomaly_no_wk52_53,prcp_total,6,Madera,0.0127
+anomaly_no_wk52_53,prcp_total,6,Merced,-0.0098
+anomaly_no_wk52_53,prcp_total,6,Orange,-0.0102
+anomaly_no_wk52_53,prcp_total,6,Placer,-0.0415
+anomaly_no_wk52_53,prcp_total,6,Riverside,0.0626
+anomaly_no_wk52_53,prcp_total,6,Sacramento,0.0173
+anomaly_no_wk52_53,prcp_total,6,San Bernardino,0.0901
+anomaly_no_wk52_53,prcp_total,6,San Diego,-0.0215
+anomaly_no_wk52_53,prcp_total,6,San Joaquin,0.0111
+anomaly_no_wk52_53,prcp_total,6,Santa Clara,-0.0307
+anomaly_no_wk52_53,prcp_total,6,Shasta,-0.0221
+anomaly_no_wk52_53,prcp_total,6,Solano,0.0028
+anomaly_no_wk52_53,prcp_total,6,Stanislaus,0.0172
+anomaly_no_wk52_53,prcp_total,6,Sutter,-0.0492
+anomaly_no_wk52_53,prcp_total,6,Tehama,-0.025
+anomaly_no_wk52_53,prcp_total,6,Tulare,-0.047
+anomaly_no_wk52_53,prcp_total,6,Ventura,0.0121
+anomaly_no_wk52_53,prcp_total,6,Yolo,-0.0061
+anomaly_no_wk52_53,prcp_total,6,Yuba,0.0467
+raw,prcp_total,7,Butte,-0.3198
+raw,prcp_total,7,Colusa,-0.091
+raw,prcp_total,7,Contra Costa,-0.1772
+raw,prcp_total,7,Fresno,-0.2451
+raw,prcp_total,7,Glenn,-0.1972
+raw,prcp_total,7,Kern,-0.2688
+raw,prcp_total,7,Kings,-0.1276
+raw,prcp_total,7,Los Angeles,-0.3026
+raw,prcp_total,7,Madera,-0.1624
+raw,prcp_total,7,Merced,-0.1761
+raw,prcp_total,7,Orange,-0.2327
+raw,prcp_total,7,Placer,-0.1587
+raw,prcp_total,7,Riverside,-0.0154
+raw,prcp_total,7,Sacramento,-0.2268
+raw,prcp_total,7,San Bernardino,-0.0026
+raw,prcp_total,7,San Diego,-0.0891
+raw,prcp_total,7,San Joaquin,-0.2642
+raw,prcp_total,7,Santa Clara,-0.1286
+raw,prcp_total,7,Shasta,-0.1402
+raw,prcp_total,7,Solano,-0.1251
+raw,prcp_total,7,Stanislaus,-0.3399
+raw,prcp_total,7,Sutter,-0.1529
+raw,prcp_total,7,Tehama,-0.1269
+raw,prcp_total,7,Tulare,-0.1886
+raw,prcp_total,7,Ventura,-0.0864
+raw,prcp_total,7,Yolo,-0.2014
+raw,prcp_total,7,Yuba,-0.1325
+anomaly,prcp_total,7,Butte,-0.027
+anomaly,prcp_total,7,Colusa,0.021
+anomaly,prcp_total,7,Contra Costa,-0.0281
+anomaly,prcp_total,7,Fresno,-0.0126
+anomaly,prcp_total,7,Glenn,-0.0072
+anomaly,prcp_total,7,Kern,0.0162
+anomaly,prcp_total,7,Kings,0.0197
+anomaly,prcp_total,7,Los Angeles,-0.0094
+anomaly,prcp_total,7,Madera,-0.0252
+anomaly,prcp_total,7,Merced,-0.0013
+anomaly,prcp_total,7,Orange,-0.0214
+anomaly,prcp_total,7,Placer,0.0476
+anomaly,prcp_total,7,Riverside,0.0736
+anomaly,prcp_total,7,Sacramento,-0.0205
+anomaly,prcp_total,7,San Bernardino,0.0479
+anomaly,prcp_total,7,San Diego,0.0162
+anomaly,prcp_total,7,San Joaquin,-0.0222
+anomaly,prcp_total,7,Santa Clara,0.0096
+anomaly,prcp_total,7,Shasta,0.0177
+anomaly,prcp_total,7,Solano,-0.0332
+anomaly,prcp_total,7,Stanislaus,0.0071
+anomaly,prcp_total,7,Sutter,0.0045
+anomaly,prcp_total,7,Tehama,0.0282
+anomaly,prcp_total,7,Tulare,0.0053
+anomaly,prcp_total,7,Ventura,0.0034
+anomaly,prcp_total,7,Yolo,-0.0091
+anomaly,prcp_total,7,Yuba,-0.0065
+anomaly_minus_mean,prcp_total,7,Butte,-0.094
+anomaly_minus_mean,prcp_total,7,Colusa,-0.1487
+anomaly_minus_mean,prcp_total,7,Contra Costa,-0.1474
+anomaly_minus_mean,prcp_total,7,Fresno,-0.1124
+anomaly_minus_mean,prcp_total,7,Glenn,-0.1458
+anomaly_minus_mean,prcp_total,7,Kern,-0.1497
+anomaly_minus_mean,prcp_total,7,Kings,-0.2203
+anomaly_minus_mean,prcp_total,7,Los Angeles,-0.1264
+anomaly_minus_mean,prcp_total,7,Madera,-0.1561
+anomaly_minus_mean,prcp_total,7,Merced,-0.1899
+anomaly_minus_mean,prcp_total,7,Orange,-0.2153
+anomaly_minus_mean,prcp_total,7,Placer,-0.1023
+anomaly_minus_mean,prcp_total,7,Riverside,-0.0232
+anomaly_minus_mean,prcp_total,7,Sacramento,-0.1065
+anomaly_minus_mean,prcp_total,7,San Bernardino,-0.0931
+anomaly_minus_mean,prcp_total,7,San Diego,-0.189
+anomaly_minus_mean,prcp_total,7,San Joaquin,-0.1199
+anomaly_minus_mean,prcp_total,7,Santa Clara,-0.1721
+anomaly_minus_mean,prcp_total,7,Shasta,-0.1393
+anomaly_minus_mean,prcp_total,7,Solano,-0.1724
+anomaly_minus_mean,prcp_total,7,Stanislaus,-0.0658
+anomaly_minus_mean,prcp_total,7,Sutter,-0.1653
+anomaly_minus_mean,prcp_total,7,Tehama,-0.1103
+anomaly_minus_mean,prcp_total,7,Tulare,-0.1438
+anomaly_minus_mean,prcp_total,7,Ventura,-0.2301
+anomaly_minus_mean,prcp_total,7,Yolo,-0.1593
+anomaly_minus_mean,prcp_total,7,Yuba,-0.1277
+anomaly_no_wk52_53,prcp_total,7,Butte,-0.0275
+anomaly_no_wk52_53,prcp_total,7,Colusa,0.0214
+anomaly_no_wk52_53,prcp_total,7,Contra Costa,-0.0116
+anomaly_no_wk52_53,prcp_total,7,Fresno,-0.0193
+anomaly_no_wk52_53,prcp_total,7,Glenn,-0.0058
+anomaly_no_wk52_53,prcp_total,7,Kern,0.001
+anomaly_no_wk52_53,prcp_total,7,Kings,0.0091
+anomaly_no_wk52_53,prcp_total,7,Los Angeles,-0.018
+anomaly_no_wk52_53,prcp_total,7,Madera,-0.0257
+anomaly_no_wk52_53,prcp_total,7,Merced,0.0005
+anomaly_no_wk52_53,prcp_total,7,Orange,-0.0313
+anomaly_no_wk52_53,prcp_total,7,Placer,0.0484
+anomaly_no_wk52_53,prcp_total,7,Riverside,0.066
+anomaly_no_wk52_53,prcp_total,7,Sacramento,-0.021
+anomaly_no_wk52_53,prcp_total,7,San Bernardino,0.0353
+anomaly_no_wk52_53,prcp_total,7,San Diego,0.0039
+anomaly_no_wk52_53,prcp_total,7,San Joaquin,-0.0288
+anomaly_no_wk52_53,prcp_total,7,Santa Clara,0.0065
+anomaly_no_wk52_53,prcp_total,7,Shasta,0.018
+anomaly_no_wk52_53,prcp_total,7,Solano,-0.0076
+anomaly_no_wk52_53,prcp_total,7,Stanislaus,-0.0026
+anomaly_no_wk52_53,prcp_total,7,Sutter,0.0157
+anomaly_no_wk52_53,prcp_total,7,Tehama,0.0288
+anomaly_no_wk52_53,prcp_total,7,Tulare,-0.01
+anomaly_no_wk52_53,prcp_total,7,Ventura,0.0176
+anomaly_no_wk52_53,prcp_total,7,Yolo,0.0007
+anomaly_no_wk52_53,prcp_total,7,Yuba,-0.0042
+raw,prcp_total,8,Butte,-0.3006
+raw,prcp_total,8,Colusa,-0.1137
+raw,prcp_total,8,Contra Costa,-0.1563
+raw,prcp_total,8,Fresno,-0.23
+raw,prcp_total,8,Glenn,-0.182
+raw,prcp_total,8,Kern,-0.2633
+raw,prcp_total,8,Kings,-0.1402
+raw,prcp_total,8,Los Angeles,-0.3086
+raw,prcp_total,8,Madera,-0.1408
+raw,prcp_total,8,Merced,-0.1796
+raw,prcp_total,8,Orange,-0.2428
+raw,prcp_total,8,Placer,-0.1939
+raw,prcp_total,8,Riverside,-0.0491
+raw,prcp_total,8,Sacramento,-0.2242
+raw,prcp_total,8,San Bernardino,-0.0122
+raw,prcp_total,8,San Diego,-0.1
+raw,prcp_total,8,San Joaquin,-0.2608
+raw,prcp_total,8,Santa Clara,-0.1489
+raw,prcp_total,8,Shasta,-0.1772
+raw,prcp_total,8,Solano,-0.1064
+raw,prcp_total,8,Stanislaus,-0.331
+raw,prcp_total,8,Sutter,-0.1383
+raw,prcp_total,8,Tehama,-0.157
+raw,prcp_total,8,Tulare,-0.1667
+raw,prcp_total,8,Ventura,-0.0845
+raw,prcp_total,8,Yolo,-0.1913
+raw,prcp_total,8,Yuba,-0.1105
+anomaly,prcp_total,8,Butte,-0.0067
+anomaly,prcp_total,8,Colusa,0.0122
+anomaly,prcp_total,8,Contra Costa,0.0222
+anomaly,prcp_total,8,Fresno,-0.0165
+anomaly,prcp_total,8,Glenn,0.0152
+anomaly,prcp_total,8,Kern,0.0056
+anomaly,prcp_total,8,Kings,0.0132
+anomaly,prcp_total,8,Los Angeles,0.0117
+anomaly,prcp_total,8,Madera,0.0036
+anomaly,prcp_total,8,Merced,-0.0049
+anomaly,prcp_total,8,Orange,-0.0293
+anomaly,prcp_total,8,Placer,-0.0229
+anomaly,prcp_total,8,Riverside,0.0595
+anomaly,prcp_total,8,Sacramento,-0.0209
+anomaly,prcp_total,8,San Bernardino,0.0399
+anomaly,prcp_total,8,San Diego,0.0043
+anomaly,prcp_total,8,San Joaquin,-0.0253
+anomaly,prcp_total,8,Santa Clara,-0.037
+anomaly,prcp_total,8,Shasta,-0.0407
+anomaly,prcp_total,8,Solano,-0.0026
+anomaly,prcp_total,8,Stanislaus,0.0162
+anomaly,prcp_total,8,Sutter,0.0282
+anomaly,prcp_total,8,Tehama,-0.0177
+anomaly,prcp_total,8,Tulare,0.0223
+anomaly,prcp_total,8,Ventura,0.0154
+anomaly,prcp_total,8,Yolo,0.0074
+anomaly,prcp_total,8,Yuba,0.0472
+anomaly_minus_mean,prcp_total,8,Butte,-0.1104
+anomaly_minus_mean,prcp_total,8,Colusa,-0.1896
+anomaly_minus_mean,prcp_total,8,Contra Costa,-0.1339
+anomaly_minus_mean,prcp_total,8,Fresno,-0.1171
+anomaly_minus_mean,prcp_total,8,Glenn,-0.1639
+anomaly_minus_mean,prcp_total,8,Kern,-0.1396
+anomaly_minus_mean,prcp_total,8,Kings,-0.2178
+anomaly_minus_mean,prcp_total,8,Los Angeles,-0.1293
+anomaly_minus_mean,prcp_total,8,Madera,-0.1372
+anomaly_minus_mean,prcp_total,8,Merced,-0.181
+anomaly_minus_mean,prcp_total,8,Orange,-0.2387
+anomaly_minus_mean,prcp_total,8,Placer,-0.1291
+anomaly_minus_mean,prcp_total,8,Riverside,-0.0583
+anomaly_minus_mean,prcp_total,8,Sacramento,-0.1286
+anomaly_minus_mean,prcp_total,8,San Bernardino,-0.1142
+anomaly_minus_mean,prcp_total,8,San Diego,-0.2151
+anomaly_minus_mean,prcp_total,8,San Joaquin,-0.103
+anomaly_minus_mean,prcp_total,8,Santa Clara,-0.1901
+anomaly_minus_mean,prcp_total,8,Shasta,-0.1133
+anomaly_minus_mean,prcp_total,8,Solano,-0.1881
+anomaly_minus_mean,prcp_total,8,Stanislaus,-0.0703
+anomaly_minus_mean,prcp_total,8,Sutter,-0.1528
+anomaly_minus_mean,prcp_total,8,Tehama,-0.1479
+anomaly_minus_mean,prcp_total,8,Tulare,-0.1242
+anomaly_minus_mean,prcp_total,8,Ventura,-0.2403
+anomaly_minus_mean,prcp_total,8,Yolo,-0.1401
+anomaly_minus_mean,prcp_total,8,Yuba,-0.131
+anomaly_no_wk52_53,prcp_total,8,Butte,-0.0068
+anomaly_no_wk52_53,prcp_total,8,Colusa,0.0125
+anomaly_no_wk52_53,prcp_total,8,Contra Costa,0.0283
+anomaly_no_wk52_53,prcp_total,8,Fresno,-0.0194
+anomaly_no_wk52_53,prcp_total,8,Glenn,0.0032
+anomaly_no_wk52_53,prcp_total,8,Kern,0.0113
+anomaly_no_wk52_53,prcp_total,8,Kings,-0.0076
+anomaly_no_wk52_53,prcp_total,8,Los Angeles,-0.0066
+anomaly_no_wk52_53,prcp_total,8,Madera,0.0037
+anomaly_no_wk52_53,prcp_total,8,Merced,0.0063
+anomaly_no_wk52_53,prcp_total,8,Orange,-0.0389
+anomaly_no_wk52_53,prcp_total,8,Placer,-0.0233
+anomaly_no_wk52_53,prcp_total,8,Riverside,0.0396
+anomaly_no_wk52_53,prcp_total,8,Sacramento,-0.0125
+anomaly_no_wk52_53,prcp_total,8,San Bernardino,0.0271
+anomaly_no_wk52_53,prcp_total,8,San Diego,-0.0107
+anomaly_no_wk52_53,prcp_total,8,San Joaquin,-0.0119
+anomaly_no_wk52_53,prcp_total,8,Santa Clara,-0.0226
+anomaly_no_wk52_53,prcp_total,8,Shasta,-0.0414
+anomaly_no_wk52_53,prcp_total,8,Solano,-0.0244
+anomaly_no_wk52_53,prcp_total,8,Stanislaus,0.0157
+anomaly_no_wk52_53,prcp_total,8,Sutter,0.0214
+anomaly_no_wk52_53,prcp_total,8,Tehama,-0.0181
+anomaly_no_wk52_53,prcp_total,8,Tulare,0.0156
+anomaly_no_wk52_53,prcp_total,8,Ventura,0.0022
+anomaly_no_wk52_53,prcp_total,8,Yolo,0.0079
+anomaly_no_wk52_53,prcp_total,8,Yuba,0.023
+raw,prcp_total,9,Butte,-0.2568
+raw,prcp_total,9,Colusa,-0.1379
+raw,prcp_total,9,Contra Costa,-0.1765
+raw,prcp_total,9,Fresno,-0.2518
+raw,prcp_total,9,Glenn,-0.189
+raw,prcp_total,9,Kern,-0.2557
+raw,prcp_total,9,Kings,-0.1578
+raw,prcp_total,9,Los Angeles,-0.3278
+raw,prcp_total,9,Madera,-0.1104
+raw,prcp_total,9,Merced,-0.1946
+raw,prcp_total,9,Orange,-0.2456
+raw,prcp_total,9,Placer,-0.1861
+raw,prcp_total,9,Riverside,-0.1017
+raw,prcp_total,9,Sacramento,-0.2095
+raw,prcp_total,9,San Bernardino,0.0102
+raw,prcp_total,9,San Diego,-0.0897
+raw,prcp_total,9,San Joaquin,-0.2608
+raw,prcp_total,9,Santa Clara,-0.1303
+raw,prcp_total,9,Shasta,-0.1293
+raw,prcp_total,9,Solano,-0.0793
+raw,prcp_total,9,Stanislaus,-0.3369
+raw,prcp_total,9,Sutter,-0.1562
+raw,prcp_total,9,Tehama,-0.1348
+raw,prcp_total,9,Tulare,-0.234
+raw,prcp_total,9,Ventura,-0.0997
+raw,prcp_total,9,Yolo,-0.1906
+raw,prcp_total,9,Yuba,-0.1588
+anomaly,prcp_total,9,Butte,0.0174
+anomaly,prcp_total,9,Colusa,-0.036
+anomaly,prcp_total,9,Contra Costa,0.0029
+anomaly,prcp_total,9,Fresno,-0.0086
+anomaly,prcp_total,9,Glenn,-0.0227
+anomaly,prcp_total,9,Kern,0.0261
+anomaly,prcp_total,9,Kings,-0.0101
+anomaly,prcp_total,9,Los Angeles,-0.0218
+anomaly,prcp_total,9,Madera,0.0314
+anomaly,prcp_total,9,Merced,-0.0198
+anomaly,prcp_total,9,Orange,-0.0221
+anomaly,prcp_total,9,Placer,0.0208
+anomaly,prcp_total,9,Riverside,-0.0159
+anomaly,prcp_total,9,Sacramento,0.0231
+anomaly,prcp_total,9,San Bernardino,0.0796
+anomaly,prcp_total,9,San Diego,0.0294
+anomaly,prcp_total,9,San Joaquin,0.0003
+anomaly,prcp_total,9,Santa Clara,-0.0021
+anomaly,prcp_total,9,Shasta,0.028
+anomaly,prcp_total,9,Solano,0.0473
+anomaly,prcp_total,9,Stanislaus,0.0041
+anomaly,prcp_total,9,Sutter,0.0058
+anomaly,prcp_total,9,Tehama,0.0137
+anomaly,prcp_total,9,Tulare,-0.064
+anomaly,prcp_total,9,Ventura,-0.0178
+anomaly,prcp_total,9,Yolo,0.024
+anomaly,prcp_total,9,Yuba,-0.0358
+anomaly_minus_mean,prcp_total,9,Butte,-0.0882
+anomaly_minus_mean,prcp_total,9,Colusa,-0.1848
+anomaly_minus_mean,prcp_total,9,Contra Costa,-0.1367
+anomaly_minus_mean,prcp_total,9,Fresno,-0.1173
+anomaly_minus_mean,prcp_total,9,Glenn,-0.1462
+anomaly_minus_mean,prcp_total,9,Kern,-0.1294
+anomaly_minus_mean,prcp_total,9,Kings,-0.2359
+anomaly_minus_mean,prcp_total,9,Los Angeles,-0.1299
+anomaly_minus_mean,prcp_total,9,Madera,-0.1146
+anomaly_minus_mean,prcp_total,9,Merced,-0.1859
+anomaly_minus_mean,prcp_total,9,Orange,-0.232
+anomaly_minus_mean,prcp_total,9,Placer,-0.1263
+anomaly_minus_mean,prcp_total,9,Riverside,-0.1083
+anomaly_minus_mean,prcp_total,9,Sacramento,-0.0931
+anomaly_minus_mean,prcp_total,9,San Bernardino,-0.0841
+anomaly_minus_mean,prcp_total,9,San Diego,-0.2169
+anomaly_minus_mean,prcp_total,9,San Joaquin,-0.0973
+anomaly_minus_mean,prcp_total,9,Santa Clara,-0.1266
+anomaly_minus_mean,prcp_total,9,Shasta,-0.1266
+anomaly_minus_mean,prcp_total,9,Solano,-0.1909
+anomaly_minus_mean,prcp_total,9,Stanislaus,-0.0908
+anomaly_minus_mean,prcp_total,9,Sutter,-0.1802
+anomaly_minus_mean,prcp_total,9,Tehama,-0.1445
+anomaly_minus_mean,prcp_total,9,Tulare,-0.1743
+anomaly_minus_mean,prcp_total,9,Ventura,-0.2556
+anomaly_minus_mean,prcp_total,9,Yolo,-0.1234
+anomaly_minus_mean,prcp_total,9,Yuba,-0.1384
+anomaly_no_wk52_53,prcp_total,9,Butte,0.0177
+anomaly_no_wk52_53,prcp_total,9,Colusa,-0.0367
+anomaly_no_wk52_53,prcp_total,9,Contra Costa,0.0033
+anomaly_no_wk52_53,prcp_total,9,Fresno,-0.0254
+anomaly_no_wk52_53,prcp_total,9,Glenn,-0.0328
+anomaly_no_wk52_53,prcp_total,9,Kern,0.0288
+anomaly_no_wk52_53,prcp_total,9,Kings,-0.0062
+anomaly_no_wk52_53,prcp_total,9,Los Angeles,-0.0356
+anomaly_no_wk52_53,prcp_total,9,Madera,0.0319
+anomaly_no_wk52_53,prcp_total,9,Merced,-0.0145
+anomaly_no_wk52_53,prcp_total,9,Orange,-0.0387
+anomaly_no_wk52_53,prcp_total,9,Placer,0.0212
+anomaly_no_wk52_53,prcp_total,9,Riverside,-0.0057
+anomaly_no_wk52_53,prcp_total,9,Sacramento,0.0078
+anomaly_no_wk52_53,prcp_total,9,San Bernardino,0.0848
+anomaly_no_wk52_53,prcp_total,9,San Diego,0.0227
+anomaly_no_wk52_53,prcp_total,9,San Joaquin,-0.0041
+anomaly_no_wk52_53,prcp_total,9,Santa Clara,-0.0173
+anomaly_no_wk52_53,prcp_total,9,Shasta,0.0285
+anomaly_no_wk52_53,prcp_total,9,Solano,0.0264
+anomaly_no_wk52_53,prcp_total,9,Stanislaus,-0.0026
+anomaly_no_wk52_53,prcp_total,9,Sutter,0.0018
+anomaly_no_wk52_53,prcp_total,9,Tehama,0.0139
+anomaly_no_wk52_53,prcp_total,9,Tulare,-0.0544
+anomaly_no_wk52_53,prcp_total,9,Ventura,-0.0312
+anomaly_no_wk52_53,prcp_total,9,Yolo,-0.0121
+anomaly_no_wk52_53,prcp_total,9,Yuba,-0.0486
+raw,prcp_total,10,Butte,-0.2361
+raw,prcp_total,10,Colusa,-0.1004
+raw,prcp_total,10,Contra Costa,-0.1851
+raw,prcp_total,10,Fresno,-0.2549
+raw,prcp_total,10,Glenn,-0.186
+raw,prcp_total,10,Kern,-0.2647
+raw,prcp_total,10,Kings,-0.1665
+raw,prcp_total,10,Los Angeles,-0.3214
+raw,prcp_total,10,Madera,-0.1579
+raw,prcp_total,10,Merced,-0.1927
+raw,prcp_total,10,Orange,-0.24
+raw,prcp_total,10,Placer,-0.1967
+raw,prcp_total,10,Riverside,-0.1017
+raw,prcp_total,10,Sacramento,-0.2173
+raw,prcp_total,10,San Bernardino,-0.0361
+raw,prcp_total,10,San Diego,-0.1175
+raw,prcp_total,10,San Joaquin,-0.2544
+raw,prcp_total,10,Santa Clara,-0.1595
+raw,prcp_total,10,Shasta,-0.143
+raw,prcp_total,10,Solano,-0.085
+raw,prcp_total,10,Stanislaus,-0.3257
+raw,prcp_total,10,Sutter,-0.149
+raw,prcp_total,10,Tehama,-0.1152
+raw,prcp_total,10,Tulare,-0.2183
+raw,prcp_total,10,Ventura,-0.0837
+raw,prcp_total,10,Yolo,-0.1805
+raw,prcp_total,10,Yuba,-0.1414
+anomaly,prcp_total,10,Butte,0.0245
+anomaly,prcp_total,10,Colusa,-0.0007
+anomaly,prcp_total,10,Contra Costa,-0.0155
+anomaly,prcp_total,10,Fresno,-0.0092
+anomaly,prcp_total,10,Glenn,-0.0417
+anomaly,prcp_total,10,Kern,0.0076
+anomaly,prcp_total,10,Kings,-0.0279
+anomaly,prcp_total,10,Los Angeles,0.0085
+anomaly,prcp_total,10,Madera,-0.0158
+anomaly,prcp_total,10,Merced,-0.0264
+anomaly,prcp_total,10,Orange,-0.027
+anomaly,prcp_total,10,Placer,0.0087
+anomaly,prcp_total,10,Riverside,0.0306
+anomaly,prcp_total,10,Sacramento,-0.0097
+anomaly,prcp_total,10,San Bernardino,0.0454
+anomaly,prcp_total,10,San Diego,-0.0004
+anomaly,prcp_total,10,San Joaquin,-0.0119
+anomaly,prcp_total,10,Santa Clara,-0.0553
+anomaly,prcp_total,10,Shasta,-0.0167
+anomaly,prcp_total,10,Solano,0.0258
+anomaly,prcp_total,10,Stanislaus,0.0016
+anomaly,prcp_total,10,Sutter,0.0085
+anomaly,prcp_total,10,Tehama,0.0273
+anomaly,prcp_total,10,Tulare,-0.0304
+anomaly,prcp_total,10,Ventura,0.0129
+anomaly,prcp_total,10,Yolo,0.0246
+anomaly,prcp_total,10,Yuba,-0.0052
+anomaly_minus_mean,prcp_total,10,Butte,-0.1113
+anomaly_minus_mean,prcp_total,10,Colusa,-0.151
+anomaly_minus_mean,prcp_total,10,Contra Costa,-0.161
+anomaly_minus_mean,prcp_total,10,Fresno,-0.0977
+anomaly_minus_mean,prcp_total,10,Glenn,-0.1635
+anomaly_minus_mean,prcp_total,10,Kern,-0.1393
+anomaly_minus_mean,prcp_total,10,Kings,-0.235
+anomaly_minus_mean,prcp_total,10,Los Angeles,-0.1192
+anomaly_minus_mean,prcp_total,10,Madera,-0.1448
+anomaly_minus_mean,prcp_total,10,Merced,-0.1813
+anomaly_minus_mean,prcp_total,10,Orange,-0.2389
+anomaly_minus_mean,prcp_total,10,Placer,-0.1245
+anomaly_minus_mean,prcp_total,10,Riverside,-0.0802
+anomaly_minus_mean,prcp_total,10,Sacramento,-0.1337
+anomaly_minus_mean,prcp_total,10,San Bernardino,-0.0855
+anomaly_minus_mean,prcp_total,10,San Diego,-0.2143
+anomaly_minus_mean,prcp_total,10,San Joaquin,-0.1015
+anomaly_minus_mean,prcp_total,10,Santa Clara,-0.1277
+anomaly_minus_mean,prcp_total,10,Shasta,-0.1246
+anomaly_minus_mean,prcp_total,10,Solano,-0.156
+anomaly_minus_mean,prcp_total,10,Stanislaus,-0.0922
+anomaly_minus_mean,prcp_total,10,Sutter,-0.1783
+anomaly_minus_mean,prcp_total,10,Tehama,-0.1472
+anomaly_minus_mean,prcp_total,10,Tulare,-0.1341
+anomaly_minus_mean,prcp_total,10,Ventura,-0.2315
+anomaly_minus_mean,prcp_total,10,Yolo,-0.1371
+anomaly_minus_mean,prcp_total,10,Yuba,-0.1229
+anomaly_no_wk52_53,prcp_total,10,Butte,0.0249
+anomaly_no_wk52_53,prcp_total,10,Colusa,-0.0007
+anomaly_no_wk52_53,prcp_total,10,Contra Costa,-0.0067
+anomaly_no_wk52_53,prcp_total,10,Fresno,-0.0234
+anomaly_no_wk52_53,prcp_total,10,Glenn,-0.0344
+anomaly_no_wk52_53,prcp_total,10,Kern,0.0092
+anomaly_no_wk52_53,prcp_total,10,Kings,-0.0206
+anomaly_no_wk52_53,prcp_total,10,Los Angeles,0.0056
+anomaly_no_wk52_53,prcp_total,10,Madera,-0.0161
+anomaly_no_wk52_53,prcp_total,10,Merced,-0.0338
+anomaly_no_wk52_53,prcp_total,10,Orange,-0.0196
+anomaly_no_wk52_53,prcp_total,10,Placer,0.0088
+anomaly_no_wk52_53,prcp_total,10,Riverside,0.0426
+anomaly_no_wk52_53,prcp_total,10,Sacramento,-0.0113
+anomaly_no_wk52_53,prcp_total,10,San Bernardino,0.0485
+anomaly_no_wk52_53,prcp_total,10,San Diego,-0.0137
+anomaly_no_wk52_53,prcp_total,10,San Joaquin,-0.0161
+anomaly_no_wk52_53,prcp_total,10,Santa Clara,-0.056
+anomaly_no_wk52_53,prcp_total,10,Shasta,-0.017
+anomaly_no_wk52_53,prcp_total,10,Solano,0.0049
+anomaly_no_wk52_53,prcp_total,10,Stanislaus,0.0031
+anomaly_no_wk52_53,prcp_total,10,Sutter,0.002
+anomaly_no_wk52_53,prcp_total,10,Tehama,0.0278
+anomaly_no_wk52_53,prcp_total,10,Tulare,-0.0091
+anomaly_no_wk52_53,prcp_total,10,Ventura,-0.0022
+anomaly_no_wk52_53,prcp_total,10,Yolo,0.0217
+anomaly_no_wk52_53,prcp_total,10,Yuba,-0.0119
+raw,prcp_total,11,Butte,-0.2398
+raw,prcp_total,11,Colusa,-0.1067
+raw,prcp_total,11,Contra Costa,-0.1977
+raw,prcp_total,11,Fresno,-0.2544
+raw,prcp_total,11,Glenn,-0.1407
+raw,prcp_total,11,Kern,-0.2598
+raw,prcp_total,11,Kings,-0.1644
+raw,prcp_total,11,Los Angeles,-0.3357
+raw,prcp_total,11,Madera,-0.1457
+raw,prcp_total,11,Merced,-0.1813
+raw,prcp_total,11,Orange,-0.2408
+raw,prcp_total,11,Placer,-0.1778
+raw,prcp_total,11,Riverside,-0.0789
+raw,prcp_total,11,Sacramento,-0.2353
+raw,prcp_total,11,San Bernardino,-0.0987
+raw,prcp_total,11,San Diego,-0.1238
+raw,prcp_total,11,San Joaquin,-0.2357
+raw,prcp_total,11,Santa Clara,-0.1465
+raw,prcp_total,11,Shasta,-0.1692
+raw,prcp_total,11,Solano,-0.0977
+raw,prcp_total,11,Stanislaus,-0.306
+raw,prcp_total,11,Sutter,-0.1593
+raw,prcp_total,11,Tehama,-0.1071
+raw,prcp_total,11,Tulare,-0.1826
+raw,prcp_total,11,Ventura,-0.0886
+raw,prcp_total,11,Yolo,-0.2049
+raw,prcp_total,11,Yuba,-0.1165
+anomaly,prcp_total,11,Butte,-0.0607
+anomaly,prcp_total,11,Colusa,-0.0136
+anomaly,prcp_total,11,Contra Costa,-0.0389
+anomaly,prcp_total,11,Fresno,-0.03
+anomaly,prcp_total,11,Glenn,-0.0004
+anomaly,prcp_total,11,Kern,-0.0111
+anomaly,prcp_total,11,Kings,-0.0218
+anomaly,prcp_total,11,Los Angeles,-0.0245
+anomaly,prcp_total,11,Madera,-0.0131
+anomaly,prcp_total,11,Merced,-0.0147
+anomaly,prcp_total,11,Orange,-0.0126
+anomaly,prcp_total,11,Placer,0.0244
+anomaly,prcp_total,11,Riverside,0.0686
+anomaly,prcp_total,11,Sacramento,-0.0236
+anomaly,prcp_total,11,San Bernardino,-0.0229
+anomaly,prcp_total,11,San Diego,-0.0164
+anomaly,prcp_total,11,San Joaquin,0.002
+anomaly,prcp_total,11,Santa Clara,-0.0268
+anomaly,prcp_total,11,Shasta,-0.0767
+anomaly,prcp_total,11,Solano,0.0056
+anomaly,prcp_total,11,Stanislaus,0.0008
+anomaly,prcp_total,11,Sutter,-0.0242
+anomaly,prcp_total,11,Tehama,0.0366
+anomaly,prcp_total,11,Tulare,0.0194
+anomaly,prcp_total,11,Ventura,-0.0194
+anomaly,prcp_total,11,Yolo,-0.0236
+anomaly,prcp_total,11,Yuba,0.0164
+anomaly_minus_mean,prcp_total,11,Butte,-0.1182
+anomaly_minus_mean,prcp_total,11,Colusa,-0.1714
+anomaly_minus_mean,prcp_total,11,Contra Costa,-0.1414
+anomaly_minus_mean,prcp_total,11,Fresno,-0.1224
+anomaly_minus_mean,prcp_total,11,Glenn,-0.1428
+anomaly_minus_mean,prcp_total,11,Kern,-0.1342
+anomaly_minus_mean,prcp_total,11,Kings,-0.2537
+anomaly_minus_mean,prcp_total,11,Los Angeles,-0.1386
+anomaly_minus_mean,prcp_total,11,Madera,-0.1364
+anomaly_minus_mean,prcp_total,11,Merced,-0.1764
+anomaly_minus_mean,prcp_total,11,Orange,-0.242
+anomaly_minus_mean,prcp_total,11,Placer,-0.131
+anomaly_minus_mean,prcp_total,11,Riverside,-0.0563
+anomaly_minus_mean,prcp_total,11,Sacramento,-0.1389
+anomaly_minus_mean,prcp_total,11,San Bernardino,-0.1242
+anomaly_minus_mean,prcp_total,11,San Diego,-0.2328
+anomaly_minus_mean,prcp_total,11,San Joaquin,-0.1115
+anomaly_minus_mean,prcp_total,11,Santa Clara,-0.1459
+anomaly_minus_mean,prcp_total,11,Shasta,-0.1356
+anomaly_minus_mean,prcp_total,11,Solano,-0.1601
+anomaly_minus_mean,prcp_total,11,Stanislaus,-0.0794
+anomaly_minus_mean,prcp_total,11,Sutter,-0.1779
+anomaly_minus_mean,prcp_total,11,Tehama,-0.1547
+anomaly_minus_mean,prcp_total,11,Tulare,-0.1269
+anomaly_minus_mean,prcp_total,11,Ventura,-0.2373
+anomaly_minus_mean,prcp_total,11,Yolo,-0.1584
+anomaly_minus_mean,prcp_total,11,Yuba,-0.1491
+anomaly_no_wk52_53,prcp_total,11,Butte,-0.0618
+anomaly_no_wk52_53,prcp_total,11,Colusa,-0.0139
+anomaly_no_wk52_53,prcp_total,11,Contra Costa,-0.0313
+anomaly_no_wk52_53,prcp_total,11,Fresno,-0.0244
+anomaly_no_wk52_53,prcp_total,11,Glenn,0.0062
+anomaly_no_wk52_53,prcp_total,11,Kern,0.0016
+anomaly_no_wk52_53,prcp_total,11,Kings,-0.0071
+anomaly_no_wk52_53,prcp_total,11,Los Angeles,-0.018
+anomaly_no_wk52_53,prcp_total,11,Madera,-0.0133
+anomaly_no_wk52_53,prcp_total,11,Merced,-0.0289
+anomaly_no_wk52_53,prcp_total,11,Orange,-0.0126
+anomaly_no_wk52_53,prcp_total,11,Placer,0.0249
+anomaly_no_wk52_53,prcp_total,11,Riverside,0.0885
+anomaly_no_wk52_53,prcp_total,11,Sacramento,-0.0166
+anomaly_no_wk52_53,prcp_total,11,San Bernardino,-0.0191
+anomaly_no_wk52_53,prcp_total,11,San Diego,-0.0187
+anomaly_no_wk52_53,prcp_total,11,San Joaquin,-0.0001
+anomaly_no_wk52_53,prcp_total,11,Santa Clara,-0.0077
+anomaly_no_wk52_53,prcp_total,11,Shasta,-0.0781
+anomaly_no_wk52_53,prcp_total,11,Solano,-0.0015
+anomaly_no_wk52_53,prcp_total,11,Stanislaus,-0.0011
+anomaly_no_wk52_53,prcp_total,11,Sutter,-0.019
+anomaly_no_wk52_53,prcp_total,11,Tehama,0.0373
+anomaly_no_wk52_53,prcp_total,11,Tulare,0.047
+anomaly_no_wk52_53,prcp_total,11,Ventura,-0.0113
+anomaly_no_wk52_53,prcp_total,11,Yolo,-0.0132
+anomaly_no_wk52_53,prcp_total,11,Yuba,-0.007
+raw,prcp_total,12,Butte,-0.1873
+raw,prcp_total,12,Colusa,-0.0989
+raw,prcp_total,12,Contra Costa,-0.193
+raw,prcp_total,12,Fresno,-0.2688
+raw,prcp_total,12,Glenn,-0.1307
+raw,prcp_total,12,Kern,-0.2364
+raw,prcp_total,12,Kings,-0.1352
+raw,prcp_total,12,Los Angeles,-0.312
+raw,prcp_total,12,Madera,-0.1446
+raw,prcp_total,12,Merced,-0.1531
+raw,prcp_total,12,Orange,-0.245
+raw,prcp_total,12,Placer,-0.1439
+raw,prcp_total,12,Riverside,-0.1107
+raw,prcp_total,12,Sacramento,-0.2053
+raw,prcp_total,12,San Bernardino,-0.0819
+raw,prcp_total,12,San Diego,-0.0806
+raw,prcp_total,12,San Joaquin,-0.2189
+raw,prcp_total,12,Santa Clara,-0.1254
+raw,prcp_total,12,Shasta,-0.1468
+raw,prcp_total,12,Solano,-0.0864
+raw,prcp_total,12,Stanislaus,-0.2933
+raw,prcp_total,12,Sutter,-0.133
+raw,prcp_total,12,Tehama,-0.1241
+raw,prcp_total,12,Tulare,-0.1713
+raw,prcp_total,12,Ventura,-0.0928
+raw,prcp_total,12,Yolo,-0.1942
+raw,prcp_total,12,Yuba,-0.076
+anomaly,prcp_total,12,Butte,-0.0265
+anomaly,prcp_total,12,Colusa,-0.017
+anomaly,prcp_total,12,Contra Costa,-0.03
+anomaly,prcp_total,12,Fresno,-0.0526
+anomaly,prcp_total,12,Glenn,-0.0178
+anomaly,prcp_total,12,Kern,0.0039
+anomaly,prcp_total,12,Kings,0.0015
+anomaly,prcp_total,12,Los Angeles,0.0297
+anomaly,prcp_total,12,Madera,-0.0015
+anomaly,prcp_total,12,Merced,0.0094
+anomaly,prcp_total,12,Orange,-0.0375
+anomaly,prcp_total,12,Placer,0.032
+anomaly,prcp_total,12,Riverside,0.0301
+anomaly,prcp_total,12,Sacramento,-0.0162
+anomaly,prcp_total,12,San Bernardino,0.01
+anomaly,prcp_total,12,San Diego,0.0483
+anomaly,prcp_total,12,San Joaquin,0.0181
+anomaly,prcp_total,12,Santa Clara,-0.0234
+anomaly,prcp_total,12,Shasta,-0.0658
+anomaly,prcp_total,12,Solano,0.0084
+anomaly,prcp_total,12,Stanislaus,-0.0139
+anomaly,prcp_total,12,Sutter,-0.0075
+anomaly,prcp_total,12,Tehama,-0.0138
+anomaly,prcp_total,12,Tulare,0.0133
+anomaly,prcp_total,12,Ventura,-0.0127
+anomaly,prcp_total,12,Yolo,-0.0246
+anomaly,prcp_total,12,Yuba,0.057
+anomaly_minus_mean,prcp_total,12,Butte,-0.1121
+anomaly_minus_mean,prcp_total,12,Colusa,-0.1521
+anomaly_minus_mean,prcp_total,12,Contra Costa,-0.1525
+anomaly_minus_mean,prcp_total,12,Fresno,-0.1296
+anomaly_minus_mean,prcp_total,12,Glenn,-0.1546
+anomaly_minus_mean,prcp_total,12,Kern,-0.1107
+anomaly_minus_mean,prcp_total,12,Kings,-0.2345
+anomaly_minus_mean,prcp_total,12,Los Angeles,-0.1013
+anomaly_minus_mean,prcp_total,12,Madera,-0.1334
+anomaly_minus_mean,prcp_total,12,Merced,-0.1482
+anomaly_minus_mean,prcp_total,12,Orange,-0.2416
+anomaly_minus_mean,prcp_total,12,Placer,-0.1017
+anomaly_minus_mean,prcp_total,12,Riverside,-0.0736
+anomaly_minus_mean,prcp_total,12,Sacramento,-0.1299
+anomaly_minus_mean,prcp_total,12,San Bernardino,-0.1241
+anomaly_minus_mean,prcp_total,12,San Diego,-0.2234
+anomaly_minus_mean,prcp_total,12,San Joaquin,-0.1067
+anomaly_minus_mean,prcp_total,12,Santa Clara,-0.1344
+anomaly_minus_mean,prcp_total,12,Shasta,-0.1152
+anomaly_minus_mean,prcp_total,12,Solano,-0.1585
+anomaly_minus_mean,prcp_total,12,Stanislaus,-0.0875
+anomaly_minus_mean,prcp_total,12,Sutter,-0.1655
+anomaly_minus_mean,prcp_total,12,Tehama,-0.1622
+anomaly_minus_mean,prcp_total,12,Tulare,-0.1444
+anomaly_minus_mean,prcp_total,12,Ventura,-0.2332
+anomaly_minus_mean,prcp_total,12,Yolo,-0.1619
+anomaly_minus_mean,prcp_total,12,Yuba,-0.1067
+anomaly_no_wk52_53,prcp_total,12,Butte,-0.027
+anomaly_no_wk52_53,prcp_total,12,Colusa,-0.0174
+anomaly_no_wk52_53,prcp_total,12,Contra Costa,-0.0188
+anomaly_no_wk52_53,prcp_total,12,Fresno,-0.0496
+anomaly_no_wk52_53,prcp_total,12,Glenn,-0.0185
+anomaly_no_wk52_53,prcp_total,12,Kern,0.006
+anomaly_no_wk52_53,prcp_total,12,Kings,-0.0053
+anomaly_no_wk52_53,prcp_total,12,Los Angeles,0.0337
+anomaly_no_wk52_53,prcp_total,12,Madera,-0.0016
+anomaly_no_wk52_53,prcp_total,12,Merced,0.0086
+anomaly_no_wk52_53,prcp_total,12,Orange,-0.0527
+anomaly_no_wk52_53,prcp_total,12,Placer,0.0326
+anomaly_no_wk52_53,prcp_total,12,Riverside,0.048
+anomaly_no_wk52_53,prcp_total,12,Sacramento,-0.009
+anomaly_no_wk52_53,prcp_total,12,San Bernardino,0.0096
+anomaly_no_wk52_53,prcp_total,12,San Diego,0.026
+anomaly_no_wk52_53,prcp_total,12,San Joaquin,0.0217
+anomaly_no_wk52_53,prcp_total,12,Santa Clara,-0.0195
+anomaly_no_wk52_53,prcp_total,12,Shasta,-0.067
+anomaly_no_wk52_53,prcp_total,12,Solano,0.0115
+anomaly_no_wk52_53,prcp_total,12,Stanislaus,-0.014
+anomaly_no_wk52_53,prcp_total,12,Sutter,-0.0005
+anomaly_no_wk52_53,prcp_total,12,Tehama,-0.0141
+anomaly_no_wk52_53,prcp_total,12,Tulare,0.0233
+anomaly_no_wk52_53,prcp_total,12,Ventura,-0.0017
+anomaly_no_wk52_53,prcp_total,12,Yolo,-0.0143
+anomaly_no_wk52_53,prcp_total,12,Yuba,0.0417

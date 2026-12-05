@@ -1,0 +1,5 @@
+S2 run-time guard (STAGE1_PROPOSAL.md section 7; DEVIATIONS.md D4, D11, D21)
+first S2 fold: S2_SW (separate lag copies), season 2006 held out
+fold time, seconds: 41.3
+projection for 40 fits, hours: 0.46
+decision: OK: projection within 2 hours; run S2

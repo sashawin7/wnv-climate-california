@@ -1,0 +1,13 @@
+Stage 1 timed test fit, GAM family. Time and convergence only: no predictions, scores,
+coefficients or summaries were computed or saved.
+date: 2026-11-28 14:25:10 CST
+model: G+W at h = 1 (slowest proposed GAM): S terms + s(own1) + s(own4) + s(nb4) +
+       te(T,L) + te(H,L) + te(P,L), lags 1-16, separate lag copies; mgcv::bam, nb(),
+       fREML, discrete = TRUE, nthreads = 12
+training seasons: 2007-2025 (19 seasons), weeks 22-44
+rows: 25346; counties: 58
+read CSV, elapsed seconds: 0.1
+build features, elapsed seconds: 0.4
+model fit, elapsed seconds: 9.9
+fit converged (mgcv flag): TRUE; warnings during fit: 0
+R: R version 4.6.0 (2026-04-24 ucrt); mgcv 1.9.4; cores available: 14

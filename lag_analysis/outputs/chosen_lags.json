@@ -1,0 +1,186 @@
+{
+  "description": "Chosen weather lags for WNV visualizations (not used by modeling). Lag k = weather from k weeks before the week a case was reported. Rebuild with: python lag_analysis/lag_correlation.py",
+  "generated": "2026-11-13",
+  "source": "data/processed/ca_wnv_weather_weekly.csv",
+  "case_years_used": [
+    2006,
+    2025
+  ],
+  "excluded_year": 2026,
+  "choice_version": "anomaly",
+  "min_case_weeks_per_county": 20,
+  "counties_in_per_county_summary": [
+    "Butte",
+    "Colusa",
+    "Contra Costa",
+    "Fresno",
+    "Glenn",
+    "Kern",
+    "Kings",
+    "Los Angeles",
+    "Madera",
+    "Merced",
+    "Orange",
+    "Placer",
+    "Riverside",
+    "Sacramento",
+    "San Bernardino",
+    "San Diego",
+    "San Joaquin",
+    "Santa Clara",
+    "Shasta",
+    "Solano",
+    "Stanislaus",
+    "Sutter",
+    "Tehama",
+    "Tulare",
+    "Ventura",
+    "Yolo",
+    "Yuba"
+  ],
+  "lags": {
+    "tavg": 8,
+    "sph": 8,
+    "prcp_total": 8
+  },
+  "details": {
+    "tavg": {
+      "lag_weeks": 8,
+      "basis": "biological default (no meaningful correlation)",
+      "meaningful_relationship": false,
+      "label": "Average temperature",
+      "unit": "°C",
+      "anomaly_corr_at_lag": 0.009,
+      "anomaly_ci95_at_lag": [
+        -0.006,
+        0.023
+      ],
+      "anomaly_peak_lag": 10,
+      "anomaly_peak_abs_corr": 0.017,
+      "anomaly_tied_lags": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "plausible_window_weeks": [
+        6,
+        10
+      ],
+      "reason": "No lag from 0 to 12 weeks shows a meaningful seasonally adjusted correlation (peak |rho| = 0.017 at lag 10; all lags statistically tied), so the data cannot choose. Using the biologically expected lag of 8 weeks.",
+      "biology": "Warmth speeds virus replication in mosquitoes and bird-mosquito amplification. Published temperature effects peak about 2-4 weeks before symptom onset; plus about 5 weeks from onset to CDPH report -> about 8 weeks.",
+      "raw_peak_lag": 9,
+      "raw_peak_corr": 0.261,
+      "raw_tied_lags": [
+        8,
+        9,
+        10
+      ],
+      "no_wk52_53_meaningful": false,
+      "minus_mean_peak_lag": 3
+    },
+    "sph": {
+      "lag_weeks": 8,
+      "basis": "biological default (no meaningful correlation)",
+      "meaningful_relationship": false,
+      "label": "Humidity (specific)",
+      "unit": "g/kg",
+      "anomaly_corr_at_lag": 0.003,
+      "anomaly_ci95_at_lag": [
+        -0.015,
+        0.022
+      ],
+      "anomaly_peak_lag": 7,
+      "anomaly_peak_abs_corr": 0.008,
+      "anomaly_tied_lags": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "plausible_window_weeks": [
+        6,
+        10
+      ],
+      "reason": "No lag from 0 to 12 weeks shows a meaningful seasonally adjusted correlation (peak |rho| = 0.008 at lag 7; all lags statistically tied), so the data cannot choose. Using the biologically expected lag of 8 weeks.",
+      "biology": "Acts through mosquito survival and activity, on the same transmission-plus-reporting timeline as temperature -> about 8 weeks.",
+      "raw_peak_lag": 9,
+      "raw_peak_corr": 0.174,
+      "raw_tied_lags": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "no_wk52_53_meaningful": false,
+      "minus_mean_peak_lag": 7
+    },
+    "prcp_total": {
+      "lag_weeks": 8,
+      "basis": "biological default (no meaningful correlation)",
+      "meaningful_relationship": false,
+      "label": "Total precipitation",
+      "unit": "mm/week",
+      "anomaly_corr_at_lag": 0.002,
+      "anomaly_ci95_at_lag": [
+        -0.009,
+        0.013
+      ],
+      "anomaly_peak_lag": 4,
+      "anomaly_peak_abs_corr": 0.007,
+      "anomaly_tied_lags": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "plausible_window_weeks": [
+        6,
+        10
+      ],
+      "reason": "No lag from 0 to 12 weeks shows a meaningful seasonally adjusted correlation (peak |rho| = 0.007 at lag 4; all lags statistically tied), so the data cannot choose. Using the biologically expected lag of 8 weeks.",
+      "biology": "Acts through larval habitat (standing water, about 1-2 weeks from egg to adult). Published precipitation effect about 3 weeks before onset; plus about 5 weeks to report -> about 8 weeks.",
+      "raw_peak_lag": 10,
+      "raw_peak_corr": -0.146,
+      "raw_tied_lags": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "no_wk52_53_meaningful": false,
+      "minus_mean_peak_lag": 11
+    }
+  }
+}

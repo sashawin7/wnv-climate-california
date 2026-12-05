@@ -1,0 +1,27 @@
+MANIFEST for stage1 - written 2026-11-28T20:26:21+00:00
+Paths relative to model_forecast/. Not listed: .cache/ (tool caches).
+
+     bytes  modified_utc               sha256                                                            path
+      8019  2026-11-28T20:21:43+00:00  09c5fe1a4bc27fc6bd7cd4bac46ec4f3d995bca0315dad453c5b77902b49ed37  ANALYSIS_PLAN.md
+     36523  2026-11-28T20:25:23+00:00  165c714d1a630bd2e00c37bcea89e0b0794aafc42333741de3de6adad49917b9  STAGE1_PROPOSAL.md
+      2288  2026-11-28T20:25:23+00:00  8d4b46ef034699e9aad90d520d7de342c29a418be57f484c71412d852c6c209b  DEVIATIONS.md
+       826  2026-11-28T20:24:23+00:00  06b3ced14f0103a3fbeaf6152df25f6d0f15d9118d159cc7de07a67ddc0e3efc  README.md
+      1601  2026-11-28T20:25:23+00:00  ebe6c8d78c95f254826ac131ed31d4f6d3a39355f1e5cd0d787842aa97ff06ca  run_all
+     23245  2026-11-28T20:18:18+00:00  8c2305d64120b2348fd1cc1f62cd4474e802cdf80550e78b9bded045802d2c09  src/stage1_data_review.py
+      4646  2026-11-28T20:19:37+00:00  f039e83b3aedb99dc3db0f3f360938714906cd588c7c5474016c2657478c7c9e  src/stage1_timed_fit_gam.R
+      1951  2026-11-28T20:24:23+00:00  f9a6bf9b9af42be2f62d028b3e92113ebbc3977a546c8d1ebca7ed435a7ff949  src/write_manifest.py
+      2392  2026-11-28T20:25:49+00:00  4ce0c2f5bfd3d92c497701645e6ce84e8d02d16face8301eddc658fc5c06331f  outputs/environment/python_packages.txt
+        15  2026-11-28T20:25:49+00:00  d02194b246c67f83b1f04b5702bdf7d0d1662dcc86fe203f649efc7e8230d672  outputs/environment/python_version.txt
+       774  2026-11-28T20:25:50+00:00  24093f57b73a81c588ff151486e8860945f4076a053f91c753ef38ede0de38a9  outputs/environment/R_sessionInfo.txt
+      3940  2026-11-28T20:25:52+00:00  16b14485acad5720c3fee3d28f8f2f70459d8e250f4c1fa9a4d05ba49b6d34b0  outputs/stage1/acf_by_county.csv
+       407  2026-11-28T20:25:52+00:00  79ef2e61be84274b26c61fa85742fca9bb3603edf364664bde03f09f71d37bde  outputs/stage1/acf_summary.csv
+      4914  2026-11-28T20:25:51+00:00  156accd9d321ce4776532742f112a683ccabef074ba199148dcfa0511b21afe2  outputs/stage1/adjacency.csv
+      9862  2026-11-28T20:26:20+00:00  fd1b74b1042b929a995ff58e6e2d585a8924c8d198132dc655b8978d46f9278a  outputs/stage1/data_review_log.txt
+       563  2026-11-28T20:26:20+00:00  c445ab77b5157a2c27b501e56592e37319dfe3573e646ec73f9f427e7124e716  outputs/stage1/feature_coverage.csv
+       311  2026-11-28T20:26:20+00:00  3ee5d19008885b9f0975bde9a546c92cb0ecac1788c47e8cc00cd1d3823b3a75  outputs/stage1/neighbour_relation.csv
+       272  2026-11-28T20:26:20+00:00  e8860755af2972f28f6c2070c1b9dbb285bd4b1e28457a420958d89bc6e15b96  outputs/stage1/onseason_share_by_year.csv
+       278  2026-11-28T20:26:20+00:00  f618fbb6f7a104b61c6c75c30f965873eff61c099c3b30defc7e84954b9b1e57  outputs/stage1/provenance.json
+       812  2026-11-28T20:25:52+00:00  805b9a3a7888dcddf2401268dd7539c282d985917e02a557c881aafa6f31bea1  outputs/stage1/recent_cases_nonzero.csv
+      5741  2026-11-28T20:25:48+00:00  8f47d8141f5641fa1f214153ffaa405380aea44e761b6381831d5df6baa90b2f  outputs/stage1/REPORT.md
+       263  2026-11-28T20:25:51+00:00  2a74ffa6f253247181efdeda77ef8414f1ee9e201705890aace3b2e350b01adb  outputs/stage1/season_totals.csv
+       699  2026-11-28T20:25:10+00:00  8d50976c74db189fe33f79f0c6ab09cd4c0ebb66ac3f7a53eb24a6991afd1db9  outputs/stage1/timed_fit_gam.txt

@@ -1,0 +1,18 @@
+MANIFEST for figure6_v2 (DEVIATIONS.md D23) - written 2026-11-14T20:33:14+00:00
+Descriptive Figure 6; not pre-specified. Paths relative to model_prediction/. Timestamps are last-modified, UTC.
+
+New files:
+     bytes  modified_utc               sha256                                                            path
+     17024  2026-11-14T20:32:35+00:00  540dd1d514669be08aed06fe2066e63fdc41a9fe9e05e4563262264404f70f4d  src/v2_figure6.py
+      1975  2026-11-14T20:33:13+00:00  38847dab6ecbe0cc2440d918b85a2f59321915681c6ba800585ab1e82d2c2fe8  outputs/figure6_v2/fig6_data.csv
+       647  2026-11-14T20:33:13+00:00  7b0b50ab3782c3b1166c4bb040360342045fd20425eae3da343eaded37ec3584  outputs/figure6_v2/fig6_summary.csv
+    502844  2026-11-14T20:33:14+00:00  841c567ee8a1970118edd7f368bfc231975c9fb2a58ee01cba8db1c6a8985258  outputs/figures_v2/fig6_slide.png
+     22176  2026-11-14T20:33:14+00:00  f07d30893f58b2efe0c07f93510c598c060d0e4e011b00789d6d697c876cd001  outputs/figures_v2/fig6_slide.svg
+    618285  2026-11-14T20:33:14+00:00  4488539d4adaa8a211cd1599ca86b6b0b7d578f6189f8b7048371ec49d626390  outputs/figures_v2/fig6_absolute_scores.png
+     38548  2026-11-14T20:33:14+00:00  9b7c4ef04da57189fcbd377409c34b3c7c4af569089d9bc7f70ca9ccc1554fd6  outputs/figures_v2/fig6_absolute_scores.svg
+
+Existing files edited for D23 (state at the time of writing):
+     bytes  modified_utc               sha256                                                            path
+     42351  2026-11-14T20:28:31+00:00  689590e37b153cbab0f2779782583a90a6ffb149c405068181e350b24a2f1ac2  DEVIATIONS.md
+      8566  2026-11-14T20:33:12+00:00  258202d99e9f1f1a17afeb2177e2936aba5baf2a83b52eae875dbf2956858233  run_all
+     12221  2026-11-14T20:33:12+00:00  8a5b60169aabf90d5c8a1e292c588520392d7285d9eda6715dc034a9f50b0caf  outputs/figures_v2/CAPTIONS.md

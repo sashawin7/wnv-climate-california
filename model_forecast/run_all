@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# Rebuild everything in model_forecast/ from the processed CSV. Run from anywhere:
+#   bash model_forecast/run_all
+# Options:  STAGES="1"        which stages to run (only Stage 1 exists so far)
+#           RUN_TIMED_FIT=1   also re-run the Stage 1 timed test fit (DEVIATIONS.md D1);
+#                             off by default, since only one timed fit per family is allowed
+# Inputs (read only): data/processed/ca_wnv_weather_weekly.csv, data/raw/ca_counties.gpkg.
+# Tool caches go in model_forecast/.cache/.
+set -euo pipefail
+MF="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$MF"
+PY="${PY:-$MF/../.venv/Scripts/python.exe}"          # project .venv, used read-only
+[ -x "$PY" ] || PY="$MF/../.venv/bin/python"
+RSCRIPT="${RSCRIPT:-Rscript}"
+command -v "$RSCRIPT" >/dev/null 2>&1 || RSCRIPT="/c/Program Files/R/R-4.6.0/bin/Rscript"
+STAGES="${STAGES:-1}"
+want() { case " $STAGES " in *" $1 "*) return 0 ;; *) return 1 ;; esac; }
+mkdir -p .cache/rtmp outputs/environment outputs/stage1
+export TMPDIR="$MF/.cache/rtmp" PYTHONDONTWRITEBYTECODE=1
+
+"$PY" -m pip freeze --disable-pip-version-check > outputs/environment/python_packages.txt
+"$PY" --version > outputs/environment/python_version.txt
+"$RSCRIPT" --vanilla -e 'suppressPackageStartupMessages({library(mgcv); library(data.table)}); writeLines(capture.output(sessionInfo()), "outputs/environment/R_sessionInfo.txt")'
+
+if want 1; then
+  "$PY" src/stage1_data_review.py
+  [ "${RUN_TIMED_FIT:-0}" = "1" ] && "$RSCRIPT" --vanilla src/stage1_timed_fit_gam.R
+  "$PY" src/write_manifest.py stage1
+fi

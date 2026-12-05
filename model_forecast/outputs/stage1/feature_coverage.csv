@@ -1,0 +1,7 @@
+set,h,scored_county_weeks,with_all_case_features,with_weather_lags_h_to_16,weather_lags_used,latest_case_week_used_for_week_t,earliest_week_reached_for_week_22
+2006-2025,1,26680,26680,26680,1-16 (16 lags),t-1,18
+2006-2025,2,26680,26680,26680,2-16 (15 lags),t-2,17
+2006-2025,4,26680,26680,26680,4-16 (13 lags),t-4,15
+2026 final test,1,812,rows exist,1,1-16,2026 weeks 22-35: cases up to week 34,6
+2026 final test,2,812,rows exist,1,2-16,2026 weeks 22-35: cases up to week 33,6
+2026 final test,4,812,rows exist,1,4-16,2026 weeks 22-35: cases up to week 31,6

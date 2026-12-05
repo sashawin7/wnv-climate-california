@@ -1,0 +1,2 @@
+"model","season","n_train","n_test","converged","c1_fallback_discrete_false","discrete","n_warnings","warnings","c2_action","k_used","theta","edf_total","n_coef","fit_seconds","fold_seconds","finished_at"
+"S2_S",2015,25346,1334,TRUE,FALSE,TRUE,1,"model has repeated 1-d smooths of same variable.","doubled: s(week) | still flagged after doubling: s(week)","week=20;fs=-",0.465681831981546,120.699794926758,310,2.8,3.9,"2026-11-13 18:36:13"

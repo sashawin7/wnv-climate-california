@@ -1,0 +1,2 @@
+model,season,status,maxabs_mu,maxabs_theta,maxabs_logscore,maxabs_crps,maxabs_F_y,maxabs_F_ym1,maxabs_q05,maxabs_q25,maxabs_q75,maxabs_q95,maxrel_mu,maxabs_draws,season_logscore_saved,season_logscore_refit,c2_action_same
+SW,2014,compared,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.4732942353086145,-0.4732942353086145,True

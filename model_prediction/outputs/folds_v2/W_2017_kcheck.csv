@@ -1,0 +1,5 @@
+"model","season","term","kprime","edf","kindex","pvalue","rule","flag","stage"
+"W",2017,"s(county)",58,46.2289902059323,NA,NA,"not applicable",FALSE,"initial"
+"W",2017,"te(Tm,LmT)",24,13.0474156624287,NA,NA,"edf>=0.9k'",FALSE,"initial"
+"W",2017,"te(Hm,LmH)",24,9.93479077817768,NA,NA,"edf>=0.9k'",FALSE,"initial"
+"W",2017,"te(Pm,LmP)",24,8.76510559472645,NA,NA,"edf>=0.9k'",FALSE,"initial"

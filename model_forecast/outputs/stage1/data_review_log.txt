@@ -1,0 +1,96 @@
+== 1. Data ==
+File: data/processed/ca_wnv_weather_weekly.csv  SHA-256 a7ebb9a0e0b4982356761941513759d2163814949dd69881b2c375d3ce82971e
+Rows 62814; counties 58; weeks per county [1083]; first 2006-01-01, last 2026-09-27
+Gaps in the weekly series: 0. Years with MMWR week 53: [2008, 2014, 2020, 2025]
+Last 2026 week in the file: 39 (2026 case values are not read in Stage 1)
+On-season county-weeks 2006-2025 (weeks 22-44): 26680; cases 5254; zero share 92.2%; max weekly county count 40
+  share of 2006-2025 cases in weeks 1-18: 0.0%
+  share of 2006-2025 cases in weeks 19-21: 0.0%
+  share of 2006-2025 cases in weeks 22-44: 80.6%
+  share of 2006-2025 cases in weeks 45-53: 19.3%
+Counties with no on-season case 2006-2025: 8: Alpine, Del Norte, Lassen, Mariposa, Plumas, San Benito, Sierra, Trinity
+Counties with cases in <=2 seasons (incl. zero): 17
+Top 11 counties' share of on-season cases: 80.5%
+Statewide on-season totals: min 86 (2025), median 221, max 694 (2014)
+== 2. County adjacency (queen contiguity, shared boundary point or edge) ==
+Source: data/raw/ca_counties.gpkg (Census cartographic boundary 2023, 1:500k, built by the project pipeline from cb_2023_us_county_500k.zip); SHA-256 0940547311ac2526629330290590021015293271ee88c1ebe5ad54df972d7cbe
+Pairs (each direction): 278; symmetric: True
+Neighbours per county: min 2 (Del Norte, Imperial, Marin), median 5, max 8 (Fresno, Kern, Sacramento)
+Counties with no neighbour: 0
+Differences with a 100 m tolerance: {'Merced': ['Tuolumne'], 'San Joaquin': ['Santa Clara'], 'Santa Clara': ['San Joaquin'], 'Tuolumne': ['Merced']}
+Graph connected (every county reachable): True
+San Francisco's neighbours: ['Alameda', 'Marin', 'San Mateo']; Marin's: ['San Francisco', 'Sonoma']
+
+== 3. How often recent cases are nonzero (on-season county-weeks 2006-2025) ==
+own1 = the county's count in week t-h (the latest week known); own4 = its sum over weeks t-h-3..t-h; nb1/nb4 = the same summed over adjacent counties.
+  h=1 own1: nonzero   7.4% of county-weeks (top11  25.1%, other  3.9%, no-case  0.0%);  44.3% of case weeks had it nonzero; P(case|>0) 46.8% vs P(case|=0)  4.7%
+  h=1 own4: nonzero  14.9% of county-weeks (top11  43.4%, other  9.9%, no-case  0.0%);  69.8% of case weeks had it nonzero; P(case|>0) 36.5% vs P(case|=0)  2.8%
+  h=1 nb1: nonzero  28.4% of county-weeks (top11  42.0%, other 26.9%, no-case 16.9%);  69.6% of case weeks had it nonzero; P(case|>0) 19.1% vs P(case|=0)  3.3%
+  h=1 nb4: nonzero  43.2% of county-weeks (top11  56.7%, other 42.1%, no-case 30.2%);  87.1% of case weeks had it nonzero; P(case|>0) 15.7% vs P(case|=0)  1.8%
+  h=2 own1: nonzero   6.9% of county-weeks (top11  23.4%, other  3.7%, no-case  0.0%);  41.3% of case weeks had it nonzero; P(case|>0) 46.5% vs P(case|=0)  4.9%
+  h=2 own4: nonzero  13.7% of county-weeks (top11  40.0%, other  9.1%, no-case  0.0%);  65.4% of case weeks had it nonzero; P(case|>0) 37.2% vs P(case|=0)  3.1%
+  h=2 nb1: nonzero  26.7% of county-weeks (top11  39.1%, other 25.3%, no-case 16.2%);  67.0% of case weeks had it nonzero; P(case|>0) 19.5% vs P(case|=0)  3.5%
+  h=2 nb4: nonzero  40.0% of county-weeks (top11  52.6%, other 38.9%, no-case 27.9%);  82.9% of case weeks had it nonzero; P(case|>0) 16.1% vs P(case|=0)  2.2%
+  h=4 own1: nonzero   5.9% of county-weeks (top11  20.1%, other  3.1%, no-case  0.0%);  34.5% of case weeks had it nonzero; P(case|>0) 45.6% vs P(case|=0)  5.4%
+  h=4 own4: nonzero  11.1% of county-weeks (top11  32.9%, other  7.3%, no-case  0.0%);  53.4% of case weeks had it nonzero; P(case|>0) 37.4% vs P(case|=0)  4.1%
+  h=4 nb1: nonzero  22.7% of county-weeks (top11  32.8%, other 21.7%, no-case 14.0%);  57.1% of case weeks had it nonzero; P(case|>0) 19.5% vs P(case|=0)  4.3%
+  h=4 nb4: nonzero  33.5% of county-weeks (top11  44.5%, other 32.4%, no-case 23.3%);  72.1% of case weeks had it nonzero; P(case|>0) 16.7% vs P(case|=0)  3.3%
+
+== 4. Autocorrelation of weekly cases within county, lags 1-8 ==
+Pearson correlation of log(1+cases) in week t (t in weeks 22-44) with week t-k, within county, pooled over 2006-2025. 'Deseasonalized' first subtracts the county's 2006-2025 mean for that MMWR week from both. Counties with >=50 on-season cases.
+Counties included: 21
+  lag 1: raw median 0.33 [0.13, 0.74]; deseasonalized median 0.23 [0.05, 0.69]
+  lag 2: raw median 0.31 [0.10, 0.75]; deseasonalized median 0.24 [-0.06, 0.68]
+  lag 3: raw median 0.31 [0.07, 0.73]; deseasonalized median 0.22 [-0.03, 0.69]
+  lag 4: raw median 0.24 [-0.00, 0.67]; deseasonalized median 0.18 [-0.05, 0.62]
+  lag 5: raw median 0.19 [0.03, 0.62]; deseasonalized median 0.14 [0.01, 0.59]
+  lag 6: raw median 0.17 [0.02, 0.61]; deseasonalized median 0.13 [0.00, 0.52]
+  lag 7: raw median 0.11 [-0.00, 0.54]; deseasonalized median 0.08 [-0.04, 0.44]
+  lag 8: raw median 0.06 [-0.03, 0.51]; deseasonalized median 0.05 [-0.07, 0.41]
+  Top 11 counties, lags 1/2/4 (raw | deseasonalized):
+    Butte           0.44 0.46 0.26 | 0.28 0.33 0.22
+    Fresno          0.33 0.29 0.23 | 0.22 0.18 0.12
+    Kern            0.58 0.54 0.50 | 0.50 0.45 0.42
+    Los Angeles     0.74 0.75 0.67 | 0.59 0.62 0.53
+    Orange          0.73 0.72 0.66 | 0.69 0.68 0.62
+    Riverside       0.70 0.69 0.60 | 0.62 0.62 0.55
+    Sacramento      0.31 0.24 0.37 | 0.23 0.16 0.33
+    San Bernardino  0.49 0.48 0.43 | 0.40 0.39 0.34
+    San Joaquin     0.19 0.10 0.13 | 0.06 -0.06 -0.01
+    Stanislaus      0.37 0.40 0.27 | 0.17 0.24 0.11
+    Tulare          0.24 0.20 0.15 | 0.12 0.09 0.06
+
+== 5. County counts vs adjacent counties' recent counts ==
+Correlation of log(1+cases in week t) with log(1+sum of adjacent counties' cases over weeks t-h-3..t-h), pooled over all 58 counties' on-season weeks; and with the county's own window. 'Deseasonalized' uses each county's MMWR-week anomaly of log(1+weekly cases) for the outcome, and the mean of the neighbours' anomalies over the same window for the predictor.
+  h=1: raw r neighbours 0.35, own 0.62; deseasonalized neighbours 0.28, own 0.48; own vs neighbour windows r 0.50
+        when own window = 0 (n=22716): P(case) 5.7% if neighbours >0 vs 1.2% if neighbours = 0
+  h=2: raw r neighbours 0.33, own 0.59; deseasonalized neighbours 0.25, own 0.45; own vs neighbour windows r 0.50
+        when own window = 0 (n=23031): P(case) 6.4% if neighbours >0 vs 1.5% if neighbours = 0
+  h=4: raw r neighbours 0.28, own 0.51; deseasonalized neighbours 0.20, own 0.36; own vs neighbour windows r 0.50
+        when own window = 0 (n=23715): P(case) 8.1% if neighbours >0 vs 2.6% if neighbours = 0
+
+== 6. How many county-weeks each horizon's features cover ==
+  2006-2025, h=1: 26680 scored county-weeks; case features 26680; weather lags 1-16 (16 lags); t-1; earliest week reached 18
+  2006-2025, h=2: 26680 scored county-weeks; case features 26680; weather lags 2-16 (15 lags); t-2; earliest week reached 17
+  2006-2025, h=4: 26680 scored county-weeks; case features 26680; weather lags 4-16 (13 lags); t-4; earliest week reached 15
+  2026 final test, h=1: 812 scored county-weeks; case features rows exist; weather lags 1-16; 2026 weeks 22-35: cases up to week 34; earliest week reached 6
+  2026 final test, h=2: 812 scored county-weeks; case features rows exist; weather lags 2-16; 2026 weeks 22-35: cases up to week 33; earliest week reached 6
+  2026 final test, h=4: 812 scored county-weeks; case features rows exist; weather lags 4-16; 2026 weeks 22-35: cases up to week 31; earliest week reached 6
+
+== 7. Things that could break a model ==
+(a) 8 counties never had an on-season case; with one season held out, 8-10 counties have zero training cases. A free per-county parameter (fixed effect; hhh4 'fe' county intercepts) would diverge to -infinity; shrunk (random) county effects are needed in G, S and H; for L the county category with no positive rows can only be split off as 'all zeros'.
+    Forward-in-time folds (test 2011-2025): 8-18 counties have zero training cases (2011 fold trains on 2006-2010 only).
+(b) Counties all of whose neighbours had no on-season case: none
+    No-case counties whose neighbours also had none: none
+(c) h=1: counties whose own recent-case window is never nonzero on-season: 9; nonzero in <10 county-weeks: 18
+(c) h=2: counties whose own recent-case window is never nonzero on-season: 9; nonzero in <10 county-weeks: 20
+(c) h=4: counties whose own recent-case window is never nonzero on-season: 10; nonzero in <10 county-weeks: 23
+(d) h=1: own4 max 120, 99th pct 11; nb4 max 177, 99th pct 47. log1p() keeps these in range.
+(d) h=2: own4 max 107, 99th pct 11; nb4 max 177, 99th pct 45. log1p() keeps these in range.
+(d) h=4: own4 max 104, 99th pct 9; nb4 max 169, 99th pct 38. log1p() keeps these in range.
+(e) Over-dispersion: variance/mean of weekly on-season counts in counties with >=50 cases: 1.2-11.6
+(f) Population: smallest 1043 (Alpine), largest 10094865 (Los Angeles); largest within-county change 1.37x
+(g) Weeks 19-21 (before the scored window): 0 cases in 20 seasons; weeks 1-21: 3
+(h) Lag windows never cross a year boundary: the earliest week any feature reaches for week 22 is week 15 (h=4, 4-week window; weather lag 16 -> week 6). Week 53 years (2008, 2014, 2020, 2025) affect only weeks after 44.
+(i) Share of each year's cases falling in weeks 22-44: median 89% (2006-2012) vs 71% (2020-2025). Growing delays shift cases later; recent-case features in later seasons are therefore weaker early in the season.
+(j) The file holds the final (as of the 2026-10-05 CDPH download) count for each week, not the count as it stood at the time. A real forecast at week t-h would have seen fewer cases for the latest weeks (late reports). This study's information rule cannot reproduce that backfill, so its recent-case features are somewhat optimistic, most of all at h=1.

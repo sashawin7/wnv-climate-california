@@ -1,0 +1,2 @@
+"model","seasons","n","converged","c1_fallback_discrete_false","n_warnings","warnings","c2_action","theta","edf_total","fit_seconds"
+"SW","2006-2025",26680,TRUE,FALSE,0,"","doubled: s(week) | still flagged after doubling: s(week)",0.426873675628977,83.2489012717245,19.6

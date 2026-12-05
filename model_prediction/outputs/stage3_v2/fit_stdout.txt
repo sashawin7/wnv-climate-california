@@ -1,0 +1,523 @@
+=== 2026-11-14 02:12:25 START src/v2_fit.R s2main
+[2026-11-14 02:12:25] [pid 17848] v2_fit.R job 's2main' started (R 4.6.0, mgcv 1.9.4, nthreads 12; separate lag-matrix copies, D21)
+[2026-11-14 02:12:25] [pid 17848] formula SW: cases ~ offset(logpop) + s(county, bs = "re") + s(week, bs = "cr", k = 10) + te(Tm, LmT, bs = "cr", k = c(5, 5)) + te(Hm, LmH, bs = "cr", k = c(5, 5)) + te(Pm, LmP, bs = "cr", k = c(5, 5))
+[2026-11-14 02:12:28] [pid 17848] data loaded: 26680 on-season county-weeks, seasons 2006-2025
+[2026-11-14 02:12:38] [pid 17848] v2 W held-out 2006: done in 10.5 s (fit 9.6 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:12:48] [pid 17848] v2 SW held-out 2006: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:13:00] [pid 17848] v2 SW held-out 2006: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:13:01] [pid 17848] v2 SW held-out 2006: done in 22 s (fit 20.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:13:07] [pid 17848] v2 SW_noT held-out 2006: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:13:15] [pid 17848] v2 SW_noT held-out 2006: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:13:16] [pid 17848] v2 SW_noT held-out 2006: done in 15.2 s (fit 13.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:13:23] [pid 17848] v2 SW_noH held-out 2006: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:13:31] [pid 17848] v2 SW_noH held-out 2006: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:13:32] [pid 17848] v2 SW_noH held-out 2006: done in 15.6 s (fit 14.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:13:39] [pid 17848] v2 SW_noP held-out 2006: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:13:46] [pid 17848] v2 SW_noP held-out 2006: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:13:47] [pid 17848] v2 SW_noP held-out 2006: done in 14.7 s (fit 13.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:14:00] [pid 17848] v2 W held-out 2007: done in 13.6 s (fit 12.6 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:14:14] [pid 17848] v2 SW held-out 2007: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:14:29] [pid 17848] v2 SW held-out 2007: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:14:29] [pid 17848] v2 SW held-out 2007: done in 28.7 s (fit 27.1 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:14:37] [pid 17848] v2 SW_noT held-out 2007: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:14:44] [pid 17848] v2 SW_noT held-out 2007: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:14:45] [pid 17848] v2 SW_noT held-out 2007: done in 15.5 s (fit 14.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:14:52] [pid 17848] v2 SW_noH held-out 2007: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:15:00] [pid 17848] v2 SW_noH held-out 2007: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:15:00] [pid 17848] v2 SW_noH held-out 2007: done in 15.1 s (fit 13.9 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:15:07] [pid 17848] v2 SW_noP held-out 2007: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:15:16] [pid 17848] v2 SW_noP held-out 2007: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:15:16] [pid 17848] v2 SW_noP held-out 2007: done in 15.8 s (fit 14.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:15:30] [pid 17848] v2 W held-out 2008: done in 13.4 s (fit 12.6 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:15:42] [pid 17848] v2 SW held-out 2008: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:15:56] [pid 17848] v2 SW held-out 2008: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:15:57] [pid 17848] v2 SW held-out 2008: done in 26.9 s (fit 25.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:16:04] [pid 17848] v2 SW_noT held-out 2008: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:16:11] [pid 17848] v2 SW_noT held-out 2008: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:16:12] [pid 17848] v2 SW_noT held-out 2008: done in 14.8 s (fit 13.6 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:16:18] [pid 17848] v2 SW_noH held-out 2008: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:16:26] [pid 17848] v2 SW_noH held-out 2008: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:16:26] [pid 17848] v2 SW_noH held-out 2008: done in 14.4 s (fit 13.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:16:33] [pid 17848] v2 SW_noP held-out 2008: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:16:41] [pid 17848] v2 SW_noP held-out 2008: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:16:41] [pid 17848] v2 SW_noP held-out 2008: done in 14.4 s (fit 13.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:16:54] [pid 17848] v2 W held-out 2009: done in 12.7 s (fit 11.9 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:17:06] [pid 17848] v2 SW held-out 2009: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:17:20] [pid 17848] v2 SW held-out 2009: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:17:21] [pid 17848] v2 SW held-out 2009: done in 26.6 s (fit 25.1 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:17:28] [pid 17848] v2 SW_noT held-out 2009: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:17:36] [pid 17848] v2 SW_noT held-out 2009: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:17:36] [pid 17848] v2 SW_noT held-out 2009: done in 15.5 s (fit 14.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:17:44] [pid 17848] v2 SW_noH held-out 2009: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:17:51] [pid 17848] v2 SW_noH held-out 2009: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:17:51] [pid 17848] v2 SW_noH held-out 2009: done in 14.5 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:17:59] [pid 17848] v2 SW_noP held-out 2009: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:18:07] [pid 17848] v2 SW_noP held-out 2009: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:18:08] [pid 17848] v2 SW_noP held-out 2009: done in 16.5 s (fit 14.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:18:21] [pid 17848] v2 W held-out 2010: done in 13 s (fit 12.1 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:18:34] [pid 17848] v2 SW held-out 2010: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:18:46] [pid 17848] v2 SW held-out 2010: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:18:47] [pid 17848] v2 SW held-out 2010: done in 25.7 s (fit 24.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:18:54] [pid 17848] v2 SW_noT held-out 2010: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:19:01] [pid 17848] v2 SW_noT held-out 2010: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:19:01] [pid 17848] v2 SW_noT held-out 2010: done in 14.5 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:19:09] [pid 17848] v2 SW_noH held-out 2010: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:19:16] [pid 17848] v2 SW_noH held-out 2010: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:19:16] [pid 17848] v2 SW_noH held-out 2010: done in 14.5 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:19:23] [pid 17848] v2 SW_noP held-out 2010: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:19:30] [pid 17848] v2 SW_noP held-out 2010: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:19:31] [pid 17848] v2 SW_noP held-out 2010: done in 14.7 s (fit 13.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:19:45] [pid 17848] v2 W held-out 2011: done in 13.7 s (fit 12.9 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:19:58] [pid 17848] v2 SW held-out 2011: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:20:10] [pid 17848] v2 SW held-out 2011: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:20:11] [pid 17848] v2 SW held-out 2011: done in 25.9 s (fit 24.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:20:18] [pid 17848] v2 SW_noT held-out 2011: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:20:26] [pid 17848] v2 SW_noT held-out 2011: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:20:26] [pid 17848] v2 SW_noT held-out 2011: done in 15.3 s (fit 14 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:20:33] [pid 17848] v2 SW_noH held-out 2011: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:20:41] [pid 17848] v2 SW_noH held-out 2011: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:20:41] [pid 17848] v2 SW_noH held-out 2011: done in 14.5 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:20:48] [pid 17848] v2 SW_noP held-out 2011: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:20:55] [pid 17848] v2 SW_noP held-out 2011: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:20:56] [pid 17848] v2 SW_noP held-out 2011: done in 14.6 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:21:09] [pid 17848] v2 W held-out 2012: done in 12.7 s (fit 11.8 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:21:22] [pid 17848] v2 SW held-out 2012: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:21:36] [pid 17848] v2 SW held-out 2012: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:21:36] [pid 17848] v2 SW held-out 2012: done in 27.3 s (fit 25.9 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:21:43] [pid 17848] v2 SW_noT held-out 2012: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:21:49] [pid 17848] v2 SW_noT held-out 2012: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:21:50] [pid 17848] v2 SW_noT held-out 2012: done in 13.6 s (fit 12.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:21:58] [pid 17848] v2 SW_noH held-out 2012: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:22:05] [pid 17848] v2 SW_noH held-out 2012: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:22:06] [pid 17848] v2 SW_noH held-out 2012: done in 15.5 s (fit 14.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:22:13] [pid 17848] v2 SW_noP held-out 2012: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:22:20] [pid 17848] v2 SW_noP held-out 2012: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:22:21] [pid 17848] v2 SW_noP held-out 2012: done in 15.1 s (fit 13.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:22:34] [pid 17848] v2 W held-out 2013: done in 12.8 s (fit 11.9 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:22:47] [pid 17848] v2 SW held-out 2013: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:22:59] [pid 17848] v2 SW held-out 2013: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:23:00] [pid 17848] v2 SW held-out 2013: done in 25.5 s (fit 24.1 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:23:07] [pid 17848] v2 SW_noT held-out 2013: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:23:15] [pid 17848] v2 SW_noT held-out 2013: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:23:15] [pid 17848] v2 SW_noT held-out 2013: done in 15.6 s (fit 13.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:23:23] [pid 17848] v2 SW_noH held-out 2013: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:23:30] [pid 17848] v2 SW_noH held-out 2013: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:23:31] [pid 17848] v2 SW_noH held-out 2013: done in 15.2 s (fit 13.9 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:23:38] [pid 17848] v2 SW_noP held-out 2013: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:23:45] [pid 17848] v2 SW_noP held-out 2013: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:23:46] [pid 17848] v2 SW_noP held-out 2013: done in 14.8 s (fit 13.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:23:59] [pid 17848] v2 W held-out 2014: done in 12.9 s (fit 12 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:24:11] [pid 17848] v2 SW held-out 2014: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:24:24] [pid 17848] v2 SW held-out 2014: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:24:25] [pid 17848] v2 SW held-out 2014: done in 25.9 s (fit 24.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:24:32] [pid 17848] v2 SW_noT held-out 2014: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:24:39] [pid 17848] v2 SW_noT held-out 2014: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:24:39] [pid 17848] v2 SW_noT held-out 2014: done in 14.4 s (fit 13.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:24:46] [pid 17848] v2 SW_noH held-out 2014: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:24:54] [pid 17848] v2 SW_noH held-out 2014: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:24:54] [pid 17848] v2 SW_noH held-out 2014: done in 14.4 s (fit 13.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:25:01] [pid 17848] v2 SW_noP held-out 2014: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:25:08] [pid 17848] v2 SW_noP held-out 2014: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:25:09] [pid 17848] v2 SW_noP held-out 2014: done in 14.7 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:25:22] [pid 17848] v2 W held-out 2015: done in 12.8 s (fit 11.9 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:25:35] [pid 17848] v2 SW held-out 2015: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:25:49] [pid 17848] v2 SW held-out 2015: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:25:49] [pid 17848] v2 SW held-out 2015: done in 27.2 s (fit 25.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:25:57] [pid 17848] v2 SW_noT held-out 2015: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:26:06] [pid 17848] v2 SW_noT held-out 2015: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:26:06] [pid 17848] v2 SW_noT held-out 2015: done in 16.9 s (fit 15.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:26:13] [pid 17848] v2 SW_noH held-out 2015: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:26:21] [pid 17848] v2 SW_noH held-out 2015: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:26:21] [pid 17848] v2 SW_noH held-out 2015: done in 15 s (fit 13.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:26:29] [pid 17848] v2 SW_noP held-out 2015: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:26:36] [pid 17848] v2 SW_noP held-out 2015: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:26:37] [pid 17848] v2 SW_noP held-out 2015: done in 15 s (fit 13.6 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:26:50] [pid 17848] v2 W held-out 2016: done in 12.9 s (fit 12.1 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:27:02] [pid 17848] v2 SW held-out 2016: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:27:15] [pid 17848] v2 SW held-out 2016: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:27:16] [pid 17848] v2 SW held-out 2016: done in 25.6 s (fit 23.9 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:27:23] [pid 17848] v2 SW_noT held-out 2016: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:27:30] [pid 17848] v2 SW_noT held-out 2016: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:27:30] [pid 17848] v2 SW_noT held-out 2016: done in 14.5 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:27:37] [pid 17848] v2 SW_noH held-out 2016: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:27:44] [pid 17848] v2 SW_noH held-out 2016: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:27:45] [pid 17848] v2 SW_noH held-out 2016: done in 14.5 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:27:52] [pid 17848] v2 SW_noP held-out 2016: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:27:59] [pid 17848] v2 SW_noP held-out 2016: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:28:00] [pid 17848] v2 SW_noP held-out 2016: done in 14.6 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:28:13] [pid 17848] v2 W held-out 2017: done in 12.9 s (fit 12 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:28:25] [pid 17848] v2 SW held-out 2017: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:28:38] [pid 17848] v2 SW held-out 2017: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:28:39] [pid 17848] v2 SW held-out 2017: done in 25.8 s (fit 24.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:28:46] [pid 17848] v2 SW_noT held-out 2017: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:28:54] [pid 17848] v2 SW_noT held-out 2017: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:28:54] [pid 17848] v2 SW_noT held-out 2017: done in 15.5 s (fit 14.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:29:01] [pid 17848] v2 SW_noH held-out 2017: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:29:08] [pid 17848] v2 SW_noH held-out 2017: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:29:09] [pid 17848] v2 SW_noH held-out 2017: done in 14.5 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:29:16] [pid 17848] v2 SW_noP held-out 2017: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:29:23] [pid 17848] v2 SW_noP held-out 2017: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:29:24] [pid 17848] v2 SW_noP held-out 2017: done in 14.8 s (fit 13.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:29:37] [pid 17848] v2 W held-out 2018: done in 13.1 s (fit 12.1 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:29:50] [pid 17848] v2 SW held-out 2018: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:30:03] [pid 17848] v2 SW held-out 2018: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:30:04] [pid 17848] v2 SW held-out 2018: done in 26.4 s (fit 24.9 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:30:11] [pid 17848] v2 SW_noT held-out 2018: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:30:18] [pid 17848] v2 SW_noT held-out 2018: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:30:18] [pid 17848] v2 SW_noT held-out 2018: done in 14.4 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:30:26] [pid 17848] v2 SW_noH held-out 2018: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:30:33] [pid 17848] v2 SW_noH held-out 2018: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:30:33] [pid 17848] v2 SW_noH held-out 2018: done in 14.9 s (fit 13.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:30:41] [pid 17848] v2 SW_noP held-out 2018: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:30:49] [pid 17848] v2 SW_noP held-out 2018: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:30:49] [pid 17848] v2 SW_noP held-out 2018: done in 15.6 s (fit 14.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:31:03] [pid 17848] v2 W held-out 2019: done in 13.8 s (fit 13 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:31:16] [pid 17848] v2 SW held-out 2019: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:31:29] [pid 17848] v2 SW held-out 2019: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:31:29] [pid 17848] v2 SW held-out 2019: done in 25.9 s (fit 24.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:31:36] [pid 17848] v2 SW_noT held-out 2019: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:31:44] [pid 17848] v2 SW_noT held-out 2019: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:31:44] [pid 17848] v2 SW_noT held-out 2019: done in 14.6 s (fit 13.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:31:52] [pid 17848] v2 SW_noH held-out 2019: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:31:59] [pid 17848] v2 SW_noH held-out 2019: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:32:00] [pid 17848] v2 SW_noH held-out 2019: done in 15.8 s (fit 14.6 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:32:07] [pid 17848] v2 SW_noP held-out 2019: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:32:15] [pid 17848] v2 SW_noP held-out 2019: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:32:16] [pid 17848] v2 SW_noP held-out 2019: done in 15.7 s (fit 14.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:32:31] [pid 17848] v2 W held-out 2020: done in 14.9 s (fit 13.9 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:32:44] [pid 17848] v2 SW held-out 2020: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:32:57] [pid 17848] v2 SW held-out 2020: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:32:57] [pid 17848] v2 SW held-out 2020: done in 26.2 s (fit 24.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:33:05] [pid 17848] v2 SW_noT held-out 2020: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:33:12] [pid 17848] v2 SW_noT held-out 2020: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:33:12] [pid 17848] v2 SW_noT held-out 2020: done in 14.7 s (fit 13.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:33:19] [pid 17848] v2 SW_noH held-out 2020: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:33:26] [pid 17848] v2 SW_noH held-out 2020: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:33:27] [pid 17848] v2 SW_noH held-out 2020: done in 14.3 s (fit 13 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:33:34] [pid 17848] v2 SW_noP held-out 2020: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:33:41] [pid 17848] v2 SW_noP held-out 2020: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:33:42] [pid 17848] v2 SW_noP held-out 2020: done in 15 s (fit 13.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:33:55] [pid 17848] v2 W held-out 2021: done in 13 s (fit 12.1 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:34:08] [pid 17848] v2 SW held-out 2021: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:34:21] [pid 17848] v2 SW held-out 2021: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:34:22] [pid 17848] v2 SW held-out 2021: done in 26.7 s (fit 25.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:34:29] [pid 17848] v2 SW_noT held-out 2021: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:34:36] [pid 17848] v2 SW_noT held-out 2021: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:34:37] [pid 17848] v2 SW_noT held-out 2021: done in 14.9 s (fit 13.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:34:44] [pid 17848] v2 SW_noH held-out 2021: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:34:51] [pid 17848] v2 SW_noH held-out 2021: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:34:52] [pid 17848] v2 SW_noH held-out 2021: done in 14.7 s (fit 13.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:34:59] [pid 17848] v2 SW_noP held-out 2021: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:35:06] [pid 17848] v2 SW_noP held-out 2021: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:35:06] [pid 17848] v2 SW_noP held-out 2021: done in 14.5 s (fit 13.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:35:21] [pid 17848] v2 W held-out 2022: done in 14.1 s (fit 13.2 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:35:34] [pid 17848] v2 SW held-out 2022: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:35:47] [pid 17848] v2 SW held-out 2022: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:35:48] [pid 17848] v2 SW held-out 2022: done in 27 s (fit 25.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:35:55] [pid 17848] v2 SW_noT held-out 2022: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:36:02] [pid 17848] v2 SW_noT held-out 2022: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:36:03] [pid 17848] v2 SW_noT held-out 2022: done in 14.6 s (fit 13.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:36:10] [pid 17848] v2 SW_noH held-out 2022: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:36:17] [pid 17848] v2 SW_noH held-out 2022: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:36:18] [pid 17848] v2 SW_noH held-out 2022: done in 14.8 s (fit 13.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:36:25] [pid 17848] v2 SW_noP held-out 2022: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:36:32] [pid 17848] v2 SW_noP held-out 2022: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:36:32] [pid 17848] v2 SW_noP held-out 2022: done in 14.8 s (fit 13.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:36:46] [pid 17848] v2 W held-out 2023: done in 13 s (fit 12.2 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:36:59] [pid 17848] v2 SW held-out 2023: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:37:11] [pid 17848] v2 SW held-out 2023: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:37:12] [pid 17848] v2 SW held-out 2023: done in 26 s (fit 24.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:37:19] [pid 17848] v2 SW_noT held-out 2023: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:37:26] [pid 17848] v2 SW_noT held-out 2023: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:37:27] [pid 17848] v2 SW_noT held-out 2023: done in 14.5 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:37:34] [pid 17848] v2 SW_noH held-out 2023: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:37:41] [pid 17848] v2 SW_noH held-out 2023: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:37:41] [pid 17848] v2 SW_noH held-out 2023: done in 14.5 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:37:48] [pid 17848] v2 SW_noP held-out 2023: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:37:56] [pid 17848] v2 SW_noP held-out 2023: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:37:56] [pid 17848] v2 SW_noP held-out 2023: done in 14.8 s (fit 13.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:38:09] [pid 17848] v2 W held-out 2024: done in 12.8 s (fit 12 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:38:22] [pid 17848] v2 SW held-out 2024: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:38:35] [pid 17848] v2 SW held-out 2024: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:38:35] [pid 17848] v2 SW held-out 2024: done in 26 s (fit 24.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:38:42] [pid 17848] v2 SW_noT held-out 2024: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:38:49] [pid 17848] v2 SW_noT held-out 2024: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:38:50] [pid 17848] v2 SW_noT held-out 2024: done in 14.6 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:38:58] [pid 17848] v2 SW_noH held-out 2024: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:39:04] [pid 17848] v2 SW_noH held-out 2024: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:39:05] [pid 17848] v2 SW_noH held-out 2024: done in 14.5 s (fit 13.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:39:12] [pid 17848] v2 SW_noP held-out 2024: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:39:19] [pid 17848] v2 SW_noP held-out 2024: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:39:20] [pid 17848] v2 SW_noP held-out 2024: done in 14.7 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:39:33] [pid 17848] v2 W held-out 2025: done in 12.9 s (fit 12.1 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:39:45] [pid 17848] v2 SW held-out 2025: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:39:58] [pid 17848] v2 SW held-out 2025: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:39:59] [pid 17848] v2 SW held-out 2025: done in 25.8 s (fit 24.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:40:06] [pid 17848] v2 SW_noT held-out 2025: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:40:13] [pid 17848] v2 SW_noT held-out 2025: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:40:13] [pid 17848] v2 SW_noT held-out 2025: done in 14.6 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:40:20] [pid 17848] v2 SW_noH held-out 2025: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:40:28] [pid 17848] v2 SW_noH held-out 2025: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:40:28] [pid 17848] v2 SW_noH held-out 2025: done in 14.5 s (fit 13.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:40:36] [pid 17848] v2 SW_noP held-out 2025: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:40:43] [pid 17848] v2 SW_noP held-out 2025: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:40:44] [pid 17848] v2 SW_noP held-out 2025: done in 15.7 s (fit 14.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:40:44] [pid 17848] v2_fit.R job 's2main' finished
+=== 2026-11-14 02:40:44 EXIT 0 src/v2_fit.R s2main
+=== 2026-11-14 02:40:44 START src/v2_full_fit_checks.R
+[2026-11-14 02:40:45] [pid 27284] v2_full_fit_checks.R started
+[2026-11-14 02:41:02] [pid 27284] v2 SW full fit (2006-2025): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:41:15] [pid 27284] v2 SW full fit (2006-2025): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:41:18] [pid 27284] C6 (v2): model-matrix rank per term: s(county) 58/58; s(week) 19/19; te(Tm,LmT) 21/24; te(Hm,LmH) 21/24; te(Pm,LmP) 21/24
+[2026-11-14 02:41:19] [pid 27284] C6 (v2) method: mgcv::concurvity(full = FALSE), standard code, unchanged (all three measures)
+[2026-11-14 02:41:19] [pid 27284] v2 SW full fit: converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); fit 26.7 s; theta 0.444773; edf 82.3118. Checks C3 (in-sample), C5, C6 written.
+[2026-11-14 02:41:19] [pid 27284] v2_full_fit_checks.R finished
+=== 2026-11-14 02:41:19 EXIT 0 src/v2_full_fit_checks.R
+=== 2026-11-14 02:41:19 START src/v2_fit.R s2time
+[2026-11-14 02:41:20] [pid 3988] v2_fit.R job 's2time' started (R 4.6.0, mgcv 1.9.4, nthreads 12; separate lag-matrix copies, D21)
+[2026-11-14 02:41:20] [pid 3988] formula SW: cases ~ offset(logpop) + s(county, bs = "re") + s(week, bs = "cr", k = 10) + te(Tm, LmT, bs = "cr", k = c(5, 5)) + te(Hm, LmH, bs = "cr", k = c(5, 5)) + te(Pm, LmP, bs = "cr", k = c(5, 5))
+[2026-11-14 02:41:43] [pid 3988] v2 S2_SW held-out 2006 (S2 timing guard): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:42:03] [pid 3988] v2 S2_SW held-out 2006 (S2 timing guard): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:42:04] [pid 3988] v2 S2_SW held-out 2006 (S2 timing guard): done in 41.3 s (fit 38.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:42:04] [pid 3988] S2 timing (v2): 41.3 s x 40 = 0.46 h. OK: projection within 2 hours; run S2
+[2026-11-14 02:42:04] [pid 3988] v2_fit.R job 's2time' finished
+=== 2026-11-14 02:42:05 EXIT 0 src/v2_fit.R s2time
+=== 2026-11-14 02:42:05 START src/v2_fit.R s2
+[2026-11-14 02:42:05] [pid 19920] v2_fit.R job 's2' started (R 4.6.0, mgcv 1.9.4, nthreads 12; separate lag-matrix copies, D21)
+[2026-11-14 02:42:05] [pid 19920] formula SW: cases ~ offset(logpop) + s(county, bs = "re") + s(week, bs = "cr", k = 10) + te(Tm, LmT, bs = "cr", k = c(5, 5)) + te(Hm, LmH, bs = "cr", k = c(5, 5)) + te(Pm, LmP, bs = "cr", k = c(5, 5))
+[2026-11-14 02:42:08] [pid 19920] v2 S2_SW held-out 2006: already done, skipped
+[2026-11-14 02:42:25] [pid 19920] v2 S2_SW held-out 2007: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:42:43] [pid 19920] v2 S2_SW held-out 2007: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:42:44] [pid 19920] v2 S2_SW held-out 2007: done in 35.9 s (fit 33.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:43:01] [pid 19920] v2 S2_SW held-out 2008: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:43:20] [pid 19920] v2 S2_SW held-out 2008: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:43:21] [pid 19920] v2 S2_SW held-out 2008: done in 36.7 s (fit 34.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:43:39] [pid 19920] v2 S2_SW held-out 2009: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:43:57] [pid 19920] v2 S2_SW held-out 2009: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:43:58] [pid 19920] v2 S2_SW held-out 2009: done in 36.5 s (fit 34.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:44:16] [pid 19920] v2 S2_SW held-out 2010: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:44:34] [pid 19920] v2 S2_SW held-out 2010: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:44:35] [pid 19920] v2 S2_SW held-out 2010: done in 36.7 s (fit 34.6 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:44:52] [pid 19920] v2 S2_SW held-out 2011: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:45:10] [pid 19920] v2 S2_SW held-out 2011: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:45:10] [pid 19920] v2 S2_SW held-out 2011: done in 35.5 s (fit 33.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:45:28] [pid 19920] v2 S2_SW held-out 2012: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:45:46] [pid 19920] v2 S2_SW held-out 2012: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:45:47] [pid 19920] v2 S2_SW held-out 2012: done in 36.6 s (fit 34.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:46:05] [pid 19920] v2 S2_SW held-out 2013: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:46:23] [pid 19920] v2 S2_SW held-out 2013: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:46:24] [pid 19920] v2 S2_SW held-out 2013: done in 36.4 s (fit 34.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:46:42] [pid 19920] v2 S2_SW held-out 2014: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:46:59] [pid 19920] v2 S2_SW held-out 2014: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:47:00] [pid 19920] v2 S2_SW held-out 2014: done in 36.4 s (fit 34.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:47:19] [pid 19920] v2 S2_SW held-out 2015: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:47:39] [pid 19920] v2 S2_SW held-out 2015: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:47:39] [pid 19920] v2 S2_SW held-out 2015: done in 38.9 s (fit 36.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:47:57] [pid 19920] v2 S2_SW held-out 2016: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:48:15] [pid 19920] v2 S2_SW held-out 2016: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:48:16] [pid 19920] v2 S2_SW held-out 2016: done in 36.6 s (fit 34.6 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:48:34] [pid 19920] v2 S2_SW held-out 2017: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:48:52] [pid 19920] v2 S2_SW held-out 2017: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:48:53] [pid 19920] v2 S2_SW held-out 2017: done in 36.5 s (fit 34.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:49:11] [pid 19920] v2 S2_SW held-out 2018: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:49:29] [pid 19920] v2 S2_SW held-out 2018: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:49:30] [pid 19920] v2 S2_SW held-out 2018: done in 36.5 s (fit 34.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:49:47] [pid 19920] v2 S2_SW held-out 2019: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:50:05] [pid 19920] v2 S2_SW held-out 2019: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:50:06] [pid 19920] v2 S2_SW held-out 2019: done in 36.4 s (fit 34.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:50:24] [pid 19920] v2 S2_SW held-out 2020: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:50:42] [pid 19920] v2 S2_SW held-out 2020: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:50:43] [pid 19920] v2 S2_SW held-out 2020: done in 36.7 s (fit 34.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:51:01] [pid 19920] v2 S2_SW held-out 2021: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:51:19] [pid 19920] v2 S2_SW held-out 2021: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:51:20] [pid 19920] v2 S2_SW held-out 2021: done in 36.4 s (fit 34.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:51:36] [pid 19920] v2 S2_SW held-out 2022: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:51:54] [pid 19920] v2 S2_SW held-out 2022: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:51:55] [pid 19920] v2 S2_SW held-out 2022: done in 34.9 s (fit 32.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:52:14] [pid 19920] v2 S2_SW held-out 2023: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:52:32] [pid 19920] v2 S2_SW held-out 2023: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:52:33] [pid 19920] v2 S2_SW held-out 2023: done in 37.7 s (fit 35.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:52:51] [pid 19920] v2 S2_SW held-out 2024: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:53:08] [pid 19920] v2 S2_SW held-out 2024: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:53:08] [pid 19920] v2 S2_SW held-out 2024: done in 35.7 s (fit 33.7 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:53:26] [pid 19920] v2 S2_SW held-out 2025: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:53:45] [pid 19920] v2 S2_SW held-out 2025: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:53:45] [pid 19920] v2 S2_SW held-out 2025: done in 36.8 s (fit 34.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:53:46] [pid 19920] v2_fit.R job 's2' finished
+=== 2026-11-14 02:53:46 EXIT 0 src/v2_fit.R s2
+=== 2026-11-14 02:53:46 START src/v2_fit.R stage3
+[2026-11-14 02:53:46] [pid 5484] v2_fit.R job 'stage3' started (R 4.6.0, mgcv 1.9.4, nthreads 12; separate lag-matrix copies, D21)
+[2026-11-14 02:53:46] [pid 5484] formula SW: cases ~ offset(logpop) + s(county, bs = "re") + s(week, bs = "cr", k = 10) + te(Tm, LmT, bs = "cr", k = c(5, 5)) + te(Hm, LmH, bs = "cr", k = c(5, 5)) + te(Pm, LmP, bs = "cr", k = c(5, 5))
+[2026-11-14 02:53:46] [pid 5484] 2026 test: last 2026 week in the CDPH file = 39; scored weeks 22-35 (last 4 weeks in the file dropped)
+[2026-11-14 02:54:03] [pid 5484] v2 W trained 2006-2025, scored 2026: done in 13.6 s (fit 12.8 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:54:16] [pid 5484] v2 SW trained 2006-2025, scored 2026: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:54:30] [pid 5484] v2 SW trained 2006-2025, scored 2026: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:54:30] [pid 5484] Figure 4 Tm: reference 19, 90th percentile 26.02
+[2026-11-14 02:54:30] [pid 5484] Figure 4 Hm: reference 6.45, 90th percentile 8.636
+[2026-11-14 02:54:30] [pid 5484] Figure 4 Pm: reference 0, 90th percentile 2.818
+[2026-11-14 02:54:31] [pid 5484] Figure 4 check: max |PredictMat - exact lpmatrix| for te(Pm,LmP) = 0
+[2026-11-14 02:54:31] [pid 5484] Discrete vs exact prediction (diagnostic, D19): max |difference| in the log mean over 2000 training rows = 0.00482; mean = 0.00107
+[2026-11-14 02:54:31] [pid 5484] v2 SW trained 2006-2025, scored 2026: done in 27.8 s (fit 25.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:54:38] [pid 5484] v2 SW_noT trained 2006-2025, scored 2026: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:54:46] [pid 5484] v2 SW_noT trained 2006-2025, scored 2026: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:54:46] [pid 5484] v2 SW_noT trained 2006-2025, scored 2026: done in 15.2 s (fit 14.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:54:53] [pid 5484] v2 SW_noH trained 2006-2025, scored 2026: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:55:01] [pid 5484] v2 SW_noH trained 2006-2025, scored 2026: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:55:02] [pid 5484] v2 SW_noH trained 2006-2025, scored 2026: done in 15.5 s (fit 14.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:55:09] [pid 5484] v2 SW_noP trained 2006-2025, scored 2026: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:55:17] [pid 5484] v2 SW_noP trained 2006-2025, scored 2026: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:55:17] [pid 5484] v2 SW_noP trained 2006-2025, scored 2026: done in 15.3 s (fit 14.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:55:24] [pid 5484] v2 S1_SW test 2011 (trained 2006-2010): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:55:29] [pid 5484] v2 S1_SW test 2011 (trained 2006-2010): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:55:29] [pid 5484] v2 S1_SW test 2011 (trained 2006-2010): done in 9.5 s (fit 7.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:55:34] [pid 5484] v2 S1_SW test 2012 (trained 2006-2011): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:55:40] [pid 5484] v2 S1_SW test 2012 (trained 2006-2011): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:55:41] [pid 5484] v2 S1_SW test 2012 (trained 2006-2011): done in 11.3 s (fit 9.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:55:47] [pid 5484] v2 S1_SW test 2013 (trained 2006-2012): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:55:54] [pid 5484] v2 S1_SW test 2013 (trained 2006-2012): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:55:54] [pid 5484] v2 S1_SW test 2013 (trained 2006-2012): done in 13.2 s (fit 11.1 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:56:01] [pid 5484] v2 S1_SW test 2014 (trained 2006-2013): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:56:07] [pid 5484] v2 S1_SW test 2014 (trained 2006-2013): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:56:08] [pid 5484] v2 S1_SW test 2014 (trained 2006-2013): done in 13.7 s (fit 11.9 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:56:18] [pid 5484] v2 S1_SW test 2015 (trained 2006-2014): done in 9.9 s (fit 9 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:56:27] [pid 5484] v2 S1_SW test 2016 (trained 2006-2015): done in 8.4 s (fit 7.3 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:56:35] [pid 5484] v2 S1_SW test 2017 (trained 2006-2016): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:56:44] [pid 5484] v2 S1_SW test 2017 (trained 2006-2016): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:56:44] [pid 5484] v2 S1_SW test 2017 (trained 2006-2016): done in 17.5 s (fit 15.9 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:56:54] [pid 5484] v2 S1_SW test 2018 (trained 2006-2017): done in 9.4 s (fit 8.3 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:57:04] [pid 5484] v2 S1_SW test 2019 (trained 2006-2018): done in 9.6 s (fit 8.5 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:57:15] [pid 5484] v2 S1_SW test 2020 (trained 2006-2019): done in 10.6 s (fit 9.6 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:57:26] [pid 5484] v2 S1_SW test 2021 (trained 2006-2020): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:57:38] [pid 5484] v2 S1_SW test 2021 (trained 2006-2020): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:57:39] [pid 5484] v2 S1_SW test 2021 (trained 2006-2020): done in 24.1 s (fit 22.6 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:57:50] [pid 5484] v2 S1_SW test 2022 (trained 2006-2021): done in 11 s (fit 10 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:58:03] [pid 5484] v2 S1_SW test 2023 (trained 2006-2022): done in 12.3 s (fit 11.3 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:58:15] [pid 5484] v2 S1_SW test 2024 (trained 2006-2023): done in 12.2 s (fit 11.3 s); converged = TRUE; C2 = none; warnings = 0
+[2026-11-14 02:58:28] [pid 5484] v2 S1_SW test 2025 (trained 2006-2024): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:58:40] [pid 5484] v2 S1_SW test 2025 (trained 2006-2024): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:58:41] [pid 5484] v2 S1_SW test 2025 (trained 2006-2024): done in 25.9 s (fit 24.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:58:56] [pid 5484] v2 S3_SW held-out 2006 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:59:09] [pid 5484] v2 S3_SW held-out 2006 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:59:10] [pid 5484] v2 S3_SW held-out 2006 (anomalies, normals from the other 19 seasons): done in 26.2 s (fit 24.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:59:23] [pid 5484] v2 S3_SW held-out 2007 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 02:59:36] [pid 5484] v2 S3_SW held-out 2007 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 02:59:37] [pid 5484] v2 S3_SW held-out 2007 (anomalies, normals from the other 19 seasons): done in 26.4 s (fit 24.6 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 02:59:51] [pid 5484] v2 S3_SW held-out 2008 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:00:05] [pid 5484] v2 S3_SW held-out 2008 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:00:06] [pid 5484] v2 S3_SW held-out 2008 (anomalies, normals from the other 19 seasons): done in 28.1 s (fit 26.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:00:19] [pid 5484] v2 S3_SW held-out 2009 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:00:32] [pid 5484] v2 S3_SW held-out 2009 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:00:33] [pid 5484] v2 S3_SW held-out 2009 (anomalies, normals from the other 19 seasons): done in 26.2 s (fit 24.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:00:47] [pid 5484] v2 S3_SW held-out 2010 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:01:01] [pid 5484] v2 S3_SW held-out 2010 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:01:01] [pid 5484] v2 S3_SW held-out 2010 (anomalies, normals from the other 19 seasons): done in 27.7 s (fit 26 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:01:15] [pid 5484] v2 S3_SW held-out 2011 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:01:30] [pid 5484] v2 S3_SW held-out 2011 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:01:31] [pid 5484] v2 S3_SW held-out 2011 (anomalies, normals from the other 19 seasons): done in 29.1 s (fit 27.1 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:01:45] [pid 5484] v2 S3_SW held-out 2012 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:01:59] [pid 5484] v2 S3_SW held-out 2012 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:02:00] [pid 5484] v2 S3_SW held-out 2012 (anomalies, normals from the other 19 seasons): done in 28.1 s (fit 26.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:02:14] [pid 5484] v2 S3_SW held-out 2013 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:02:26] [pid 5484] v2 S3_SW held-out 2013 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:02:27] [pid 5484] v2 S3_SW held-out 2013 (anomalies, normals from the other 19 seasons): done in 26.2 s (fit 24.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:02:39] [pid 5484] v2 S3_SW held-out 2014 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:02:50] [pid 5484] v2 S3_SW held-out 2014 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:02:51] [pid 5484] v2 S3_SW held-out 2014 (anomalies, normals from the other 19 seasons): done in 23 s (fit 21.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:03:05] [pid 5484] v2 S3_SW held-out 2015 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:03:18] [pid 5484] v2 S3_SW held-out 2015 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:03:19] [pid 5484] v2 S3_SW held-out 2015 (anomalies, normals from the other 19 seasons): done in 27.2 s (fit 25.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:03:34] [pid 5484] v2 S3_SW held-out 2016 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:03:48] [pid 5484] v2 S3_SW held-out 2016 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:03:48] [pid 5484] v2 S3_SW held-out 2016 (anomalies, normals from the other 19 seasons): done in 28.9 s (fit 27.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:04:03] [pid 5484] v2 S3_SW held-out 2017 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:04:16] [pid 5484] v2 S3_SW held-out 2017 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:04:16] [pid 5484] v2 S3_SW held-out 2017 (anomalies, normals from the other 19 seasons): done in 26.9 s (fit 25.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:04:30] [pid 5484] v2 S3_SW held-out 2018 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:04:43] [pid 5484] v2 S3_SW held-out 2018 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:04:43] [pid 5484] v2 S3_SW held-out 2018 (anomalies, normals from the other 19 seasons): done in 26.2 s (fit 24.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:05:01] [pid 5484] v2 S3_SW held-out 2019 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:05:14] [pid 5484] v2 S3_SW held-out 2019 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:05:15] [pid 5484] v2 S3_SW held-out 2019 (anomalies, normals from the other 19 seasons): done in 31.1 s (fit 29.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:05:34] [pid 5484] v2 S3_SW held-out 2020 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:05:49] [pid 5484] v2 S3_SW held-out 2020 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:05:49] [pid 5484] v2 S3_SW held-out 2020 (anomalies, normals from the other 19 seasons): done in 33.5 s (fit 31.9 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:06:01] [pid 5484] v2 S3_SW held-out 2021 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:06:12] [pid 5484] v2 S3_SW held-out 2021 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:06:13] [pid 5484] v2 S3_SW held-out 2021 (anomalies, normals from the other 19 seasons): done in 22.9 s (fit 21.1 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:06:27] [pid 5484] v2 S3_SW held-out 2022 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:06:40] [pid 5484] v2 S3_SW held-out 2022 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:06:41] [pid 5484] v2 S3_SW held-out 2022 (anomalies, normals from the other 19 seasons): done in 27.1 s (fit 25.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:06:55] [pid 5484] v2 S3_SW held-out 2023 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:07:09] [pid 5484] v2 S3_SW held-out 2023 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:07:10] [pid 5484] v2 S3_SW held-out 2023 (anomalies, normals from the other 19 seasons): done in 27.9 s (fit 26.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:07:23] [pid 5484] v2 S3_SW held-out 2024 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:07:36] [pid 5484] v2 S3_SW held-out 2024 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:07:37] [pid 5484] v2 S3_SW held-out 2024 (anomalies, normals from the other 19 seasons): done in 26.4 s (fit 24.6 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:07:50] [pid 5484] v2 S3_SW held-out 2025 (anomalies, normals from the other 19 seasons): C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:08:03] [pid 5484] v2 S3_SW held-out 2025 (anomalies, normals from the other 19 seasons): C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:08:04] [pid 5484] v2 S3_SW held-out 2025 (anomalies, normals from the other 19 seasons): done in 26.2 s (fit 24.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:08:31] [pid 5484] v2 S8_SWD held-out 2006: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:08:54] [pid 5484] v2 S8_SWD held-out 2006: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:08:55] [pid 5484] v2 S8_SWD held-out 2006: done in 48.2 s (fit 46.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:09:21] [pid 5484] v2 S8_SWD held-out 2007: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:09:45] [pid 5484] v2 S8_SWD held-out 2007: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:09:46] [pid 5484] v2 S8_SWD held-out 2007: done in 51.2 s (fit 49.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:10:07] [pid 5484] v2 S8_SWD held-out 2008: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:10:30] [pid 5484] v2 S8_SWD held-out 2008: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:10:31] [pid 5484] v2 S8_SWD held-out 2008: done in 45 s (fit 43.1 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:10:52] [pid 5484] v2 S8_SWD held-out 2009: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:11:12] [pid 5484] v2 S8_SWD held-out 2009: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:11:12] [pid 5484] v2 S8_SWD held-out 2009: done in 40.9 s (fit 39.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:11:33] [pid 5484] v2 S8_SWD held-out 2010: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:11:53] [pid 5484] v2 S8_SWD held-out 2010: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:11:54] [pid 5484] v2 S8_SWD held-out 2010: done in 41.5 s (fit 39.6 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:12:17] [pid 5484] v2 S8_SWD held-out 2011: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:12:38] [pid 5484] v2 S8_SWD held-out 2011: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:12:39] [pid 5484] v2 S8_SWD held-out 2011: done in 44.6 s (fit 43 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:13:00] [pid 5484] v2 S8_SWD held-out 2012: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:13:21] [pid 5484] v2 S8_SWD held-out 2012: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:13:22] [pid 5484] v2 S8_SWD held-out 2012: done in 43 s (fit 41.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:13:42] [pid 5484] v2 S8_SWD held-out 2013: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:14:02] [pid 5484] v2 S8_SWD held-out 2013: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:14:02] [pid 5484] v2 S8_SWD held-out 2013: done in 40.2 s (fit 38.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:14:22] [pid 5484] v2 S8_SWD held-out 2014: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:14:42] [pid 5484] v2 S8_SWD held-out 2014: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:14:43] [pid 5484] v2 S8_SWD held-out 2014: done in 40.3 s (fit 38.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:15:03] [pid 5484] v2 S8_SWD held-out 2015: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:15:24] [pid 5484] v2 S8_SWD held-out 2015: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:15:25] [pid 5484] v2 S8_SWD held-out 2015: done in 42 s (fit 40.3 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:15:42] [pid 5484] v2 S8_SWD held-out 2016: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:16:02] [pid 5484] v2 S8_SWD held-out 2016: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:16:03] [pid 5484] v2 S8_SWD held-out 2016: done in 37.5 s (fit 35.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:16:24] [pid 5484] v2 S8_SWD held-out 2017: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:16:45] [pid 5484] v2 S8_SWD held-out 2017: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:16:46] [pid 5484] v2 S8_SWD held-out 2017: done in 43.1 s (fit 41.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:17:07] [pid 5484] v2 S8_SWD held-out 2018: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:17:30] [pid 5484] v2 S8_SWD held-out 2018: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:17:31] [pid 5484] v2 S8_SWD held-out 2018: done in 44.6 s (fit 42.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:17:51] [pid 5484] v2 S8_SWD held-out 2019: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:18:12] [pid 5484] v2 S8_SWD held-out 2019: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:18:12] [pid 5484] v2 S8_SWD held-out 2019: done in 41.3 s (fit 39.6 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:18:33] [pid 5484] v2 S8_SWD held-out 2020: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:18:55] [pid 5484] v2 S8_SWD held-out 2020: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:18:55] [pid 5484] v2 S8_SWD held-out 2020: done in 42.9 s (fit 41.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:19:16] [pid 5484] v2 S8_SWD held-out 2021: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:19:38] [pid 5484] v2 S8_SWD held-out 2021: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:19:38] [pid 5484] v2 S8_SWD held-out 2021: done in 42.9 s (fit 41.2 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:19:58] [pid 5484] v2 S8_SWD held-out 2022: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:20:18] [pid 5484] v2 S8_SWD held-out 2022: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:20:19] [pid 5484] v2 S8_SWD held-out 2022: done in 40.1 s (fit 38.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:20:40] [pid 5484] v2 S8_SWD held-out 2023: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:21:02] [pid 5484] v2 S8_SWD held-out 2023: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:21:02] [pid 5484] v2 S8_SWD held-out 2023: done in 43.5 s (fit 41.8 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:21:22] [pid 5484] v2 S8_SWD held-out 2024: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:21:42] [pid 5484] v2 S8_SWD held-out 2024: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:21:43] [pid 5484] v2 S8_SWD held-out 2024: done in 40.2 s (fit 38.5 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:22:04] [pid 5484] v2 S8_SWD held-out 2025: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:22:24] [pid 5484] v2 S8_SWD held-out 2025: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:22:25] [pid 5484] v2 S8_SWD held-out 2025: done in 42.1 s (fit 40.4 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:22:40] [pid 5484] v2 REPRO SW held-out 2014: C2 flagged s(week). Doubling basis size and refitting once.
+[2026-11-14 03:22:53] [pid 5484] v2 REPRO SW held-out 2014: C2 still flagged after doubling: s(week) (reported, per C2).
+[2026-11-14 03:22:54] [pid 5484] v2 REPRO SW held-out 2014: done in 26.4 s (fit 24.9 s); converged = TRUE; C2 = doubled: s(week) | still flagged after doubling: s(week); warnings = 0
+[2026-11-14 03:22:54] [pid 5484] v2_fit.R job 'stage3' finished
+=== 2026-11-14 03:22:54 EXIT 0 src/v2_fit.R stage3

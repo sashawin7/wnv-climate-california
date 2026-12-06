@@ -1,0 +1,15 @@
+Stage 1b timed test fit, hhh4 family. Time and convergence only: no forecast of any
+held-out season, no score, coefficient or summary was computed, saved or printed.
+date: 2026-12-06 12:32:45 EST
+H:   NegBin1; endemic ~ iid county RE (incl. intercept) + 2 MMWR-week waves, population offset;
+     own AR ~ iid county RE (incl. intercept) + 1 wave; neighbours ~ 1 + 1 wave, adjacency (100 m rule,
+     D5) weights, normalize = TRUE (surveillance's documented setup)
+H+W: H + tavg, sph (g/kg), log1p(prcp) each as a 3-df natural-spline distributed lag over
+     lags 1-16 in the endemic part (h = 1)
+series: 1044 weeks x 58 counties (2006-2025); likelihood rows: 494 weeks (2007-2025, weeks 19-44)
+read CSV, elapsed seconds: 0.1
+build sts object and covariates, elapsed seconds: 0.5
+H fit, elapsed seconds: 7.4; converged: TRUE; warnings: 0
+H+W fit, elapsed seconds: 14.3; converged: TRUE; warnings: 0
+H simulation, 2000 paths x 3 weeks x 58 counties (from 2010 week 30, a training week; output discarded), elapsed seconds: 0.6
+R: R version 4.6.2 (2026-10-29 ucrt); surveillance 1.27.0; cores: 12

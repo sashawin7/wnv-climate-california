@@ -85,3 +85,96 @@ freeze record Stage 1 actions that the plan allows only by explicit instruction.
   - **L at h = 1 without weather** (6 inputs), timed the same way with `LGB_WEATHER=0`
     (`outputs/stage1b/timed_fit_lgb_noweather.txt`): **64 s** (61.2 + 2.9), completed, no
     warnings. LightGBM's time is set by the 5 × 2,000 inner-CV rounds, not by the inputs.
+
+## D7. Second PC set up (HANDOFF.md Part C, steps 1–4)
+
+- **Date:** 2026-12-06 (Stage 1b, second PC). **No results seen** (no case data read beyond
+  checksums; no fit run).
+- **Approved by:** the plan author ("make all of the appropriate software updates and
+  preparation as described in the handoff document", 2026-12-06).
+- **Machine:** AMD Ryzen 5 3600XT, **6 cores / 12 logical processors** (the first PC reported
+  14), 16 GB RAM, Windows 11 (build 26200).
+- **R:** **4.6.2** (2026-10-29), installed per user at
+  `%LOCALAPPDATA%\Programs\R\R-4.6.2` (the first PC ran 4.6.0; the handoff allows any 4.6.x).
+  An older R 4.5.2 in `C:\Program Files\R` is left in place and not used. Main library: `mgcv`
+  1.9-4 and `data.table` 1.18.6.1, the same as the first PC; `nlme` 3.1-171 (first PC 3.1-169)
+  and `Matrix` 1.7-6 (1.7-5) ship with R and are slightly newer.
+- **`model_forecast/.rlib/`:** `src/stage1b_install_packages.R`, unchanged, installed
+  `surveillance` 1.27.0 and `lightgbm` 4.7.0, the same versions as D4, with the same
+  dependencies plus `jsonlite` and `R6` (presumably already in the first PC's main library).
+  Log: `outputs/environment/stage1b_install_log_pc2.txt`.
+- **Python:** 3.13.17 (first PC 3.13.3); project `.venv` rebuilt from `requirements.txt`, so
+  some package versions differ from the first PC (e.g. pandas 3.1.2 vs 3.0.6). Python is used
+  only for data review, adjacency, summaries and figures, not for fitting.
+- **Environment records:** `outputs/environment/R_sessionInfo_pc2.txt` (new script
+  `src/stage1b_session_info.R`, which loads the packages with `.rlib` first),
+  `python_packages_pc2.txt`, `python_version_pc2.txt`. The first PC's files are kept unchanged.
+- **Data:** not copied by hand. The branch `forecast-stage1b` now carries `data/` (commit
+  4024699, made after HANDOFF.md was written, which said `data/` is not in git). Checked
+  against HANDOFF.md step 3: `data/processed/ca_wnv_weather_weekly.csv` SHA-256
+  `a7ebb9a0…82971e` and `data/raw/ca_counties.gpkg` `09405473…72d7cbe`, **both match**. The
+  pipeline in `src/` was not run.
+- **Adjacency:** `src/stage1b_adjacency.py` re-run: **141 pairs**, adding Merced–Tuolumne and
+  San Joaquin–Santa Clara, 2–8 neighbours, connected. The rewritten `outputs/stage1b/adjacency.csv`
+  and `adjacency_log.txt` are byte-for-byte unchanged from D5.
+
+## D8. Second PC: timed fits, LightGBM thread trials, Stage 2 projection (HANDOFF.md step 5)
+
+- **Date:** 2026-12-06 (Stage 1b, second PC). **No results seen.** Same scripts and rules as
+  D1/D6: training seasons 2007–2025 only, weeks 22–44; only times and convergence recorded.
+- **Approved by:** the plan author (HANDOFF.md step 5, via the instruction in D7).
+- **Code change (no effect on any model):** `src/stage1b_timed_fit_lgb.R` now reads its
+  thread count from the environment variable `LGB_NTHREAD` (default 12, as before), so the
+  thread trials the handoff asks for can run without editing the script.
+- **Where the records are:** each run's file was renamed to `*_pc2*.txt` in
+  `outputs/stage1b/`, and the first PC's files (`outputs/stage1/timed_fit_gam.txt`,
+  `outputs/stage1b/timed_fit_*.txt`) were restored unchanged from git.
+- **Times on this PC** (all completed or converged, no warnings):
+
+  | Fit | Second PC | First PC |
+  |---|---|---|
+  | G+W, h = 1 (`timed_fit_gam_pc2.txt`; strict adjacency, no `std`, timing only) | 9.9 s | 9.9–16.0 s |
+  | H | 7.4 s | 5.8 s |
+  | H+W, h = 1 | 14.3 s | 10.0 s |
+  | hhh4 simulation, 2,000 paths × 3 weeks | 0.6 s | 0.3 s |
+  | L+W, h = 1, full procedure, 12 / 8 / 6 / 4 / 3 / 2 threads | 89.4 / 72.8 / 65.4 / 53.4 / 51.8 / 53.7 s | 65 s (12 threads) |
+  | L (no weather), h = 1, 4 threads | 39.4 s | 64 s (12 threads) |
+
+- **LightGBM threads:** with about 25,000 rows, more threads are slower; 2–4 threads tie.
+  **Proposed for Stage 2: 4 threads** (fastest tie with the most headroom for the larger
+  weeks 22–51 window). Deterministic mode reproduces results only at a fixed thread count, so
+  this must be fixed before any Stage 2 fit (plan author to confirm).
+- **Projection** (STAGE1_PROPOSAL.md §8.2 counts; every GAM at the G+W time, which is
+  conservative; weeks 22–51 fits × 1.3 for its extra rows; hhh4 simulations for h = 2 and 4,
+  35 test seasons × 23 or 30 weeks, for H and for H+W; draws, scores and checks 45 min per
+  window): **weeks 22–44 about 5.3 h, weeks 22–51 about 6.6 h, total about 11.9 h**, of which
+  LightGBM is about 54%. This is just under the 12-hour stop rule (Q15) and well within the
+  estimate's uncertainty, so it is reported to the plan author before Stage 2.
+- **Plan author's decisions (2026-12-06, "sounds good, let's proceed", no results seen):**
+  LightGBM uses **4 threads** for every L and L+W fit in Stages 2 and 3; Stage 2 goes ahead
+  under the 12-hour rule; fits still run **one at a time** (running several LightGBM fits side
+  by side was offered and not taken up).
+
+## D9. Plan frozen
+
+- **Date:** 2026-12-06, after D8 and **before any Stage 2 code or fit. No results seen**: no
+  predictions or scores exist.
+- **Approved by:** the plan author (HANDOFF.md step 6; "let's proceed", 2026-12-06).
+- **Text brought in line with decisions already made, just before the freeze** (none changes
+  a model, input, score or rule):
+  - `ANALYSIS_PLAN.md`: status set to frozen; §4 "no git" replaced by the plan author's
+    2026-12-05 decision to move the work between PCs through git on a branch (HANDOFF.md
+    B1); the Stage 1 row no longer says "this one".
+  - `STAGE1_PROPOSAL.md`: status set to approved and frozen; four places that still
+    described the ensembles as mixtures of distributions now say "average of the means"
+    (Q13: §1 table, §5.1, §5.3); §4.1 now names `outputs/stage1b/adjacency.csv` as the
+    100 m file (D5); the LightGBM thread setting is 4 and §8 states the D8 projection.
+  - `README.md` and `HANDOFF.md` status lines updated.
+- **Frozen copy:** `ANALYSIS_PLAN_frozen_2026-12-06.md`, identical to `ANALYSIS_PLAN.md`,
+  SHA-256 `deae77ce2fe74f0729626d7d7ecf1815a7d816c281199570a55c926f1cbc1446`
+  (`ANALYSIS_PLAN_frozen_2026-12-06.sha256`; check with `sha256sum -c` from
+  `model_forecast/`).
+- **Line endings:** the hash is of the file with LF line endings, as `model_prediction`'s
+  frozen plan was hashed. This PC's git converts text files to CRLF on checkout, which would
+  change the bytes, so `model_forecast/.gitattributes` marks the frozen copy and its hash file
+  `-text` (never converted).

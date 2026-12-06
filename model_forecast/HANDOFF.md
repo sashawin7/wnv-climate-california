@@ -83,7 +83,8 @@ Questions (ANALYSIS_PLAN.md §1):
 | Stage 1: data review (`outputs/stage1/`), GAM timed fit (D1) | Done |
 | Plan author's answers to Q1–Q15 and new decisions | Done; table at the end of `STAGE1_PROPOSAL.md`, summarised in Part B |
 | Stage 1b on the first PC: packages (D4), 100 m adjacency (D5), LightGBM and hhh4 timed fits (D6) | Done |
-| Plan frozen | **No**, waits for Part C step 5 |
+| Second PC: set up and re-timed (Part C steps 1–5; D7, D8) | Done 2026-12-06. LightGBM fixed at 4 threads; projection about 11.9 h |
+| Plan frozen | **Yes, 2026-12-06** (Part C step 6; D9) |
 | Stage 2 code | **Not written** |
 | Predictions or scores | **None exist** |
 

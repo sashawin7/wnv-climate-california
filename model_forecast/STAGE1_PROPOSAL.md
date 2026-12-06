@@ -1,9 +1,11 @@
 # Stage 1 proposal: methods for forecasting weekly on-season WNV cases
 
-**Status: DRAFT for the plan author's approval (2026-11-28).** No predictions or scores exist.
-The only fit was one timed test fit (GAM family), which recorded time and convergence only
-(`DEVIATIONS.md` D1). Nothing here is used until it is approved. After approval, these choices
-are as fixed as `ANALYSIS_PLAN.md`.
+**Status: APPROVED and FROZEN (2026-12-06).** Drafted 2026-11-28; the plan author's decisions
+(2026-12-05) are in the table at the end and override the recommendations in §10. Frozen
+together with `ANALYSIS_PLAN.md` (`ANALYSIS_PLAN_frozen_2026-12-06.md`, D9). These choices are
+now as fixed as the plan: every later change is a numbered entry in `DEVIATIONS.md`. No
+predictions or scores existed at the freeze; the only fits were timed test fits that recorded
+time and convergence only (D1, D6, D8).
 
 **How to read this.**
 - §1 is the whole proposal in one table.
@@ -29,7 +31,7 @@ are as fixed as `ANALYSIS_PLAN.md`.
 | **S** | As in `model_prediction`: `s(county, re) + s(week, cr, k=10)`, NB, `bam` | 3.2 |
 | **G** | S + smooth terms for the four recent-case inputs (on the log(1 + count) scale) | 3.3 |
 | **L** | LightGBM, Poisson loss with a log-population starting value. Settings fixed; the number of boosting rounds and an NB dispersion chosen by an inner cross-validation **inside the training seasons only** | 3.4 |
-| **E**, **E3** | Mixture of the members' full forecast distributions with fixed weights (½ each; ⅓ each) | 3.5 |
+| **E**, **E3** | One NB centred on the equal-weight average of the members' means (½ each; ⅓ each), dispersion the geometric mean of the members' θ (Q13) | 3.5 |
 | **H** | `surveillance::hhh4`, NegBin1. Endemic: county random intercept + population offset + 2 seasonal waves. Own-county autoregression: random intercept + 1 seasonal wave. Neighbours: adjacent counties, weights shared out equally, 1 seasonal wave | 3.6 |
 | Weather variants | G+W: penalized DLNM surfaces over lags h–16, one lag-matrix copy per term. L+W: the raw lag columns. H+W: a linear distributed lag with a smooth lag curve, in the endemic part | 3.7 |
 | County adjacency | Built locally from `data/raw/ca_counties.gpkg` (Census 2023 cartographic boundaries, already on disk). **No download needed** | 4.1 |
@@ -169,7 +171,7 @@ The held-out season and 2026 are never used in steps 2–4.
 | `feature_fraction`, `bagging_fraction` | 0.8, 0.8 (bagging every round) | some randomness against overfitting |
 | `lambda_l2` | 1 | mild shrinkage |
 | county | categorical, `min_data_per_group` 100, `cat_smooth` 10 | stops rare counties from getting their own branches |
-| seed, threads | 20261128, deterministic mode, fixed thread count | reproducible |
+| seed, threads | 20261128, deterministic mode, **4 threads** (fixed for every L fit; D8) | reproducible |
 
 *Disclosure:* these resemble the untuned settings of the pilot (learning rate 0.03, 500 rounds,
 15 leaves, 100 per leaf). Both are generic defaults for data like these. No pilot score was used
@@ -277,8 +279,9 @@ Weather inputs: `tavg` (°C), `sph × 1000` (g/kg) and `log1p(prcp_total)`, at l
 - **Rule (decided, Q3, plan author, 2026-12-05): 100 m tolerance.** Two counties are adjacent
   if their boundaries come within 100 m of each other, computed in California Albers
   (EPSG:3310). This adds Merced–Tuolumne and San Joaquin–Santa Clara to the strict-touching
-  pairs below, for 141 pairs. `outputs/stage1/adjacency.csv` is rebuilt with this rule in
-  Stage 1b. *The figures below are for the strict rule as first built.*
+  pairs below, for 141 pairs. The 100 m file is
+  `outputs/stage1b/adjacency.csv` (Stage 1b, D5), used by every later stage; the strict file
+  `outputs/stage1/adjacency.csv` is kept unchanged as the Stage 1 record. *The figures below are for the strict rule as first built.*
   - This gives 139 pairs, saved in `outputs/stage1/adjacency.csv` (one row per direction).
   - Every county has 2–8 neighbours (median 5), and the graph is connected.
 - **Points for you to check (Q3):**
@@ -354,7 +357,7 @@ How each model gives its distribution:
 - **S and G:** NB(mean, θ) from the fit;
 - **L:** NB(LightGBM mean, θ estimated out of fold), §3.4;
 - **H:** a mixture of NB distributions, §4.2;
-- **E and E3:** mixtures, §3.5.
+- **E and E3:** NB(average of the members' means, θ_E), §3.5.
 
 ### 5.2 Secondary scores (reported, not used for decisions except in R5)
 
@@ -378,7 +381,7 @@ Each model gives 2,000 draws of the 58 counties together, summed to a statewide 
 | S, G | Coefficients drawn from `mgcv`'s posterior, then an NB draw per county-week (as `model_prediction`) |
 | H | Simulated paths, with parameter draws (§4.2) |
 | L | NB draws at L's means. **LightGBM gives no parameter uncertainty,** so L's statewide bands may be too narrow. This is stated, not fixed (Q14) |
-| E, E3 | Their members' draws in fixed shares |
+| E, E3 | Draw k averages the members' county means in their draw k, then NB(θ_E) noise (§3.5) |
 
 ### 5.4 Uncertainty in comparisons
 
@@ -503,7 +506,9 @@ fits.
 - **Stage 2 stop rule:** if the Stage 1b projection for the whole of Stage 2 exceeds **12
   hours**, I stop and ask before Stage 2.
 
-Fits run one at a time with 12 threads, as in `model_prediction`. All fits are resumable.
+Fits run one at a time, as in `model_prediction`: GAMs with 12 threads, LightGBM with 4 (D8).
+All fits are resumable. The Stage 1b projection on the second PC is about 11.9 hours for both
+scoring windows, under the 12-hour rule (D8).
 
 ---
 

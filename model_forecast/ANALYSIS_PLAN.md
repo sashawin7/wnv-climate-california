@@ -1,8 +1,10 @@
 # Analysis plan: forecasting weekly on-season WNV cases
 
-**Status: DRAFT (2026-11-28).** Not frozen. The plan author freezes it after approving
-`STAGE1_PROPOSAL.md`. The frozen copy will be saved as `ANALYSIS_PLAN_frozen_<date>.md` with
-its SHA-256. After that, every change is logged in `DEVIATIONS.md`.
+**Status: FROZEN (2026-12-06).** Drafted 2026-11-28; frozen by the plan author after approving
+`STAGE1_PROPOSAL.md`, before any Stage 2 fit and with no predictions or scores in existence.
+The frozen copy is `ANALYSIS_PLAN_frozen_2026-12-06.md`, with its SHA-256 in
+`ANALYSIS_PLAN_frozen_2026-12-06.sha256`. Neither is edited afterwards. Every change from now
+on is a numbered entry in `DEVIATIONS.md`, never a silent edit of this file.
 
 **Who decides what.** The plan author (Sasha) set the goals, fixed decisions and ground rules
 in §1–§4, and is new to statistical modelling. Claude Code proposes the technical methods in
@@ -111,7 +113,9 @@ Year effects are not allowed.
 7. Every change is logged in `DEVIATIONS.md`, marked "results seen" or "no results seen".
 
 **Process.**
-- All work is inside `model_forecast/`, with no git.
+- All work is inside `model_forecast/`. Git is used only to move the work between computers
+  (plan author's decision, 2026-12-05): commits go on a branch, never on `main`, and the
+  project-local R library `.rlib/` is never committed.
 - Code is in `src/` and the seed is 20261128.
 - Fits are resumable: a finished model × season is skipped.
 - Each stage writes `MANIFEST.txt` (with SHA-256) and `REPORT.md`.
@@ -149,7 +153,7 @@ Year effects are not allowed.
 
 | Stage | What | Fitting |
 |---|---|---|
-| **1** (this one) | This draft plan; the forecasting data review (`outputs/stage1/`); the methods proposal; one timed test fit per model family | Only the timed fits, which record time and convergence only |
+| **1** | This plan (as a draft); the forecasting data review (`outputs/stage1/`); the methods proposal; one timed test fit per model family | Only the timed fits, which record time and convergence only |
 | **1b** | After approval: install the approved packages, run the remaining timed fits (L, H), update the run-time estimate, and **freeze this plan** | Timed fits only |
 | **2** | All models × horizons under leave-one-season-out and forward-in-time testing; scores; bootstrap; rules R1–R5; assumption checks | Yes |
 | **3** | The 2026 final test of the model chosen by R4 (and S); figures; final report | Yes (2026 only) |

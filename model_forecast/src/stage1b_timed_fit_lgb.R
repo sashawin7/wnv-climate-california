@@ -10,7 +10,8 @@ source(file.path(src(), "stage1b_common.R"))
 P <- mf_paths(); dir.create(P$OUT, showWarnings = FALSE, recursive = TRUE)
 suppressPackageStartupMessages(library(lightgbm))
 WEATHER <- !identical(Sys.getenv("LGB_WEATHER"), "0")
-H <- 1L; SEED <- 20261128L; NTHREAD <- 12L
+H <- 1L; SEED <- 20261128L
+NTHREAD <- as.integer(Sys.getenv("LGB_NTHREAD", "12"))   # second PC: thread-count trials (D8)
 set.seed(SEED)
 
 t0 <- proc.time()[["elapsed"]]

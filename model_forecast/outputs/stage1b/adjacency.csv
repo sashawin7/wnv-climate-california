@@ -1,0 +1,283 @@
+county,neighbour
+Alameda,Contra Costa
+Alameda,San Francisco
+Alameda,San Joaquin
+Alameda,Santa Clara
+Alameda,Stanislaus
+Alpine,Amador
+Alpine,Calaveras
+Alpine,El Dorado
+Alpine,Mono
+Alpine,Tuolumne
+Amador,Alpine
+Amador,Calaveras
+Amador,El Dorado
+Amador,Sacramento
+Amador,San Joaquin
+Butte,Colusa
+Butte,Glenn
+Butte,Plumas
+Butte,Sutter
+Butte,Tehama
+Butte,Yuba
+Calaveras,Alpine
+Calaveras,Amador
+Calaveras,San Joaquin
+Calaveras,Stanislaus
+Calaveras,Tuolumne
+Colusa,Butte
+Colusa,Glenn
+Colusa,Lake
+Colusa,Sutter
+Colusa,Yolo
+Contra Costa,Alameda
+Contra Costa,Sacramento
+Contra Costa,San Joaquin
+Contra Costa,Solano
+Del Norte,Humboldt
+Del Norte,Siskiyou
+El Dorado,Alpine
+El Dorado,Amador
+El Dorado,Placer
+El Dorado,Sacramento
+Fresno,Inyo
+Fresno,Kings
+Fresno,Madera
+Fresno,Merced
+Fresno,Mono
+Fresno,Monterey
+Fresno,San Benito
+Fresno,Tulare
+Glenn,Butte
+Glenn,Colusa
+Glenn,Lake
+Glenn,Mendocino
+Glenn,Tehama
+Humboldt,Del Norte
+Humboldt,Mendocino
+Humboldt,Siskiyou
+Humboldt,Trinity
+Imperial,Riverside
+Imperial,San Diego
+Inyo,Fresno
+Inyo,Kern
+Inyo,Mono
+Inyo,San Bernardino
+Inyo,Tulare
+Kern,Inyo
+Kern,Kings
+Kern,Los Angeles
+Kern,San Bernardino
+Kern,San Luis Obispo
+Kern,Santa Barbara
+Kern,Tulare
+Kern,Ventura
+Kings,Fresno
+Kings,Kern
+Kings,Monterey
+Kings,San Luis Obispo
+Kings,Tulare
+Lake,Colusa
+Lake,Glenn
+Lake,Mendocino
+Lake,Napa
+Lake,Sonoma
+Lake,Yolo
+Lassen,Modoc
+Lassen,Plumas
+Lassen,Shasta
+Lassen,Sierra
+Los Angeles,Kern
+Los Angeles,Orange
+Los Angeles,San Bernardino
+Los Angeles,Ventura
+Madera,Fresno
+Madera,Mariposa
+Madera,Merced
+Madera,Mono
+Madera,Tuolumne
+Marin,San Francisco
+Marin,Sonoma
+Mariposa,Madera
+Mariposa,Merced
+Mariposa,Stanislaus
+Mariposa,Tuolumne
+Mendocino,Glenn
+Mendocino,Humboldt
+Mendocino,Lake
+Mendocino,Sonoma
+Mendocino,Tehama
+Mendocino,Trinity
+Merced,Fresno
+Merced,Madera
+Merced,Mariposa
+Merced,San Benito
+Merced,Santa Clara
+Merced,Stanislaus
+Merced,Tuolumne
+Modoc,Lassen
+Modoc,Shasta
+Modoc,Siskiyou
+Mono,Alpine
+Mono,Fresno
+Mono,Inyo
+Mono,Madera
+Mono,Tuolumne
+Monterey,Fresno
+Monterey,Kings
+Monterey,San Benito
+Monterey,San Luis Obispo
+Monterey,Santa Cruz
+Napa,Lake
+Napa,Solano
+Napa,Sonoma
+Napa,Yolo
+Nevada,Placer
+Nevada,Sierra
+Nevada,Yuba
+Orange,Los Angeles
+Orange,Riverside
+Orange,San Bernardino
+Orange,San Diego
+Placer,El Dorado
+Placer,Nevada
+Placer,Sacramento
+Placer,Sutter
+Placer,Yuba
+Plumas,Butte
+Plumas,Lassen
+Plumas,Shasta
+Plumas,Sierra
+Plumas,Tehama
+Plumas,Yuba
+Riverside,Imperial
+Riverside,Orange
+Riverside,San Bernardino
+Riverside,San Diego
+Sacramento,Amador
+Sacramento,Contra Costa
+Sacramento,El Dorado
+Sacramento,Placer
+Sacramento,San Joaquin
+Sacramento,Solano
+Sacramento,Sutter
+Sacramento,Yolo
+San Benito,Fresno
+San Benito,Merced
+San Benito,Monterey
+San Benito,Santa Clara
+San Benito,Santa Cruz
+San Bernardino,Inyo
+San Bernardino,Kern
+San Bernardino,Los Angeles
+San Bernardino,Orange
+San Bernardino,Riverside
+San Diego,Imperial
+San Diego,Orange
+San Diego,Riverside
+San Francisco,Alameda
+San Francisco,Marin
+San Francisco,San Mateo
+San Joaquin,Alameda
+San Joaquin,Amador
+San Joaquin,Calaveras
+San Joaquin,Contra Costa
+San Joaquin,Sacramento
+San Joaquin,Santa Clara
+San Joaquin,Stanislaus
+San Luis Obispo,Kern
+San Luis Obispo,Kings
+San Luis Obispo,Monterey
+San Luis Obispo,Santa Barbara
+San Mateo,San Francisco
+San Mateo,Santa Clara
+San Mateo,Santa Cruz
+Santa Barbara,Kern
+Santa Barbara,San Luis Obispo
+Santa Barbara,Ventura
+Santa Clara,Alameda
+Santa Clara,Merced
+Santa Clara,San Benito
+Santa Clara,San Joaquin
+Santa Clara,San Mateo
+Santa Clara,Santa Cruz
+Santa Clara,Stanislaus
+Santa Cruz,Monterey
+Santa Cruz,San Benito
+Santa Cruz,San Mateo
+Santa Cruz,Santa Clara
+Shasta,Lassen
+Shasta,Modoc
+Shasta,Plumas
+Shasta,Siskiyou
+Shasta,Tehama
+Shasta,Trinity
+Sierra,Lassen
+Sierra,Nevada
+Sierra,Plumas
+Sierra,Yuba
+Siskiyou,Del Norte
+Siskiyou,Humboldt
+Siskiyou,Modoc
+Siskiyou,Shasta
+Siskiyou,Trinity
+Solano,Contra Costa
+Solano,Napa
+Solano,Sacramento
+Solano,Sonoma
+Solano,Yolo
+Sonoma,Lake
+Sonoma,Marin
+Sonoma,Mendocino
+Sonoma,Napa
+Sonoma,Solano
+Stanislaus,Alameda
+Stanislaus,Calaveras
+Stanislaus,Mariposa
+Stanislaus,Merced
+Stanislaus,San Joaquin
+Stanislaus,Santa Clara
+Stanislaus,Tuolumne
+Sutter,Butte
+Sutter,Colusa
+Sutter,Placer
+Sutter,Sacramento
+Sutter,Yolo
+Sutter,Yuba
+Tehama,Butte
+Tehama,Glenn
+Tehama,Mendocino
+Tehama,Plumas
+Tehama,Shasta
+Tehama,Trinity
+Trinity,Humboldt
+Trinity,Mendocino
+Trinity,Shasta
+Trinity,Siskiyou
+Trinity,Tehama
+Tulare,Fresno
+Tulare,Inyo
+Tulare,Kern
+Tulare,Kings
+Tuolumne,Alpine
+Tuolumne,Calaveras
+Tuolumne,Madera
+Tuolumne,Mariposa
+Tuolumne,Merced
+Tuolumne,Mono
+Tuolumne,Stanislaus
+Ventura,Kern
+Ventura,Los Angeles
+Ventura,Santa Barbara
+Yolo,Colusa
+Yolo,Lake
+Yolo,Napa
+Yolo,Sacramento
+Yolo,Solano
+Yolo,Sutter
+Yuba,Butte
+Yuba,Nevada
+Yuba,Placer
+Yuba,Plumas
+Yuba,Sierra
+Yuba,Sutter

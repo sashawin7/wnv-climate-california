@@ -1,0 +1,35 @@
+﻿Rscript.exe : also installing the dependencies 'spatstat.data', 'spatstat.univar', 'spatstat.utils', 'deldir', 
+'polyclip', 'sp', 'polyCub', 'spatstat.geom'
+At line:1 char:378
++ ... _forecast"; & "C:\Program Files\R\R-4.6.0\bin\Rscript.exe" src\stage1 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (also installing...'spatstat.geom':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/spatstat.data_3.1-9.zip'
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/spatstat.univar_3.2-1.zip'
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/spatstat.utils_3.2-6.zip'
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/deldir_2.0-4.zip'
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/polyclip_1.10-7.zip'
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/sp_2.2-4.zip'
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/polyCub_0.9.4.zip'
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/spatstat.geom_3.8-4.zip'
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/surveillance_1.27.0.zip'
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/lightgbm_4.7.0.zip'
+package 'spatstat.data' successfully unpacked and MD5 sums checked
+package 'spatstat.univar' successfully unpacked and MD5 sums checked
+package 'spatstat.utils' successfully unpacked and MD5 sums checked
+package 'deldir' successfully unpacked and MD5 sums checked
+package 'polyclip' successfully unpacked and MD5 sums checked
+package 'sp' successfully unpacked and MD5 sums checked
+package 'polyCub' successfully unpacked and MD5 sums checked
+package 'spatstat.geom' successfully unpacked and MD5 sums checked
+package 'surveillance' successfully unpacked and MD5 sums checked
+package 'lightgbm' successfully unpacked and MD5 sums checked
+
+The downloaded binary packages are in
+	C:\Users\sasha\AppData\Local\Temp\Rtmpi8qFPs\downloaded_packages
+surveillance 1.27.0 
+lightgbm 4.7.0 
+in .rlib: deldir, lightgbm, polyclip, polyCub, sp, spatstat.data, spatstat.geom, spatstat.univar, spatstat.utils, surveillance 

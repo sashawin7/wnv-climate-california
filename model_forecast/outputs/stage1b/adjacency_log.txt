@@ -1,0 +1,10 @@
+Source: data/raw/ca_counties.gpkg  SHA-256 0940547311ac2526629330290590021015293271ee88c1ebe5ad54df972d7cbe
+Rule: boundaries within 100 m (EPSG:3310)
+Counties: 58
+Rows (one per direction): 282; unordered pairs: 141
+Strict-rule rows (outputs/stage1/adjacency.csv): 278
+Pairs added vs strict: [('Merced', 'Tuolumne'), ('San Joaquin', 'Santa Clara')]
+Pairs removed vs strict: []
+Neighbours per county: min 2, median 5, max 8
+Counties with no neighbour: 0
+Graph connected: True

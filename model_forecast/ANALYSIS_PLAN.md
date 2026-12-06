@@ -52,6 +52,13 @@ when it was made, including recent case counts.
 - **Seasons:** 2006–2025 for model comparison; 2026 for the final test.
 - **Scored weeks:** MMWR weeks 22–44 (the on-season window of `model_prediction`), so each
   season has 58 × 23 = 1,334 scored county-weeks, and 26,680 in all.
+- **Required secondary scoring window: MMWR weeks 22–51** (plan author's decision,
+  2026-12-05, no results seen). Weeks 45–51 held 13% of 2006–2017 cases and 17% of 2018–2025
+  cases, so the late-season tail is scored too. Every model, rule (R1–R5) and score is also
+  reported on weeks 22–51, in the main text next to the primary results; decisions (R4) still
+  use weeks 22–44. Weeks 52–53 (year-end catch-up reports: 3% of cases in 2006–2017, 11% in
+  2018–2025) and weeks 1–21 (3 cases in 20 seasons) are never scored. Models are fitted on the
+  rows of the window being scored.
 - **2026 final test:** the 2026 on-season weeks in the file minus the last 4. The file ends at
   week 39, so weeks 22–35 are scored (812 county-weeks).
 
@@ -59,6 +66,12 @@ when it was made, including recent case counts.
 
 **Horizons.** Forecasts are made h = 1, 2 and 4 weeks ahead. **The primary horizon is 4
 weeks.**
+
+**No horizon beyond 4 weeks and no recent-case window longer than 4 weeks** (plan author's decision, 2026-12-05, no results seen).
+A county's seasonally adjusted week-to-week correlation falls from 0.23 at lag 1 to 0.05 at
+lag 8, so horizons of 8+ weeks would reproduce S, and longer case windows would add sparse,
+correlated inputs. The one longer input is the season-to-date total (STAGE1_PROPOSAL.md §3.1),
+which measures how big the season is rather than week-to-week persistence.
 
 **Information rule.** A forecast for week t at horizon h may use only:
 - cases reported up to week t − h;
@@ -72,8 +85,8 @@ Year effects are not allowed.
 | Label | Model | Role |
 |---|---|---|
 | **S** | Season-only GAM of `model_prediction` (county random effect + `s(week)`), refit on this study's rows | Reference for every comparison |
-| **G** | S + recent-case term(s) | Main |
-| **L** | LightGBM with county, week of year and recent cases | Main |
+| **G** | S + recent-case terms, including the season-to-date total | Main |
+| **L** | LightGBM with county, week of year and recent cases, including the season-to-date total | Main |
 | **E** | Equal-weight ensemble of G and L (weights fixed at ½, not fitted) | Main |
 | **H** | hhh4 (R package `surveillance`), negative binomial, with endemic (county, season), autoregressive (own recent cases) and neighbourhood (adjacent counties' recent cases) components | Main |
 | **G+W, L+W, H+W** | The same models plus `tavg`, `sph` (g/kg) and `log1p(prcp_total)` at lags h to 16 | Secondary; answer question 3 |
@@ -128,7 +141,8 @@ Year effects are not allowed.
 - **R3 (question 3).** Weather "adds skill" to X if the interval for X+W vs X lies entirely
   above zero.
 - **R4 (final model).** A rule, fixed in advance, picks the final model: the highest mean log
-  score at h = 4, with ties going to the simpler model.
+  score at h = 4. Statistical ties are broken by the score at h = 2, then h = 1, then by
+  simplicity (STAGE1_PROPOSAL.md §6).
 - **R5 (question 4).** Fixed definitions of "tracks season size" and "correct coverage".
 
 ## 7. Stages

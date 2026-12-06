@@ -5,10 +5,12 @@ county 1, 2 and 4 weeks ahead, using recent case counts and (secondarily) weathe
 compared against the season-only model S of the finished study `../model_prediction/`, which is
 not changed.
 
-**Status: Stage 1 (draft, awaiting the plan author's approval).** No predictions or scores exist.
+**Status: Stage 1b done on the first PC; moving to a second PC for Stage 2 (see `HANDOFF.md`).**
+The plan author's decisions are recorded; the plan is not yet frozen. No predictions or scores exist.
 
 | File | What |
 |---|---|
+| `HANDOFF.md` | **Start here on the second PC:** setup, data copy with checksums, next steps |
 | `ANALYSIS_PLAN.md` | Goals, fixed decisions, stages, rules (draft; frozen after approval) |
 | `STAGE1_PROPOSAL.md` | Proposed methods, in plain language, with open questions Q1–Q15 |
 | `outputs/stage1/REPORT.md` | Stage 1 report: data review for forecasting and the timed fit |

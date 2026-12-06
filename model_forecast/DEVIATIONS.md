@@ -247,3 +247,24 @@ freeze record Stage 1 actions that the plan allows only by explicit instruction.
   plan's hash verifies, the `.venv` Python and the `.rlib` R packages load from the new path.
 - Nothing in the code, data or methods changed. The old OneDrive copy is no longer the working
   copy; the plan author deletes it.
+
+## D12. Stage 2 launched unattended (run procedure only)
+
+- **Date:** 2026-12-06, 14:18 EST. **No results seen** (launched before any real fold existed).
+- **Plan author's request:** to launch and leave the PC without having to watch it ("launch",
+  2026-12-06).
+- **Before launch:** the plan author set the PC to never sleep or turn the screen off,
+  restarted it, which installed a pending Windows update (Windows 11 build 26200 → 26300; R,
+  packages, Python and data unchanged), and paused Windows Update until 2026-12-08.
+- **New file `src/stage2_launch.ps1`** runs the four run scripts one after another, as HANDOFF
+  A5, with two changes to the procedure (none to a model, input, score or rule):
+  - GAM, LightGBM and hhh4 each run whatever happened to the one before. HANDOFF A5 joined them
+    with `&&`, so one unexpected R error would have skipped every later script. The ensembles
+    still run last and stop by themselves if a member fold is missing. Recorded C1/C8 failures
+    were already non-fatal and are unchanged.
+  - It asks Windows to stay awake while it runs (`SetThreadExecutionState`, released when it
+    ends), and each script's console output, including any R error, is kept in
+    `outputs/stage2/console_<name>.txt`. Start and exit codes are added to `run_log.txt`.
+- **Started detached** through Windows' process service (`Win32_Process.Create`), so it does not
+  depend on the editor. If it is interrupted, starting the launcher again resumes from the
+  finished folds.

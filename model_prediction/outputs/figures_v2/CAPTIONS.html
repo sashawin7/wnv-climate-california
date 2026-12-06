@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>captions</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="CAPTIONS_files/libs/clipboard/clipboard.min.js"></script>
+<script src="CAPTIONS_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="CAPTIONS_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="CAPTIONS_files/libs/quarto-html/popper.min.js"></script>
+<script src="CAPTIONS_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="CAPTIONS_files/libs/quarto-html/anchor.min.js"></script>
+<link href="CAPTIONS_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="CAPTIONS_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="CAPTIONS_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="CAPTIONS_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="CAPTIONS_files/libs/bootstrap/bootstrap-215b371544c282197b31c8aa00ce3677.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="figure-captions-and-takeaways-corrected-run" class="level1">
+<h1>Figure captions and takeaways (corrected run)</h1>
+<p>These are the <strong>main figures</strong>. They come from the corrected run (DEVIATIONS.md D21), in which each weather term has its own identical copy of the lag matrix. The model on paper is unchanged. The original figures in <code>outputs/figures/</code> are kept for comparison.</p>
+<p>Each figure is saved as PNG (300 dpi) and SVG in this folder. All are 16:9 and use a colourblind-safe blue/orange pair, with text in black or grey.</p>
+<p><strong>Model names used in the figures:</strong> - <strong>S</strong> (season only): the county and the time of year. - <strong>W</strong> (weather only): the county and weather. - <strong>SW</strong> (season + weather): both. SW is the main model.</p>
+<p>The season-only model S has no weather term, so it was not refitted. Its results are the same as in the original run.</p>
+<hr>
+<section id="figure-1.-is-it-just-seasonality-fig1_seasonality" class="level2">
+<h2 class="anchored" data-anchor-id="figure-1.-is-it-just-seasonality-fig1_seasonality">Figure 1. Is it just seasonality? (<code>fig1_seasonality</code>)</h2>
+<p><strong>Unchanged.</strong> This figure uses no model, so the file is a byte-for-byte copy of the Stage 3 file.</p>
+<p><strong>Title on slide:</strong> Weather’s link with cases comes from the shared seasonal pattern</p>
+<p><strong>Caption:</strong> Correlation between weekly WNV incidence and temperature, humidity and precipitation from 0 to 16 weeks earlier, in the 11 highest-burden counties (on-season weeks 22–44, 2006–2025). Orange: raw correlations. Blue: correlations after removing each county’s normal seasonal pattern from both weather and cases. Lines are the average of the 11 county correlations; shading covers the middle half of counties.</p>
+<p><strong>Takeaway:</strong> Weather and cases move together (raw correlations up to about 0.28 for temperature 6–10 weeks earlier), but only because both follow the calendar. Once the normal seasonal pattern is removed, every correlation is close to zero.</p>
+</section>
+<section id="figure-2.-how-well-does-it-predict-fig2_heldout_predictions" class="level2">
+<h2 class="anchored" data-anchor-id="figure-2.-how-well-does-it-predict-fig2_heldout_predictions">Figure 2. How well does it predict? (<code>fig2_heldout_predictions</code>)</h2>
+<p><strong>Title on slide:</strong> Both models get the shape of the season right, but not its size</p>
+<p><strong>Caption:</strong> Observed (black) and predicted statewide weekly cases for the largest season (2014), two typical seasons (2006, 2019) and one of the smallest (2025). Each season was predicted by models fitted to the other 19 seasons. Blue: SW; orange: S. Shaded bands are 90% prediction bands from 1,000 simulations. Both bands are too narrow: each contained 79% of statewide weeks across all 20 seasons, where 90% was the target. Each panel has its own vertical scale.</p>
+<p><strong>Takeaway:</strong> Both models predict roughly the same average-sized season every year. They get the timing roughly right, but they badly under-predict the big year and over-predict the small one: - <strong>2014:</strong> 694 observed; 239 predicted by S and 300 by SW; - <strong>2025:</strong> 86 observed; 278 predicted by S and 304 by SW.</p>
+<p>Adding weather does not fix this.</p>
+</section>
+<section id="figure-3.-what-adds-predictive-skill-fig3_skill_vs_baseline" class="level2">
+<h2 class="anchored" data-anchor-id="figure-3.-what-adds-predictive-skill-fig3_skill_vs_baseline">Figure 3. What adds predictive skill? (<code>fig3_skill_vs_baseline</code>)</h2>
+<p><strong>Title on slide:</strong> No weather model beat the season-only baseline</p>
+<p><strong>Caption:</strong> Average improvement in log score over the season-only model S, across 20 held-out seasons, with 95% bootstrap intervals (resampling seasons). Zero (black line) means exactly as good as S; left of zero means worse. The top axis shows the same numbers as the percentage change in probability the model gave to what actually happened, per county-week. The right-hand column counts the seasons in which each model beat S.</p>
+<p><strong>Takeaway:</strong> - Every weather model scored at or slightly below S, and none was reliably better. - The main model SW was 0.21% worse per county-week, with an interval of −0.46% to +0.03%. - Two of the reduced models, without temperature and without precipitation, had intervals just below zero. - The differences are tiny (well under 1%), so weather added nothing measurable beyond the seasonal pattern.</p>
+</section>
+<section id="figure-4-paper-or-backup.-how-predicted-risk-changes-with-weather-and-lag-fig4_exposure_lag_response" class="level2">
+<h2 class="anchored" data-anchor-id="figure-4-paper-or-backup.-how-predicted-risk-changes-with-weather-and-lag-fig4_exposure_lag_response">Figure 4 (paper or backup). How predicted risk changes with weather and lag (<code>fig4_exposure_lag_response</code>)</h2>
+<p><strong>Title on slide:</strong> Warm weeks 1-2 months and wet weeks 3-4 months earlier raise risk</p>
+<p><strong>Caption:</strong> What the main model (SW, fitted on all 2006–2025 on-season weeks) learned about each weather variable, with the county and seasonal curve held fixed. - <strong>Top row:</strong> the rate ratio of predicted cases if the variable stayed at one value for all 17 weeks (lags 0–16), against its median (19.0 °C; 6.5 g/kg; 0 mm). - <strong>Bottom row:</strong> the rate ratio when a single week is at the 90th percentile (26.0 °C; 8.6 g/kg; 15.7 mm) and all other weeks are at the median, by how many weeks earlier that week was.</p>
+<p>Shading shows approximate 95% intervals. The precipitation axis uses a log(1 + mm) scale. These precipitation panels could not be drawn in the original run (D20).</p>
+<p><strong>Takeaway:</strong> - <strong>Temperature:</strong> sustained weekly means of about 22–28 °C go with 3–4 times more predicted cases than 19 °C. A single hot week matters most 5–9 weeks later (about +20%). - <strong>Humidity:</strong> effects are small (within about ±5% for one week). - <strong>Precipitation:</strong> a single wet week (about 16 mm) goes with about 10–24% more predicted cases 11–16 weeks later. Its effect over the previous 0–8 weeks is unclear. - <strong>Sustained rain:</strong> the model also links rain of up to about 10 mm a week, every week, to more cases. It shows a sharp fall for sustained heavy rain (over about 20 mm every week), but summers like that are rare in the data, so that part is extrapolation with very wide intervals.</p>
+<p>These are the shapes the model fitted, but they did not make its predictions of unseen seasons any better than the seasonal pattern alone (Figure 3).</p>
+</section>
+<section id="extra-chart.-the-2026-final-test-fig_2026_test" class="level2">
+<h2 class="anchored" data-anchor-id="extra-chart.-the-2026-final-test-fig_2026_test">Extra chart. The 2026 final test (<code>fig_2026_test</code>)</h2>
+<p><strong>Title on slide:</strong> Early 2026: weather helped slightly, within the range of past seasons</p>
+<p><strong>Caption:</strong> - <strong>Left:</strong> observed statewide weekly cases in 2026 (black) and the predictions of S (orange) and SW (blue), with 90% bands, for weeks 22–35 (June to August). All models were fitted on 2006–2025 and scored once on 2026. Weeks 36–39, the last four in the CDPH file, were excluded because late reports were still arriving. - <strong>Right:</strong> each model’s 2026 gain over S (blue diamond) against its gains in the 20 held-out seasons (filled grey dots). Hollow dots re-score the held-out seasons over weeks 22–35 only, so they cover the same part of the season as 2026. This is extra context and was not pre-specified.</p>
+<p><strong>Takeaway:</strong> - In early 2026, S and SW both predicted the statewide count almost exactly (82 and 81 predicted, 84 observed). - SW scored slightly better than S (gain +0.0036, about 0.36% more probability per county-week). That beats 16 of the 20 past seasons’ gains, but it is inside their range. - One season and 14 weeks is a small test, and it covers the early season only, before the usual peak (median peak week 39).</p>
+</section>
+<section id="figure-5-descriptive-not-pre-specified.-does-adding-weather-improve-the-predicted-season-shape-fig5b_slide-paperbackup-version-fig5_absolute_scores" class="level2">
+<h2 class="anchored" data-anchor-id="figure-5-descriptive-not-pre-specified.-does-adding-weather-improve-the-predicted-season-shape-fig5b_slide-paperbackup-version-fig5_absolute_scores">Figure 5 (descriptive, not pre-specified). Does adding weather improve the predicted season shape? (<code>fig5b_slide</code>; paper/backup version <code>fig5_absolute_scores</code>)</h2>
+<p><strong>Not pre-specified (D22).</strong> Requested after the results were seen. It uses only the existing held-out predictions; nothing was refitted, and no decision rule (R1–R4) or check uses it. Data: <code>outputs/figure5_v2/fig5_season_scores.csv</code>.</p>
+<p>The first version (dots by season, ordered by season size, with a log-score panel) is kept unchanged as <code>fig5_absolute_scores_v1</code> and <code>fig5b_slide_v1</code>.</p>
+<p><strong>Title on slide:</strong> Adding weather doesn’t consistently improve the predicted season shape</p>
+<p><strong>What is plotted:</strong> the weekly statewide correlation. For each model and held-out season, predicted means and observed cases are summed over the 58 counties for each of weeks 22–44. The value is the Pearson correlation between the two 23-week series. Each season was predicted by models fitted to the other 19 seasons.</p>
+<p><strong>Caption (slide, <code>fig5b_slide</code>):</strong> one dot per held-out season (2006–2025), labelled with its year: - <strong>x-axis:</strong> S’s correlation (season only); - <strong>y-axis:</strong> SW’s correlation (season + weather).</p>
+<p>Both axes run from 0.55 to 1.00.</p>
+<p><strong>Caption (paper/backup, <code>fig5_absolute_scores</code>):</strong> the same design in two square panels with identical axes: - <strong>Panel A:</strong> SW against S, as on the slide; - <strong>Panel B:</strong> W (weather only) against S.</p>
+<p><strong>How to read the diagonal:</strong> the grey dashed line is y = x, where both models track the season’s weekly shape equally well. - A dot above the line is a season where the weather model’s predicted shape matched the observed one better than S’s (“weather helped”). - A dot below the line is a season where it matched worse (“weather hurt”). - The distance from the line shows how much better or worse.</p>
+<p><strong>Counting rule:</strong> a season counts as “above the line” only if the weather model’s correlation is higher than S’s and the two differ when rounded to 2 decimals. Seasons equal to 2 decimals are counted separately.</p>
+<p><strong>Takeaway:</strong> - <strong>SW vs S:</strong> SW was above the line in 7 of 20 seasons, below it in 9, and equal to 2 decimals in 4 (2009, 2014, 2015, 2021). Median correlation: S 0.85, SW 0.82. - <strong>W vs S:</strong> W was above the line in 10 of 20 seasons, below it in 9, and equal to 2 decimals in 1 (2014). Median correlation: S 0.85, W 0.82. - <strong>No consistent improvement:</strong> the dots fall on both sides of the line. Weather improved the shape in some seasons (for example 2012, 2020, 2006) and worsened it in others (for example 2017, 2010, 2022). - <strong>Why every correlation is high:</strong> cases rise in summer and fall in autumn every year, and every model reproduces this shared seasonal shape, which S already captures. So a high correlation says little about weather. - <strong>What correlation leaves out:</strong> it ignores the size of the season, which is where all models fail (Figure 2).</p>
+</section>
+<section id="figure-6-descriptive-not-pre-specified.-per-season-log-scores-s-vs-sw-and-s-vs-w-fig6_slide-paperbackup-version-fig6_absolute_scores" class="level2">
+<h2 class="anchored" data-anchor-id="figure-6-descriptive-not-pre-specified.-per-season-log-scores-s-vs-sw-and-s-vs-w-fig6_slide-paperbackup-version-fig6_absolute_scores">Figure 6 (descriptive, not pre-specified). Per-season log scores: S vs SW and S vs W (<code>fig6_slide</code>; paper/backup version <code>fig6_absolute_scores</code>)</h2>
+<p><strong>Not pre-specified (D23).</strong> Requested after the results were seen, as a complement to Figure 3 in the same metric. It uses only the existing per-season held-out log scores (<code>outputs/stage2_v2/season_scores.csv</code>); nothing was refitted, and no decision rule (R1–R4) or check uses it. These values were checked to reproduce R1 and R3 exactly. Data: <code>outputs/figure6_v2/</code>.</p>
+<p><strong>Title on slide:</strong> Weather changes the score far less than the seasons differ from each other</p>
+<p><strong>What is plotted:</strong> one dot per held-out season (2006–2025), labelled with its year. Each dot shows the mean log score per county-week in that season: the log of the probability the model gave to the observed count, averaged over the season’s county-weeks. Log scores are negative, and <strong>closer to 0 is better</strong>. - <strong>x-axis:</strong> S (season only). - <strong>y-axis:</strong> SW (season + weather) on the slide and in paper Panel A; W (weather only) in paper Panel B.</p>
+<p>Both axes run from −0.50 to −0.15 in both versions. Each season was predicted by models fitted to the other 19.</p>
+<p><strong>How to read the diagonal:</strong> the grey dashed line is y = x, equal performance. - A dot above the line is a season where the weather model gave more probability to what actually happened than S (“weather helped”). - A dot below the line is a season where it gave less (“weather hurt”). - Position along the line shows how hard the season was to predict. - Distance from the line shows the effect of adding weather.</p>
+<p>Five small seasons (2011, 2020, 2021, 2024, 2025) sit almost on top of each other near −0.20, so their labels mark the group rather than single dots.</p>
+<p><strong>Takeaway:</strong> - <strong>SW vs S:</strong> SW was above the line in 8 of 20 seasons. Mean difference −0.0021 per county-week, the R1 gain shown in Figure 3. - <strong>W vs S:</strong> W was above the line in 8 of 20 seasons. Mean difference −0.0031, the R3 gain. - <strong>The seasons differ far more than the models:</strong> - S’s per-season score ranges from −0.477 (2014, the largest season) to −0.177 (2009), a spread of 0.30. - The largest single-season difference between SW and S is 0.014 (2008, SW worse), about one-twentieth of that spread. - For W the largest difference is 0.025 (2008). - So every dot sits close to the diagonal. Which season it is matters far more than whether weather is in the model. - <strong>Relation to Figure 3:</strong> Figure 3 summarizes the same per-season differences as an average with a bootstrap interval. Figure 6 shows each season, and how small the differences are next to the season-to-season range.</p>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

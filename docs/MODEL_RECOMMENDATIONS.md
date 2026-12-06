@@ -29,7 +29,7 @@ Checked November 2026 against the build of 2026-10-16 (CDPH file updated 2026-10
   as the comparison model either way.
 - **Not needed:** zero-inflated or hurdle models. A negative binomial with county and season terms
   predicts the share of zeros almost exactly, in and out of sample.
-- **Always report skill against the seasonal baseline,** with whole seasons held out. Forecasting
+- **Always report skill against the seasonal baseline,** with whole seasons hehld out. Forecasting
   challenges found simple historical baselines hard to beat, and that holds here too.
 
 ---

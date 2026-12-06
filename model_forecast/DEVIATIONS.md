@@ -178,3 +178,50 @@ freeze record Stage 1 actions that the plan allows only by explicit instruction.
   frozen plan was hashed. This PC's git converts text files to CRLF on checkout, which would
   change the bytes, so `model_forecast/.gitattributes` marks the frozen copy and its hash file
   `-text` (never converted).
+
+## D10. Stage 2 code and mechanics test (implementation details)
+
+- **Date:** 2026-12-06. **No results seen**: only simulated cases were used (the real case
+  column is dropped on reading in the test); no real fit, forecast or score exists.
+- **Code layout:** each model family's fitting and forecasting is in one function file
+  (`src/stage2_gam.R`, `stage2_lgb.R`, `stage2_hhh4.R`, sharing `stage2_common.R`). The
+  mechanics test and the Stage 2 run call the same functions. One set of resumable files per
+  window × model × horizon × scheme × season in `outputs/stage2/folds/` (rows, statewide
+  draws, fit record; S is written with h = 0). Each file is written under a temporary name and
+  renamed, and the fit record is written last, so a restart never takes a half-written fold as
+  done.
+- **LightGBM starting values (fix to the Stage 1b timing script, which was time-only):** in
+  the inner cross-validation the validation seasons' starting value used *their own* case
+  rate. Stage 2 uses the rate of the seasons the booster is trained on, everywhere. The test
+  checks that changing the held-out season leaves rounds, θ and predictions identical.
+- **hhh4 reproducibility:** `ri()` draws the random effects' starting values with `rnorm()`,
+  so two fits on identical data differed by up to 8e-10. The seed (20261128) is now set just
+  before every `hhh4()` call; fits are reproducible, which E3 needs (below).
+- **H+W lag basis:** `splines::ns(h:16, df = 3)` without an intercept is 0 at lag h in every
+  column, which would force the weather effect at the most recent allowed lag to zero (the
+  Stage 1b timing script had this; it was time-only). The basis now includes the intercept
+  (`intercept = TRUE`, the usual distributed-lag choice, as in the dlnm package): still 3
+  coefficients per variable, 9 in total, as planned (§3.7). Found by the mechanics test.
+- **hhh4 forecasts (§4.2):** county-week scores use 2,000 paths with the fitted parameters
+  and the exact NB mixture; statewide draws use 2,000 further paths, each with its own
+  parameter draw from N(coefficients, covariance) (`mgcv::rmvn`), as §5.3 asks. C1 for H uses
+  `fit$cov` (the inverse Fisher information: finite, positive eigenvalues). C8 records the
+  spectral radius at the test season's observed statewide peak week and over all test weeks,
+  and the largest simulated count; above 400 the fold is recorded as failed (C8) and the run
+  carries on, so the summary stops before any result, as for C1.
+- **Files for the ensembles:** G stores a small recipe (prediction matrix, coefficients,
+  covariance, offsets, seed) from which its 2,000 county-mean draws are regenerated exactly;
+  H stores its coefficients and seed, and the ensemble script refits H (reproducible, above)
+  and regenerates its parameter-draw paths, instead of storing about 20 MB per fold. L's means
+  are in its rows file (no parameter uncertainty, Q14).
+- **CRPS bug caught before use:** the new score function passed the whole θ vector inside the
+  per-row CRPS sum (the `model_prediction` version is only ever given one θ, so its results
+  are unaffected). Fixed; the test checks CRPS against an independent formula.
+- **Exact mixture scores** are computed with the NB recurrence for all rows and paths at once
+  (same exact result, checked against a direct calculation; about 10× faster).
+- `.gz` files are read through base R's `gzfile` (data.table needs R.utils for that, which is
+  not installed). `model_forecast/.cache/` is git-ignored.
+- **Mechanics test** (`src/stage2_mechanics_test.R`, report `outputs/stage2/mechanics_test.txt`):
+  78 checks, all pass (information rule for every input and horizon, held-out isolation for G,
+  L, H and H+W, hhh4 forecasts ignore weeks after t − h, scores, effect recovery, one fold of
+  every model end to end).

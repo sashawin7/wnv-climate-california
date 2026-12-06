@@ -179,3 +179,22 @@ fold_rows <- function(f, sc) {
   cbind(data.table(county = f$county, season = f$mmwr_year, week = f$mmwr_week,
                    population = f$population, observed = f$wnv_cases), sc)
 }
+
+# ------------------------------------------------------------------ run scripts
+# Windows to run: the command-line arguments (w22_44, w22_51), or both.
+run_windows <- function() {
+  a <- commandArgs(trailingOnly = TRUE)
+  if (!length(a)) return(names(WINDOWS))
+  stopifnot(all(a %in% names(WINDOWS)))
+  a
+}
+driver_start <- function(name) {
+  say("==== ", name, " started; windows: ", paste(run_windows(), collapse = ", "))
+  proc.time()[["elapsed"]]
+}
+driver_end <- function(name, t0, models) {
+  failed <- list.files(FOLDS, pattern = sprintf("^(%s)_h.*_FAILED[.]txt$", paste(models, collapse = "|")),
+                       recursive = TRUE)
+  say("==== ", name, " finished in ", round((proc.time()[["elapsed"]] - t0) / 60, 1), " min; ",
+      length(failed), " failed fold(s)", if (length(failed)) paste0(": ", paste(failed, collapse = ", ")) else "")
+}

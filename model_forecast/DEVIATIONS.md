@@ -222,6 +222,11 @@ freeze record Stage 1 actions that the plan allows only by explicit instruction.
 - `.gz` files are read through base R's `gzfile` (data.table needs R.utils for that, which is
   not installed). `model_forecast/.cache/` is git-ignored.
 - **Mechanics test** (`src/stage2_mechanics_test.R`, report `outputs/stage2/mechanics_test.txt`):
-  78 checks, all pass (information rule for every input and horizon, held-out isolation for G,
+  81 checks, all pass (information rule for every input and horizon, held-out isolation for G,
   L, H and H+W, hhh4 forecasts ignore weeks after t − h, scores, effect recovery, one fold of
-  every model end to end).
+  every model and of E and E3 end to end).
+- **Run scripts and ensembles (Step 7 part 2):** `src/stage2_run_gam.R`, `stage2_run_lgb.R`,
+  `stage2_run_hhh4.R`, `stage2_run_ensembles.R` (each resumable, windows as arguments) and
+  `stage2_ensemble.R`. Before each ensemble fold, G's and H's draw-k county means are
+  regenerated from their recipes and their statewide draws must match the members' stored
+  draws exactly, or the run stops.

@@ -2,9 +2,9 @@ Stage 2 mechanics test. SIMULATED CASES ONLY: the real case column was dropped o
 cases were simulated from a known process on the real counties, populations, calendar,
 weather and adjacency (see the header of src/stage2_mechanics_test.R). No real fit, forecast
 or score was made. Fold files went to model_forecast/.cache/stage2_mechanics/ (not kept).
-date: 2026-12-06 13:35:13 EST
+date: 2026-12-06 13:47:08 EST
 simulated series: 60552 county-weeks, total 38723 cases, largest 103
-result: 78 checks, 78 passed, 0 failed
+result: 81 checks, 81 passed, 0 failed
 
 PASS  A inputs h=1 cut t=807: unchanged up to t when weeks > t-h change
 PASS  A inputs h=1 cut t=807: week t+1 does change (test can see a leak)
@@ -84,20 +84,24 @@ PASS  F H h=4: rows (1,334), statewide draws (23 x 2,000), fit file, means recip
 PASS  F HW h=4: rows (1,334), statewide draws (23 x 2,000), fit file  [c9_diff = 0.000832901239337769; c8_max_sim = 304]
 PASS  F a rerun skips finished folds
 PASS  F G means recipe reproduces G's means
+PASS  F E: mean = (G + L) / 2, theta = sqrt(theta_G theta_L), members' draws regenerated exactly
+PASS  F E3: mean = (G + L + H) / 3, theta = cube root of the product, H refit identical
+PASS  F E, E3: statewide draws 23 x 2,000; a rerun skips them
 
 elapsed seconds (simulated data; real data may differ):
   G fit                                  1.5
-  L fit                                 48.1
-  H fit                                 10.3
-  H+W fit (h=4)                         22.5
-  H point paths h=4 (23 weeks)           6.7
-  H parameter paths h=4 (23 weeks)       7.9
-  fold S                                 3.0
-  fold G                                 2.8
-  fold GW                                9.1
-  fold L                                51.6
-  fold LW                               63.9
-  fold H (h=1,2,4)                      52.9
-  fold HW (h=4)                         72.8
-  whole test                           494.2
+  L fit                                 35.9
+  H fit                                 10.1
+  H+W fit (h=4)                         22.1
+  H point paths h=4 (23 weeks)           6.1
+  H parameter paths h=4 (23 weeks)       7.8
+  fold S                                 1.6
+  fold G                                 2.2
+  fold GW                                8.0
+  fold L                                46.8
+  fold LW                               57.3
+  fold H (h=1,2,4)                      39.7
+  fold HW (h=4)                         41.4
+  fold E, E3 (h=4)                      19.2
+  whole test                           416.6
 R: R version 4.6.2 (2026-10-29 ucrt); mgcv 1.9.4; lightgbm 4.7.0; surveillance 1.27.0

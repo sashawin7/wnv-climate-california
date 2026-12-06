@@ -16,7 +16,8 @@
 #      t - h, at h = 1, 2, 4;
 #   D. our hhh4 one-week mean equals predict(); a mixture of identical NBs scores like one NB;
 #   E. G, L and H recover the direction of the own-county, neighbour and season effects;
-#   F. end to end: one fold of every model writes complete files and is skipped on a rerun.
+#   F. end to end: one fold of every model and both ensembles writes complete files (members'
+#      draws regenerated exactly from their recipes) and is skipped on a rerun.
 # Writes fold files to model_forecast/.cache/stage2_mechanics/ (git-ignored, deleted first) and
 # the report to outputs/stage2/mechanics_test.txt. Stops with an error if any check fails.
 .a <- commandArgs(trailingOnly = FALSE)
@@ -29,6 +30,7 @@ source(file.path(.dir, "stage2_common.R"))
 source(file.path(.dir, "stage2_gam.R"))
 source(file.path(.dir, "stage2_lgb.R"))
 source(file.path(.dir, "stage2_hhh4.R"))
+source(file.path(.dir, "stage2_ensemble.R"))
 REPORT <- file.path(MF, "outputs", "stage2", "mechanics_test.txt")
 dir.create(dirname(REPORT), showWarnings = FALSE, recursive = TRUE)
 T_START <- proc.time()[["elapsed"]]
@@ -260,6 +262,23 @@ check("F a rerun skips finished folds",
 rm_g <- readRDS(fold_files(WIN, "G", 4L, "loso", HOLD)[["means"]])
 rows_g <- read_gz(fold_files(WIN, "G", 4L, "loso", HOLD)[["rows"]])
 check("F G means recipe reproduces G's means", same(exp(drop(rm_g$X %*% rm_g$beta) + rm_g$off), rows_g$mu, 1e-6))
+
+tick("fold E, E3 (h=4)", run_ensemble_fold(S, WIN, 4L, fold, new.env()))
+rd <- function(m) read_gz(fold_files(WIN, m, 4L, "loso", HOLD)[["rows"]])
+fd <- function(m) fread(fold_files(WIN, m, 4L, "loso", HOLD)[["fit"]])
+eG <- rd("G"); eL <- rd("L"); eH <- rd("H"); eE <- rd("E"); eE3 <- rd("E3")
+check("F E: mean = (G + L) / 2, theta = sqrt(theta_G theta_L), members' draws regenerated exactly",
+      same(eE$mu, (eG$mu + eL$mu) / 2, 1e-9) &&
+        same(fd("E")$theta, sqrt(fd("G")$theta * fd("L")$theta), 1e-9) &&
+        isTRUE(fd("E")$members_regenerated_and_checked))
+check("F E3: mean = (G + L + H) / 3, theta = cube root of the product, H refit identical",
+      same(eE3$mu, (eG$mu + eL$mu + eH$mu) / 3, 1e-9) &&
+        same(fd("E3")$theta, (fd("G")$theta * fd("L")$theta * fd("H")$size)^(1 / 3), 1e-9) &&
+        isTRUE(fd("E3")$members_regenerated_and_checked))
+check("F E, E3: statewide draws 23 x 2,000; a rerun skips them",
+      all(vapply(c("E", "E3"), function(m) identical(dim(read_gz(fold_files(WIN, m, 4L, "loso", HOLD)[["draws"]])),
+                                                      c(23L, NSIM + 1L)), TRUE)) &&
+        identical(run_ensemble_fold(S, WIN, 4L, fold, new.env()), "skipped"))
 
 # ------------------------------------------------------------------ report
 res <- rbindlist(RES)

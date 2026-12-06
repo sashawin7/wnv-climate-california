@@ -5,8 +5,11 @@ county 1, 2 and 4 weeks ahead, using recent case counts and (secondarily) weathe
 compared against the season-only model S of the finished study `../model_prediction/`, which is
 not changed.
 
-**Status: plan FROZEN 2026-12-06 (D9); Stage 1b done on both PCs; Stage 2 code next.** The
-second PC is set up (D7) and re-timed (D8). No predictions or scores exist.
+**Status (2026-12-06): plan FROZEN (D9). Stage 2 fitting code written and tested on simulated
+data (81 checks pass, D10); the real Stage 2 fits have NOT been launched.** Still to write:
+the Stage 2 summary script and `run_all STAGES=2`. No real prediction or score exists. The
+project now lives outside OneDrive at `C:\Users\sasha\projects\ClimateWNV_PC` (D11). See
+`HANDOFF.md` A5 for exactly where things stand and what to do next.
 
 | File | What |
 |---|---|
@@ -16,4 +19,7 @@ second PC is set up (D7) and re-timed (D8). No predictions or scores exist.
 | `STAGE1_PROPOSAL.md` | Proposed methods, in plain language, with open questions Q1–Q15 |
 | `outputs/stage1/REPORT.md` | Stage 1 report: data review for forecasting and the timed fit |
 | `DEVIATIONS.md` | Log of every change |
+| `src/stage2_common.R`, `stage2_gam.R`, `stage2_lgb.R`, `stage2_hhh4.R`, `stage2_ensemble.R` | Stage 2 functions: inputs, folds, scores, each model family's fit and forecast, ensembles |
+| `src/stage2_run_gam.R`, `stage2_run_lgb.R`, `stage2_run_hhh4.R`, `stage2_run_ensembles.R` | Stage 2 run scripts (resumable; windows as arguments) |
+| `src/stage2_mechanics_test.R`, `outputs/stage2/mechanics_test.txt` | Mechanics test on simulated cases and its report |
 | `run_all` | Rebuilds everything: `bash model_forecast/run_all` |

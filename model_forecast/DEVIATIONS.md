@@ -230,3 +230,20 @@ freeze record Stage 1 actions that the plan allows only by explicit instruction.
   `stage2_ensemble.R`. Before each ensemble fold, G's and H's draw-k county means are
   regenerated from their recipes and their statewide draws must match the members' stored
   draws exactly, or the run stops.
+- **Plan author's decision on run time (2026-12-06, no results seen):** "it is okay if they
+  take longer than 12 hours." The Q15 stop rule no longer stops Stage 2 on run time: the run
+  goes ahead even if the updated projection (H+W was slower on simulated data than in the
+  Stage 1b timing) exceeds 12 hours. Real timings are still logged. The fits are launched
+  only when the plan author says so.
+
+## D11. Project moved out of OneDrive
+
+- **Date:** 2026-12-06, after D10. **No results seen.**
+- **Plan author's request:** "I don't need this on OneDrive, I want to keep it local."
+- The whole project folder was copied with robocopy from
+  `C:\Users\sasha\OneDrive\Documents\projects\ClimateWNV_PC` to
+  `C:\Users\sasha\projects\ClimateWNV_PC` (33,612 files, 0 failed). The copy was checked: git
+  branch and last commit intact, the data's SHA-256 matches HANDOFF (`a7ebb9a0…`), the frozen
+  plan's hash verifies, the `.venv` Python and the `.rlib` R packages load from the new path.
+- Nothing in the code, data or methods changed. The old OneDrive copy is no longer the working
+  copy; the plan author deletes it.

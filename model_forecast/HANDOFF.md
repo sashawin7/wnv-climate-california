@@ -1,5 +1,7 @@
 # Handoff: context and plan for the model_forecast study
 
+**Updated 2026-12-06 on the second PC: see A5 for the current state and the next steps.**
+
 **Written 2026-12-05, on the first PC, for whoever continues the work on the second PC**
 (16 GB RAM, faster CPU), most likely a new Claude Code session that has not seen the
 earlier conversation. This file is meant to be enough on its own to understand the project,
@@ -85,11 +87,70 @@ Questions (ANALYSIS_PLAN.md §1):
 | Stage 1b on the first PC: packages (D4), 100 m adjacency (D5), LightGBM and hhh4 timed fits (D6) | Done |
 | Second PC: set up and re-timed (Part C steps 1–5; D7, D8) | Done 2026-12-06. LightGBM fixed at 4 threads; projection about 11.9 h |
 | Plan frozen | **Yes, 2026-12-06** (Part C step 6; D9) |
-| Stage 2 code | **Not written** |
-| Predictions or scores | **None exist** |
+| Stage 2 code | **Written and tested 2026-12-06** (D10); see A5 |
+| Predictions or scores | **None exist** (only on simulated data, in the mechanics test) |
 
 **Why the move to the second PC:** Stage 2 projects to about 13–14 hours on the first PC,
 over the 12-hour stop rule (Q15). LightGBM is about two-thirds of it.
+
+### A5. Status at the end of 2026-12-06 (second PC) and what comes next
+
+**Where the project is:** `C:\Users\sasha\projects\ClimateWNV_PC` on the second PC, moved out
+of OneDrive at the plan author's request (D11). Branch `forecast-stage1b`, pushed to GitHub.
+Any copy under `OneDrive\Documents\projects\` is old and is not the working copy.
+
+| Item | Status |
+|---|---|
+| Part C steps 1–6 (software, code, data, packages, re-timing, freeze) | Done (D7–D9) |
+| Step 7 part 1: shared code, model functions, mechanics test | Done (D10); commit `4210e10` |
+| Step 7 part 2: run scripts and ensembles | Done (D10); commit `324f427` |
+| Mechanics test (`src/stage2_mechanics_test.R`) | **81 checks, all pass** (`outputs/stage2/mechanics_test.txt`) |
+| Plan author: run time may exceed 12 hours | Decided 2026-12-06 (D10): Q15 no longer stops Stage 2 |
+| Step 7 part 3: `src/stage2_summarize.py` and `run_all STAGES=2` | **Not written** |
+| Real Stage 2 fits | **Not launched.** The plan author launches them ("launch") |
+
+**Plan author's intended next session:** launch the real fits in the background, one at a
+time, and write the summary script while they run (it only reads finished fold files).
+Expected run time from the simulated-data timings: about 15–16 h (GAM ~1 h, LightGBM ~7 h,
+H ~1 h, H+W ~5 h, ensembles ~1.5 h); real data may differ. Log the real timings.
+
+**How to launch** (from the project root, in Git Bash; R is per-user, not on PATH):
+
+```bash
+R="$LOCALAPPDATA/Programs/R/R-4.6.2/bin/Rscript.exe"
+cd model_forecast
+"$R" src/stage2_mechanics_test.R          # optional re-check on simulated data (~9 min)
+"$R" src/stage2_run_gam.R && "$R" src/stage2_run_lgb.R && \
+"$R" src/stage2_run_hhh4.R && "$R" src/stage2_run_ensembles.R
+```
+
+Run it detached and log to `outputs/stage2/run_log.txt` (each script appends there itself).
+Each script skips finished folds, so after a crash or restart just run the same command
+again. A failed C1/C8 check writes `*_FAILED.txt` and the run carries on; the summary must
+then stop before any result and ask (STAGE1_PROPOSAL.md §7).
+
+**Stage 2 file layout (actual; Step 7's table was a proposal):**
+
+| File | Does |
+|---|---|
+| `src/stage2_common.R` | settings (seed, NSIM, windows, horizons, threads), data, inputs per horizon, folds, NB and mixture scores, atomic resumable fold files, `read_gz` |
+| `src/stage2_gam.R` | S, G, G+W: fit with C1/C2, forecasts, coefficient-draw statewide draws; G saves a recipe for the ensembles |
+| `src/stage2_lgb.R` | L, L+W: inner 5-fold CV over seasons, θ out of fold (C6), refit, NB draws |
+| `src/stage2_hhh4.R` | H, H+W: fit with C1, paths for h = 2, 4 (exact NB mixture), parameter-draw statewide paths, C8, C9 |
+| `src/stage2_ensemble.R` | E, E3: average of means, geometric-mean θ; regenerates G's and H's draws and checks them against the stored draws |
+| `src/stage2_run_*.R` | the four run scripts above |
+| `outputs/stage2/folds/<window>/<model>_h<h>_<scheme>_<season>*` | per fold: rows `.csv.gz` (county-week scores), `_draws.csv.gz` (2,000 statewide draws per week), `_fit.csv` (written last: marks the fold done), `_kcheck.csv` (GAM), `_means.rds` (G, H recipes), `_FAILED.txt` |
+
+Models are named S, G, GW, L, LW, H, HW, E, E3 in file names; S uses h = 0. Rows files hold
+county, season, week, population, observed, mu, theta (NA for the H mixture), logscore, crps,
+F_y, F_ym1 (for PIT) and q05, q25, q75, q95.
+
+**Still to write (Step 7 part 3), following Step 8 and STAGE1_PROPOSAL.md §5–§7:**
+`src/stage2_summarize.py` (read only the fold files: stop first if any `_FAILED.txt` exists;
+mean log score and CRPS; season bootstrap, 10,000 resamples, seed 20261128, the same resamples
+for every comparison; seasons won; paired t-test; R1–R5; coverage, county-week and statewide;
+PIT; season-total correlation; peak-week error; C2–C9 summaries; run times; tables, plots,
+`outputs/stage2/REPORT.md` with a plain-language summary first), and `STAGES="2"` in `run_all`.
 
 ---
 
@@ -333,7 +394,8 @@ and `STAGE1_PROPOSAL.md`. After this, every change is a numbered deviation.
 
 ### Step 7. Write the Stage 2 code
 
-Proposed layout (adjust if needed, and say so in the report):
+**Parts 1 and 2 done 2026-12-06; the actual layout is in A5.** Proposed layout (as first
+written):
 
 | Script | Does |
 |---|---|

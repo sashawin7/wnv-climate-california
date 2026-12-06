@@ -268,3 +268,54 @@ freeze record Stage 1 actions that the plan allows only by explicit instruction.
 - **Started detached** through Windows' process service (`Win32_Process.Create`), so it does not
   depend on the editor. If it is interrupted, starting the launcher again resumes from the
   finished folds.
+- **First launch stopped after 4 folds (14:19:30).** The launcher, cmd and R all received a
+  Ctrl+C at the moment a short watcher process in the editor session ended; the most likely
+  cause is that session's clean-up, though this is not certain. The 4 finished folds (S 2006,
+  G h=1 2006, G+W h=1 2006, S 2007, weeks 22-44, leave-one-season-out) were complete and are
+  kept; no half-written file was left. **Relaunched at 14:42** with a hardened launcher:
+  each R script runs in its own hidden console, the launcher ignores Ctrl+C, and a script that
+  exits with an error is started again (resuming) until it exits cleanly or 3 attempts in a row
+  add no fold. No model, input or result is affected: every fold is computed the same way
+  whichever launch runs it.
+
+## D13. Stage 2 summary script and run_all STAGES="2" (implementation details)
+
+- **Date:** 2026-12-06, written while the real fits ran (D12). **No results seen**: the script
+  was tested only on invented fold files in a temporary folder outside the project (made-up
+  counties and counts, never the real data); it has not been run on a real fold.
+- **What:** `src/stage2_summarize.py` (Step 7 part 3), `src/stage2_c3_hhh4.R`, `STAGES="2"`
+  in `run_all`, and a `stage2` file list in `src/write_manifest.py`. No file that the running
+  fits load was edited.
+- **Details fixed now, before any result** (STAGE1_PROPOSAL.md §5-§7 left them open):
+  - **Stops before any score** if any `*_FAILED.txt` exists or any of the 1,750 folds is
+    missing; writes a short `REPORT.md` saying why.
+  - **Bootstrap:** one matrix of 10,000 season resamples per testing scheme
+    (`numpy.random.default_rng(20261128).integers`, 20 seasons leave-one-season-out, 15 forward),
+    used for every comparison in that scheme, including R4's ties and R5's correlation
+    interval. Two-sided percentile intervals; seasons won and a paired t-test alongside.
+  - **R2** is read both ways: "X beats Y" if X − Y passes, "Y beats X" if its interval lies
+    below 0. **R4** "tied" = the 99.17% interval for (model − best) contains 0.
+  - **R5:** season totals are the sums over the window's weeks of the forecast means. Statewide
+    coverage uses the 5/25/75/95% quantiles of the 2,000 statewide draws (numpy linear
+    interpolation, as `model_prediction`), inclusive, pooled over all season-weeks; county-week
+    coverage uses the stored discrete quantiles. A bootstrap resample whose totals are all
+    identical (correlation undefined) is dropped and counted.
+  - **Peak-week error** per season (first week of the maximum), then averaged. **Statewide MAE**
+    per season, then averaged.
+  - **C3:** main models at h = 4, pooled over each scheme's held-out folds; both of
+    `model_prediction`'s rules (zeros off by > 2 percentage points; the D8 rootogram rule) are
+    reported as flags (C3 is report-only here). H's expected counts at h = 4 come from the exact
+    path mixture, which the fold files do not store: `src/stage2_c3_hhh4.R` refits H in each
+    fold, regenerates the identical paths and checks that they reproduce the stored log scores
+    exactly before using them.
+  - **C5:** the top 11 counties by on-season cases (weeks 22-44, 2006-2025); randomized
+    quantile residuals (seed 20261128); lags 1-4 within county-season, pooled Pearson
+    correlation; the lag-h value > 0.2 is flagged.
+  - **C7:** Spearman ρ of observed ÷ forecast season totals against year, each model at h = 4
+    and S.
+  - **S reproducibility (§3.2):** S's leave-one-season-out forecasts, weeks 22-44, are compared
+    with `model_prediction`'s saved S folds (largest relative difference in a forecast mean).
+- **`run_all`:** `STAGES="2"` runs the four fit scripts (each whatever happened to the one
+  before, as D12), the ensembles, C3 for H, the summary and the manifest. New `ENV_TAG`
+  (second PC: `ENV_TAG=_pc2`) so a PC's environment records never overwrite another's; the
+  Rscript fallback now finds the per-user R 4.6.2.

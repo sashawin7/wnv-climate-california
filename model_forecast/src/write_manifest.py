@@ -12,6 +12,11 @@ STAGE_FILES = {
     "stage1": ["ANALYSIS_PLAN.md", "STAGE1_PROPOSAL.md", "DEVIATIONS.md", "README.md",
                "run_all", "src/stage1_data_review.py", "src/stage1_timed_fit_gam.R",
                "src/write_manifest.py", "outputs/environment/*", "outputs/stage1/*"],
+    "stage2": ["ANALYSIS_PLAN.md", "ANALYSIS_PLAN_frozen_2026-12-06.md", "STAGE1_PROPOSAL.md",
+               "DEVIATIONS.md", "README.md", "HANDOFF.md", "run_all", "src/stage1b_common.R",
+               "src/stage2_*.R", "src/stage2_*.py", "src/stage2_launch.ps1",
+               "src/write_manifest.py", "outputs/stage1b/adjacency.csv",
+               "outputs/environment/*", "outputs/stage2/*", "outputs/stage2/folds/*/*"],
 }
 
 

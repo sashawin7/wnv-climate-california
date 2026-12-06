@@ -106,8 +106,10 @@ Any copy under `OneDrive\Documents\projects\` is old and is not the working copy
 | Step 7 part 2: run scripts and ensembles | Done (D10); commit `324f427` |
 | Mechanics test (`src/stage2_mechanics_test.R`) | **81 checks, all pass** (`outputs/stage2/mechanics_test.txt`) |
 | Plan author: run time may exceed 12 hours | Decided 2026-12-06 (D10): Q15 no longer stops Stage 2 |
-| Step 7 part 3: `src/stage2_summarize.py` and `run_all STAGES=2` | **Not written** |
-| Real Stage 2 fits | **Not launched.** The plan author launches them ("launch") |
+| Step 7 part 3: `src/stage2_summarize.py`, `src/stage2_c3_hhh4.R`, `run_all STAGES=2` | Written and tested on invented folds only (D13) |
+| Real Stage 2 fits | **Launched 2026-12-06 14:18** with `src/stage2_launch.ps1` (D12); progress: `python src/stage2_summarize.py --status` |
+
+**After the fits finish (D12, D13):** `Rscript src/stage2_c3_hhh4.R`, then `python src/stage2_summarize.py`, then `python src/write_manifest.py stage2`; review `outputs/stage2/REPORT.md` with the plan author. If the launcher was interrupted, start it again (it resumes).
 
 **Plan author's intended next session:** launch the real fits in the background, one at a
 time, and write the summary script while they run (it only reads finished fold files).

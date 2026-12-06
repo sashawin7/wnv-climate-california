@@ -1,9 +1,17 @@
 #!/usr/bin/env bash
 # Rebuild everything in model_forecast/ from the processed CSV. Run from anywhere:
 #   bash model_forecast/run_all
-# Options:  STAGES="1"        which stages to run (only Stage 1 exists so far)
+# Options:  STAGES="1"        which stages to run: "1", "2" or "1 2"
 #           RUN_TIMED_FIT=1   also re-run the Stage 1 timed test fit (DEVIATIONS.md D1);
 #                             off by default, since only one timed fit per family is allowed
+#           ENV_TAG=_pc2      suffix for the environment records in outputs/environment/, so
+#                             one PC never overwrites another's (second PC: ENV_TAG=_pc2)
+#           RSCRIPT=...       Rscript to use; default: on PATH, else per-user R 4.6.2, else
+#                             C:/Program Files/R/R-4.6.0
+# Stage 2 (STAGES="2") runs the four fit scripts (resumable; each runs whatever happened to the
+# one before, as src/stage2_launch.ps1, D12), then C3 for H, the summary and the manifest. The
+# summary stops before any result if a fold failed or is missing. Unattended runs on Windows:
+# src/stage2_launch.ps1 (keeps the PC awake).
 # Inputs (read only): data/processed/ca_wnv_weather_weekly.csv, data/raw/ca_counties.gpkg.
 # Tool caches go in model_forecast/.cache/.
 set -euo pipefail
@@ -12,18 +20,32 @@ cd "$MF"
 PY="${PY:-$MF/../.venv/Scripts/python.exe}"          # project .venv, used read-only
 [ -x "$PY" ] || PY="$MF/../.venv/bin/python"
 RSCRIPT="${RSCRIPT:-Rscript}"
-command -v "$RSCRIPT" >/dev/null 2>&1 || RSCRIPT="/c/Program Files/R/R-4.6.0/bin/Rscript"
+if ! command -v "$RSCRIPT" >/dev/null 2>&1; then
+  RSCRIPT="${LOCALAPPDATA:-}/Programs/R/R-4.6.2/bin/Rscript.exe"
+  [ -x "$RSCRIPT" ] || RSCRIPT="/c/Program Files/R/R-4.6.0/bin/Rscript"
+fi
+ENV_TAG="${ENV_TAG:-}"
 STAGES="${STAGES:-1}"
 want() { case " $STAGES " in *" $1 "*) return 0 ;; *) return 1 ;; esac; }
 mkdir -p .cache/rtmp outputs/environment outputs/stage1
 export TMPDIR="$MF/.cache/rtmp" PYTHONDONTWRITEBYTECODE=1
 
-"$PY" -m pip freeze --disable-pip-version-check > outputs/environment/python_packages.txt
-"$PY" --version > outputs/environment/python_version.txt
-"$RSCRIPT" --vanilla -e 'suppressPackageStartupMessages({library(mgcv); library(data.table)}); writeLines(capture.output(sessionInfo()), "outputs/environment/R_sessionInfo.txt")'
+"$PY" -m pip freeze --disable-pip-version-check > "outputs/environment/python_packages${ENV_TAG}.txt"
+"$PY" --version > "outputs/environment/python_version${ENV_TAG}.txt"
+"$RSCRIPT" --vanilla -e "suppressPackageStartupMessages({library(mgcv); library(data.table)}); writeLines(capture.output(sessionInfo()), 'outputs/environment/R_sessionInfo${ENV_TAG}.txt')"
 
 if want 1; then
   "$PY" src/stage1_data_review.py
   [ "${RUN_TIMED_FIT:-0}" = "1" ] && "$RSCRIPT" --vanilla src/stage1_timed_fit_gam.R
   "$PY" src/write_manifest.py stage1
+fi
+
+if want 2; then
+  for f in gam lgb hhh4; do
+    "$RSCRIPT" "src/stage2_run_$f.R" || echo "run_all: src/stage2_run_$f.R exited with an error; continuing (D12)"
+  done
+  "$RSCRIPT" src/stage2_run_ensembles.R
+  "$RSCRIPT" src/stage2_c3_hhh4.R
+  "$PY" src/stage2_summarize.py
+  "$PY" src/write_manifest.py stage2
 fi

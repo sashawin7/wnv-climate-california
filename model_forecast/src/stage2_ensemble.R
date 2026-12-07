@@ -34,18 +34,22 @@ ens_G_draws <- function(g) {
   MU
 }
 
-# H's parameter-draw path means at week t, from a refit (cached per window x fold).
+# H's parameter-draw path means at week t, from a refit (cached per window x fold x lag; D14:
+# the direct h-week fits have lag h).
 ens_H_draws <- function(hm, S, win, h, fold, cache) {
-  key <- paste(win, fold$scheme, fold$season)
+  rec <- readRDS(hm$ff[["means"]])
+  lag <- if (is.null(rec$lag)) 1L else rec$lag
+  direct <- isTRUE(rec$direct)
+  key <- paste(win, fold$scheme, fold$season, lag)
   if (is.null(cache[[key]])) {
-    fr <- hhh4_fit_checked(S, hhh4_subset(S, win, fold$train))
+    fr <- hhh4_fit_checked(S, hhh4_subset(S, win, fold$train), NULL, lag)
     if (!fr$ok) stop("H refit for E3 failed C1, although the original fit passed: ", key)
     cache[[key]] <- fr
   }
   fr <- cache[[key]]
-  rec <- readRDS(hm$ff[["means"]])
   if (!identical(rec$coef, fr$fit$coefficients)) stop("H refit differs from the stored fit: ", key)
-  pp <- hhh4_param_paths(fr, S, hhh4_test_weeks(S, win, fold$season), h, rec$nsim, rec$seed)
+  pp <- hhh4_param_paths(fr, S, hhh4_test_weeks(S, win, fold$season), h, rec$nsim, rec$seed,
+                         direct = direct)
   if (!same_draws(pp$draws, hm$draws))
     stop("H draws regenerated from the refit do not match H's stored draws: ", hm$ff[["means"]])
   pp$means

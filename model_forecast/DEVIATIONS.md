@@ -319,3 +319,53 @@ freeze record Stage 1 actions that the plan allows only by explicit instruction.
   before, as D12), the ensembles, C3 for H, the summary and the manifest. New `ENV_TAG`
   (second PC: `ENV_TAG=_pc2`) so a PC's environment records never overwrite another's; the
   Rscript fallback now finds the per-user R 4.6.2.
+
+## D14. hhh4 C8 failures: switch to the pre-registered direct h-week fallback (unattended)
+
+- **Date:** 2026-12-07, about 01:50 EST. **No results seen:** no score of any model was read;
+  only the hhh4 run log's C8 lines (largest simulated count, ρ) and fit records were looked at.
+- **What happened:**
+  - The first hhh4 run (D12) finished at 00:49 on 2026-12-07 with 175 of 420 H/H+W fold-horizons
+    failing C8 (a simulated county-week above 400): 132 of 140 at h = 4, 41 of 140 at h = 2, and
+    2 H+W folds at h = 1 (weeks 22-44, forward 2011 and 2012).
+  - The PC was then shut down by accident (about 00:49, between the hhh4 step and the
+    ensembles). No fold file was damaged (writes are atomic; recent `.gz` files tested), and the
+    ensembles had not started.
+- **Plan:** STAGE1_PROPOSAL.md §7 C8: "If paths explode, stop and ask. The proposed fallback is
+  direct h-week hhh4 (§4.2)."
+- **Plan author's decision (asked, 2026-12-07 ~01:45):** to run a diagnostic and then retrain
+  without further input, overnight, as soon as possible. The fallback named in the plan is
+  applied as written; nothing else about hhh4 is changed.
+- **Change (fixed now, before any rerun):**
+  - **H and H+W at h = 2 and 4, every fold** (not only the failed ones, so each model × horizon
+    uses one method for all seasons) are **direct h-week hhh4 models**: the same formulas
+    (§3.6, §3.7), but the own-county and neighbour terms use the counts at lag h (`ar$lag` =
+    `ne$lag` = h in `hhh4()`), so y[t − h] predicts week t. The forecast is one exact NB given
+    the observed counts at t − h, scored like G and L; nothing between t − h and t is
+    simulated. H is now fitted once per horizon (lag h). h = 1 is unchanged (lag 1, same model).
+  - Statewide draws: one parameter draw per path from N(coef, vcov), then one NB draw at week t.
+    E3 regenerates these exactly from a refit with the same lag (checked against the stored draws).
+  - **C8 is unchanged and still applies** to every simulated count (now only the week-t draws):
+    a fold above 400 is recorded as failed. C9 does not apply to direct fits (no Monte Carlo in
+    the scores; recorded as NA). C8's ρ is still recorded, but for a lag-h fit it is an h-week
+    multiplier, so it is not comparable with the lag-1 values. **C3 for H** at h = 4 is now
+    computed from the stored NB like G and L; `src/stage2_c3_hhh4.R` is not needed and
+    `run_all` no longer calls it.
+  - Each fit checks that our mean formula with y[t − h] reproduces hhh4's `fitted()` values;
+    otherwise the run stops (code error).
+  - The 2 h = 1 H+W failures are **not** changed (the direct fallback is the same model at
+    h = 1). They stay failed. That stops the summary until the plan author decides.
+- **Files:** the first run's H/H+W h = 2, 4 fold files (107 finished, 173 failed) were moved,
+  unchanged, to `outputs/stage2/folds_archive_paths/`. Code: `src/stage2_hhh4.R` (direct
+  option, `HHH4_DIRECT_H = c(2, 4)`), `src/stage2_ensemble.R` (refit with the stored lag),
+  `src/stage2_summarize.py` (C3 for H from the stored NB when present), `run_all`.
+- **Tested before launch** in a scratch folder outside the project, on one real fold (weeks
+  22-44, 2006 held out, h = 4; no score read): the formula check passed; changing cases after
+  t − h left the forecast unchanged and changing week t − h moved it (no leak); H, H+W, E and E3
+  wrote complete files, and E3's regeneration of H's draws matched exactly.
+- **Diagnostic** (`src/stage2_diag_c8.R`, report only, `outputs/stage2/c8_diagnostic.csv`):
+  for each of the 175 failed simulated-path folds, it refits the fold as in the first run and
+  records whether the score paths (fitted parameters) or only the statewide parameter-draw paths
+  went above 400. It runs last so that it does not delay the rerun.
+- **Run** (`src/stage2_launch_d14.ps1`, same procedure as D12): hhh4 (only the h = 2, 4 folds
+  are missing, so only they run), ensembles, summary (stops if any fold failed), diagnostic.

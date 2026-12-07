@@ -383,7 +383,6 @@ def checks(D: dict, st: pd.DataFrame) -> dict:
                    "still_flagged": "; ".join(f"{k} ({v})" for k, v in sorted(still.items()))})
     C["c2"] = pd.DataFrame(c2)
     # C3: main models at h = 4, pooled over each scheme's held-out folds
-    hexp = pd.read_csv(OUT / "c3_H_expected.csv")
     c3, root = [], []
     for win in WINDOWS:
         for sch in SCHEMES:
@@ -393,7 +392,11 @@ def checks(D: dict, st: pd.DataFrame) -> dict:
                 y = p["observed"].to_numpy(int)
                 kmax = max(int(y.max()), 21)
                 obs = np.bincount(y, minlength=kmax + 1).astype(float)
-                if m == "H":
+                if p["theta"].isna().any():          # H as a path mixture (before D14)
+                    if not (OUT / "c3_H_expected.csv").exists():
+                        stop("C3 for H (path mixture) needs outputs/stage2/c3_H_expected.csv.",
+                             ["run src/stage2_c3_hhh4.R"])
+                    hexp = pd.read_csv(OUT / "c3_H_expected.csv")
                     q = hexp[(hexp["window"] == win) & (hexp["scheme"] == sch)]
                     e = q[q["count"] >= 0].groupby("count")["expected"].sum()
                     e = e.reindex(range(kmax + 1), fill_value=0.0).to_numpy(float).copy()
@@ -486,7 +489,7 @@ def integrity(rows: pd.DataFrame) -> list[str]:
     if dmax > 1e-8:
         raise SystemExit(f"NB log scores recomputed in Python differ from R by {dmax:.2e}")
     msgs.append(f"NB log scores recomputed with scipy: max abs difference from R {dmax:.1e} "
-                f"({len(nb):,} county-weeks; H at h = 2, 4 is an exact mixture, checked in R)")
+                f"({len(nb):,} county-weeks; any H path-mixture rows are exact mixtures, checked in R)")
     return msgs
 
 
@@ -759,8 +762,6 @@ def main() -> None:
         stop(f"{len(missing)} of {len(exp)} folds are not finished; run the Stage 2 run scripts "
              "first (they resume).", [" ".join(map(str, f)) for f in missing[:50]] +
              (["..."] if len(missing) > 50 else []))
-    if not (OUT / "c3_H_expected.csv").exists():
-        stop("C3 for H needs outputs/stage2/c3_H_expected.csv.", ["run src/stage2_c3_hhh4.R"])
 
     say("Stage 2 results log (written by src/stage2_summarize.py)")
     say("=" * 78)

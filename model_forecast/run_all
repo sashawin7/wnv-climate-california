@@ -45,7 +45,8 @@ if want 2; then
     "$RSCRIPT" "src/stage2_run_$f.R" || echo "run_all: src/stage2_run_$f.R exited with an error; continuing (D12)"
   done
   "$RSCRIPT" src/stage2_run_ensembles.R
-  "$RSCRIPT" src/stage2_c3_hhh4.R
+  # C3 for H needs no refit since D14 (H at h = 4 is an exact NB); stage2_c3_hhh4.R is kept for
+  # the path-mixture version only.
   "$PY" src/stage2_summarize.py
   "$PY" src/write_manifest.py stage2
 fi

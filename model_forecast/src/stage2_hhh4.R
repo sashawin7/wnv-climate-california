@@ -9,11 +9,17 @@
 #     parameters; week t is the exact average of the paths' NB distributions (h = 1: exact NB);
 #   - statewide draws: 2,000 paths, each with its own parameter draw from N(coef, vcov), then an
 #     NB draw at week t; the paths' week-t means are what E3 averages (§3.5, §5.3).
+# D14 (C8 fallback, §4.2 alternative): at the horizons in HHH4_DIRECT_H, H and H+W are instead
+# "direct h-week" models: hhh4 refitted with its own-county and neighbour terms at lag h
+# (y[t-h] predicts week t), so the forecast of week t is one exact NB given the observed counts
+# at t - h, as for G and L; nothing between t - h and t is simulated. Statewide draws: one
+# parameter draw per path, then an NB draw at week t. At h = 1 the two methods are the same.
 suppressPackageStartupMessages({ library(surveillance); library(mgcv) })
 
 HHH4_EXPLODE <- 400                    # C8: 10 x the largest observed county-week count
 HHH4_C9_TOL  <- 0.001
 HHH4_C9_NSIM <- 5000L
+HHH4_DIRECT_H <- c(2L, 4L)             # D14: direct h-week fits at these horizons
 
 # Series in hhh4's wide layout. Rows of Y = t (1..1044), columns = counties (alphabetical, as A).
 hhh4_series <- function(d, A) {
@@ -60,13 +66,13 @@ hhh4_covariates <- function(S, subset, h = NULL) {
   cov
 }
 
-hhh4_control <- function(S, subset, cov) {
+hhh4_control <- function(S, subset, cov, lag = 1L) {
   wterms <- grep("^w_", names(cov), value = TRUE)
   wterms <- if (length(wterms)) paste("+", wterms, collapse = " ") else ""
   list(end = list(f = as.formula(paste("~ -1 + ri(type = 'iid', corr = 'none') + s1 + c1 + s2 + c2",
                                        wterms)), offset = population(S$x)),
-       ar = list(f = ~ -1 + ri(type = "iid", corr = "none") + s1 + c1),
-       ne = list(f = ~ 1 + s1 + c1, weights = neighbourhood(S$x) == 1, normalize = TRUE),
+       ar = list(f = ~ -1 + ri(type = "iid", corr = "none") + s1 + c1, lag = lag),
+       ne = list(f = ~ 1 + s1 + c1, weights = neighbourhood(S$x) == 1, normalize = TRUE, lag = lag),
        family = "NegBin1", subset = subset, data = cov)
 }
 
@@ -74,10 +80,10 @@ hhh4_control <- function(S, subset, cov) {
 # Fisher information (its inverse, fit$cov, finite with positive eigenvalues). No automatic
 # fallback. ri() draws the random effects' starting values with rnorm(), so the seed is set
 # just before hhh4(): every fit is then reproducible (E3 regenerates H's paths from a refit).
-hhh4_fit_checked <- function(S, subset, h_weather = NULL) {
+hhh4_fit_checked <- function(S, subset, h_weather = NULL, lag = 1L) {
   warns <- character(0)
   t0 <- proc.time()[["elapsed"]]
-  ctl <- hhh4_control(S, subset, hhh4_covariates(S, subset, h_weather))
+  ctl <- hhh4_control(S, subset, hhh4_covariates(S, subset, h_weather), lag)
   set.seed(SEED)
   fit <- tryCatch(withCallingHandlers(hhh4(S$x, ctl), warning = function(w) {
     warns <<- c(warns, conditionMessage(w)); invokeRestart("muffleWarning") }),
@@ -89,7 +95,13 @@ hhh4_fit_checked <- function(S, subset, h_weather = NULL) {
                  error = function(e) NA_real_)            # smallest eigenvalue of the Fisher info
   ok <- isTRUE(fit$convergence) && is.finite(fit$loglikelihood) && all(is.finite(fit$cov)) &&
     isTRUE(min(eigen(fit$cov, symmetric = TRUE, only.values = TRUE)$values) > 0)
-  list(ok = ok, fit = fit, m = terms(fit), W = getNEweights(fit),
+  if (ok) {   # D14: our mean formula with y[t - lag] must equal hhh4's own fitted means
+    cp <- hhh4_components(list(m = terms(fit)), fit$coefficients, subset)
+    mine <- cp$nu + cp$lam * S$Y[subset - lag, ] + cp$phi * (S$Y[subset - lag, , drop = FALSE] %*% getNEweights(fit))
+    if (!isTRUE(all.equal(unname(mine), unname(fitted(fit)), tolerance = 1e-8)))
+      stop(sprintf("hhh4 mean formula with lag %d does not reproduce fitted(): code error", lag))
+  }
+  list(ok = ok, fit = fit, m = terms(fit), W = getNEweights(fit), lag = lag,
        od = grep("overdisp", names(fit$coefficients)), min_eigen_fisher = ev,
        why = sprintf("convergence = %s; loglik = %s; smallest Fisher eigenvalue = %s",
                      fit$convergence, format(fit$loglikelihood), format(ev)),
@@ -106,7 +118,7 @@ hhh4_components <- function(fr, theta, weeks) {
 # components of week index i (rows of weeks); with parameter draws they are nsim x counties
 # matrices, else vectors over counties. Returns the week-t means as an array
 # [test week, path, county], the week-t draws if asked, and the largest simulated count.
-hhh4_run_paths <- function(fr, S, tt, h, nsim, NU, LAM, PHI, size, weeks, draw_t) {
+hhh4_run_paths <- function(fr, S, tt, h, nsim, NU, LAM, PHI, size, weeks, draw_t, direct = FALSE) {
   nC <- ncol(S$Y); W <- fr$W
   MU <- array(0, c(length(tt), nsim, nC))
   YT <- if (draw_t) array(0L, c(length(tt), nsim, nC)) else NULL
@@ -120,7 +132,7 @@ hhh4_run_paths <- function(fr, S, tt, h, nsim, NU, LAM, PHI, size, weeks, draw_t
   for (j in seq_along(tt)) {
     t <- tt[j]
     Yc <- matrix(S$Y[t - h, ], nsim, nC, byrow = TRUE)
-    if (h > 1) for (u in (t - h + 1):(t - 1)) {
+    if (h > 1 && !direct) for (u in (t - h + 1):(t - 1)) {
       Yc <- matrix(rnbinom(nsim * nC, size = sz, mu = step(Yc, u - weeks[1] + 1L)), nsim, nC)
       maxsim <- max(maxsim, Yc)
     }
@@ -139,14 +151,15 @@ hhh4_run_paths <- function(fr, S, tt, h, nsim, NU, LAM, PHI, size, weeks, draw_t
 hhh4_rows <- function(A) matrix(aperm(A, c(1, 3, 2)), dim(A)[1] * dim(A)[3], dim(A)[2])
 
 # County-week forecast with the fitted parameters (§4.2 steps 1-3) and C9.
-hhh4_forecast_point <- function(fr, S, tt, h, nsim = NSIM) {
+hhh4_forecast_point <- function(fr, S, tt, h, nsim = NSIM, direct = FALSE) {
   th <- fr$fit$coefficients; size <- exp(th[fr$od])
   weeks <- (min(tt) - h + 1L):max(tt)
   cp <- hhh4_components(fr, th, weeks)
   y <- as.vector(S$Y[tt, ])                     # county-major: column-wise of tt x counties
-  if (h == 1L) {
-    mu <- as.vector(cp$nu[tt - weeks[1] + 1L, ] + cp$lam[tt - weeks[1] + 1L, ] * S$Y[tt - 1L, ] +
-                      cp$phi[tt - weeks[1] + 1L, ] * (S$Y[tt - 1L, , drop = FALSE] %*% fr$W))
+  if (h == 1L || direct) {            # exact NB given the observed counts at t - h (D14)
+    stopifnot(fr$lag == h)
+    mu <- as.vector(cp$nu[tt - weeks[1] + 1L, ] + cp$lam[tt - weeks[1] + 1L, ] * S$Y[tt - h, ] +
+                      cp$phi[tt - weeks[1] + 1L, ] * (S$Y[tt - h, , drop = FALSE] %*% fr$W))
     return(list(scores = nb_scores(y, mu, size), nsim = NA_integer_, c9 = NA_real_, maxsim = 0))
   }
   set.seed(SEED)
@@ -161,7 +174,7 @@ hhh4_forecast_point <- function(fr, S, tt, h, nsim = NSIM) {
 # Statewide draws with parameter uncertainty (§4.2 step 4, §5.3). Also returns the paths'
 # week-t means (county-major rows x paths) for E3. Deterministic given (fit, tt, h, seed), so
 # the ensemble script regenerates the means from a refit instead of storing them.
-hhh4_param_paths <- function(fr, S, tt, h, nsim = NSIM, seed = SEED) {
+hhh4_param_paths <- function(fr, S, tt, h, nsim = NSIM, seed = SEED, direct = FALSE) {
   set.seed(seed)
   TH <- rmvn(nsim, fr$fit$coefficients, vcov(fr$fit))
   weeks <- (min(tt) - h + 1L):max(tt)
@@ -171,7 +184,8 @@ hhh4_param_paths <- function(fr, S, tt, h, nsim = NSIM, seed = SEED) {
     cp <- hhh4_components(fr, TH[k, ], weeks)
     NU[k, , ] <- cp$nu; LAM[k, , ] <- cp$lam; PHI[k, , ] <- cp$phi
   }
-  p <- hhh4_run_paths(fr, S, tt, h, nsim, NU, LAM, PHI, exp(TH[, fr$od]), weeks, draw_t = TRUE)
+  p <- hhh4_run_paths(fr, S, tt, h, nsim, NU, LAM, PHI, exp(TH[, fr$od]), weeks, draw_t = TRUE,
+                      direct = direct)
   wk <- rep(S$cal$mmwr_week[tt], nC)
   list(means = hhh4_rows(p$MU), draws = statewide_draws(wk, hhh4_rows(p$YT)), maxsim = p$maxsim)
 }
@@ -200,21 +214,25 @@ run_hhh4_fold <- function(S, win, model, fold, horizons = HORIZONS) {
                   S$d$mmwr_week <= WINDOWS[[win]][2])
   stopifnot(identical(S$d$county[r_te], rep(S$counties, each = length(tt))),  # rows-file order
             identical(as.numeric(S$d$wnv_cases[r_te]), as.numeric(S$Y[tt, ])))   # = county-major
-  frH <- NULL
+  frH <- list()                                   # H fits by lag (D14)
   for (h in todo) {
+    direct <- h %in% HHH4_DIRECT_H; lag <- if (direct) h else 1L
     ff <- fold_files(win, model, h, fold$scheme, fold$season)
     tag <- sprintf("%s %s h=%d %s %d", win, model, h, fold$scheme, fold$season)
     t0 <- proc.time()[["elapsed"]]
-    fr <- if (model == "H") { if (is.null(frH)) frH <- hhh4_fit_checked(S, subset); frH }
-          else hhh4_fit_checked(S, subset, h)
+    fr <- if (model == "H") {
+            k <- as.character(lag)
+            if (is.null(frH[[k]])) frH[[k]] <- hhh4_fit_checked(S, subset, NULL, lag)
+            frH[[k]]
+          } else hhh4_fit_checked(S, subset, h, lag)
     if (!fr$ok) { record_failure(ff, tag, fr$why); next }
-    fp <- hhh4_forecast_point(fr, S, tt, h)
+    fp <- hhh4_forecast_point(fr, S, tt, h, direct = direct)
     if (!is.na(fp$c9) && fp$c9 > HHH4_C9_TOL) {
       say(tag, sprintf(": C9 halves differ by %.5f > %.3f; rerunning with %d paths", fp$c9,
                        HHH4_C9_TOL, HHH4_C9_NSIM))
-      fp <- hhh4_forecast_point(fr, S, tt, h, HHH4_C9_NSIM)
+      fp <- hhh4_forecast_point(fr, S, tt, h, HHH4_C9_NSIM, direct = direct)
     }
-    pp <- hhh4_param_paths(fr, S, tt, h)
+    pp <- hhh4_param_paths(fr, S, tt, h, direct = direct)
     c8 <- hhh4_c8(fr, S, tt)
     maxsim <- max(fp$maxsim, pp$maxsim)
     if (maxsim > HHH4_EXPLODE) {
@@ -226,9 +244,11 @@ run_hhh4_fold <- function(S, win, model, fold, horizons = HORIZONS) {
     write_atomic(pp$draws, ff[["draws"]])
     if (model == "H") write_atomic(list(model = model, window = win, h = h, scheme = fold$scheme,
                                         season = fold$season, coef = fr$fit$coefficients,
-                                        seed = SEED, nsim = NSIM), ff[["means"]])
+                                        seed = SEED, nsim = NSIM, lag = lag, direct = direct),
+                                   ff[["means"]])
     write_atomic(data.table(window = win, model = model, h = h, scheme = fold$scheme,
-                            season = fold$season, n_lik_weeks = length(subset),
+                            season = fold$season, forecast = if (direct) "direct" else "paths",
+                            lag = lag, n_lik_weeks = length(subset),
                             n_test = length(r_te), converged = fr$ok,
                             loglik = fr$fit$loglikelihood, n_coef = length(fr$fit$coefficients),
                             size = exp(fr$fit$coefficients[[fr$od]]),

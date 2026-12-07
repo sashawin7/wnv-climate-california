@@ -1,3 +1,5 @@
+# Only for H as a path mixture (before D14; since D14 H at h = 4 is an exact NB and the summary
+# computes its C3 like G's and L's).
 # Stage 2 check C3 for H at h = 4 (STAGE1_PROPOSAL.md §7): expected number of county-weeks with
 # 0, 1, 2, ... cases under H's forecast distribution. For h = 2, 4 that distribution is the
 # exact mixture of NB distributions over 2,000 simulated paths (§4.2), which the fold files do
@@ -24,6 +26,8 @@ for (win in run_windows()) for (fold in fold_list()) {
   tag <- sprintf("%s H h=%d %s %d", win, H_C3, fold$scheme, fold$season)
   if (!file.exists(ff[["fit"]])) stop(tag, ": fold not finished; run stage2_run_hhh4.R first")
   rec <- fread(ff[["fit"]]); stored <- read_gz(ff[["rows"]])
+  if ("forecast" %in% names(rec) && rec$forecast == "direct")
+    stop(tag, ": H is a direct h-week NB here (D14); C3 is computed by stage2_summarize.py")
   fr <- hhh4_fit_checked(S, hhh4_subset(S, win, fold$train))
   if (!fr$ok || !identical(readRDS(ff[["means"]])$coef, fr$fit$coefficients))
     stop(tag, ": the refit differs from the stored fit")

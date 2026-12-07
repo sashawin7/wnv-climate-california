@@ -1,0 +1,5 @@
+window,model,h,scheme,season,term,kprime,edf,kindex,pvalue,rule,flag,stage
+w22_51,S,0,loso,2014,s(county),58,50.4202795470917,,,not applicable,FALSE,initial
+w22_51,S,0,loso,2014,s(week),9,6.93085309250347,0.828502704776609,0.04,k.check,TRUE,initial
+w22_51,S,0,loso,2014,s(county),58,50.4200836158371,,,not applicable,FALSE,after doubling
+w22_51,S,0,loso,2014,s(week),19,9.4828775822831,0.82860551907149,0.035,k.check,TRUE,after doubling

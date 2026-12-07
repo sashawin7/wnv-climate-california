@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>model_recommendations</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="MODEL_RECOMMENDATIONS_files/libs/clipboard/clipboard.min.js"></script>
+<script src="MODEL_RECOMMENDATIONS_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="MODEL_RECOMMENDATIONS_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="MODEL_RECOMMENDATIONS_files/libs/quarto-html/popper.min.js"></script>
+<script src="MODEL_RECOMMENDATIONS_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="MODEL_RECOMMENDATIONS_files/libs/quarto-html/anchor.min.js"></script>
+<link href="MODEL_RECOMMENDATIONS_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="MODEL_RECOMMENDATIONS_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="MODEL_RECOMMENDATIONS_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="MODEL_RECOMMENDATIONS_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="MODEL_RECOMMENDATIONS_files/libs/bootstrap/bootstrap-215b371544c282197b31c8aa00ce3677.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="model-recommendations-weekly-county-wnv-cases" class="level1">
+<h1>Model Recommendations: Weekly County WNV Cases</h1>
+<p>Which model to use to predict <code>wnv_cases</code> for a county-week row of <code>data/processed/ca_wnv_weather_weekly.csv</code>, using county, mean temperature, total precipitation, specific humidity and their lags. This answers <a href="OPEN_QUESTIONS.md#b11--which-statistical-model">B11 in OPEN_QUESTIONS.md</a>.</p>
+<p>The recommendation rests on three things: a review of the data, what earlier WNV studies used, and a test of the candidate models on this dataset with leave-one-season-out cross-validation. Checked November 2026 against the build of 2026-10-16 (CDPH file updated 2026-10-05).</p>
+<section id="in-short" class="level2">
+<h2 class="anchored" data-anchor-id="in-short">In short</h2>
+<ul>
+<li><strong>Weather adds very little predictive skill on this data.</strong> With county, temperature, precipitation and humidity at lags 0–16 weeks, the best model beats a plain county + week-of-year baseline by about 3% (Poisson deviance). Weather mainly encodes the seasonal cycle, and it doesn’t predict whether a season will be big or small.</li>
+<li><strong>Recent case counts are the strongest predictor.</strong> Cases from 4+ weeks earlier cut prediction error by 18%; from the last 4 weeks, by 25%. Once they’re in, weather adds nothing. Whether the model may use them depends on what it’s for (<a href="#decisions-to-make">Decision 1</a>).</li>
+<li><strong>Recommended model: a negative binomial GAM</strong> (<code>mgcv::bam</code> in R) with a log(population) offset, a county random effect, a smooth seasonal curve and, for forecasting, a smooth term for recent cases. It ties for the best out-of-sample score, gives a full count distribution (intervals, probabilities of ≥ 1 case), and its assumptions are met or can be handled (Section 4).</li>
+<li><strong>Add weather as a distributed-lag term (DLNM)</strong> when the question is about weather. The fitted temperature curve is sensible (peak risk at 24–26 °C, 6–9 weeks before the report), but expect it to describe the seasonal pattern more than add prediction.</li>
+<li><strong>If the model may use weather inputs only, LightGBM is the most accurate.</strong> With a Poisson loss and population offset it beats the seasonal baseline by 2.7%, against 0.7% for the GAM. Keep it as the comparison model either way.</li>
+<li><strong>Not needed:</strong> zero-inflated or hurdle models. A negative binomial with county and season terms predicts the share of zeros almost exactly, in and out of sample.</li>
+<li><strong>Always report skill against the seasonal baseline,</strong> with whole seasons held out. Forecasting challenges found simple historical baselines hard to beat, and that holds here too.</li>
+</ul>
+<hr>
+</section>
+<section id="what-the-data-look-like" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-data-look-like">1. What the data look like</h2>
+<p>These facts decide which models are valid. Numbers are for 2006 week 1 to 2026 week 39 unless noted.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Feature</th>
+<th>Value</th>
+<th>What it means for the model</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rows</td>
+<td>62,814 county-weeks (58 counties)</td>
+<td>Enough for a GAM or boosting; not for deep learning</td>
+</tr>
+<tr class="even">
+<td>Cases</td>
+<td>6,770</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Zeros</td>
+<td>95.7% of rows</td>
+<td>Needs a count model that allows many zeros</td>
+</tr>
+<tr class="even">
+<td>Mean, variance of weekly cases</td>
+<td>0.108, 0.82</td>
+<td>Variance 7.6× the mean: overdispersed, so Poisson is wrong</td>
+</tr>
+<tr class="odd">
+<td>Weeks with cases</td>
+<td>MMWR weeks 24–53 (3 cases earlier, ever)</td>
+<td>Weeks 1–17 carry no information; fit on weeks 18–53</td>
+</tr>
+<tr class="even">
+<td>Counties with no case ever</td>
+<td>8 (Alpine, Del Norte, Lassen, Mariposa, Plumas, San Benito, Sierra, Trinity)</td>
+<td>County as a <em>fixed</em> effect breaks for these; use a random effect</td>
+</tr>
+<tr class="odd">
+<td>Concentration</td>
+<td>Top 11 counties have 81% of cases; Los Angeles alone 30%</td>
+<td>Results are driven by a few counties</td>
+</tr>
+<tr class="even">
+<td>Year-to-year range</td>
+<td>106 (2010) to 801 (2014) cases</td>
+<td>The hardest part to predict</td>
+</tr>
+<tr class="odd">
+<td>Week 52/53</td>
+<td>263 + 68 cases, a spike after the season has ended</td>
+<td>Year-end catch-up reports (A2); no model can predict them</td>
+</tr>
+<tr class="even">
+<td>Weekly autocorrelation of cases (big counties)</td>
+<td>r = 0.5–0.77 at lag 1; Fresno 0.15</td>
+<td>Rows are not independent</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Weather is mostly a stand-in for the season.</strong> Raw temperature is correlated with cases, peaking 8–10 weeks earlier (Spearman ρ = 0.28; humidity 0.17; precipitation −0.13). But when each county’s usual seasonal cycle is subtracted from both weather and cases, the correlation drops to almost nothing at every lag from 0 to 20 weeks (|r| &lt; 0.04). Unusually warm or humid weeks are not followed by unusually many cases, at least not linearly. Summer-average anomalies don’t track season totals either (r ≈ 0.05 by county-year, 0.08 statewide).</p>
+<p><strong>Collinearity.</strong> Among in-season rows, <code>tavg</code> correlates 0.98–0.99 with <code>tmax</code> and <code>tmin</code> and 0.89 with <code>vpd</code>, and 0.61 with <code>sph</code>. Neighbouring lags are also correlated (<code>tavg</code> with its 4-week lag: 0.76). Use one temperature variable, and model the lags jointly rather than as separate regressors. Once the seasonal cycle is removed, the three requested variables are only weakly correlated (0.14–0.29), so they can enter together.</p>
+<p><strong>Precipitation</strong> is 0 in 65% of summer weeks and heavily skewed. <code>log1p(prcp_total)</code> works better than the raw total.</p>
+</section>
+<section id="what-earlier-studies-used" class="level2">
+<h2 class="anchored" data-anchor-id="what-earlier-studies-used">2. What earlier studies used</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Study</th>
+<th>Data</th>
+<th>Model</th>
+<th>Relevant finding</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11226093/">Parker et al.&nbsp;2024, <em>PLOS NTD</em></a></td>
+<td>CDPH cases, 11 high-burden CA counties, 2017–2022, <strong>monthly</strong></td>
+<td>Zero-inflated NB; NB GEE with AR(1); month and county factors; weather lagged 1 month</td>
+<td>IRR ≈ 1.05 per °F. GEE predicted peaks better; ZINB fit winter zeros but did worse in the season. Monthly counts used “to remove inconsistent lags in reporting”</td>
+</tr>
+<tr class="even">
+<td><a href="https://vtechworks.lib.vt.edu/items/35f5a0cd-9734-4d12-aff0-bd3c9e1c6e36/full">Holcomb et al.&nbsp;2023, <em>Parasites &amp; Vectors</em></a>; <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12020065/">Harp et al.&nbsp;2025</a></td>
+<td>CDC WNV forecasting challenges, US counties, yearly</td>
+<td>Many teams’ models vs a NB baseline fitted to each county’s past counts</td>
+<td><strong>The historical baseline scored as well as or better than complex models.</strong> Climate data helped somewhat; mosquito and land-use data did not</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10766066/">ArboMAP (Davis, Wimberly et al.); Nekorchuk et al.&nbsp;2023</a></td>
+<td>US counties, <strong>weekly</strong></td>
+<td>Binomial GAM in <code>mgcv::bam</code>, weather as smooth distributed lags over 151–181 days, plus mosquito infection rates</td>
+<td>The closest published design to ours. A South Dakota validation reached AUC 0.85 (<a href="https://www.pubmed.gov/35972761/">PubMed 35972761</a>)</td>
+</tr>
+<tr class="even">
+<td><a href="https://researchonline.lshtm.ac.uk/id/eprint/3429699">Gasparrini et al.&nbsp;2017, <em>Biometrics</em></a></td>
+<td>Method</td>
+<td>Penalized distributed lag non-linear models in <code>mgcv</code></td>
+<td>Smoothing penalties choose the shape of the lag curve, so lags needn’t be picked in advance</td>
+</tr>
+<tr class="odd">
+<td><a href="https://elifesciences.org/articles/58511.pdf">Shocket et al.&nbsp;2020, <em>eLife</em></a></td>
+<td>US counties; lab trait data</td>
+<td>Thermal performance models</td>
+<td><strong>WNV transmission peaks at about 24 °C and falls at higher temperatures.</strong> Temperature must enter nonlinearly</td>
+</tr>
+<tr class="even">
+<td><a href="https://bioone.org/journals/journal-of-medical-entomology/volume-43/issue-2/0022-2585(2006)043%5B0309:EOTOTT%5D2.0.CO;2/Effects-of-Temperature-on-the-Transmission-of-West-Nile-Virus/10.1603/0022-2585(2006)043%5B0309:EOTOTT%5D2.0.CO;2.full">Reisen et al.&nbsp;2006, <em>J Med Entomol</em></a></td>
+<td><em>Culex tarsalis</em>, California</td>
+<td>Lab degree-day model</td>
+<td>Virus development stops below 14.3 °C and needs 109 degree-days. Used in California’s response plan</td>
+</tr>
+<tr class="odd">
+<td><a href="https://doi.org/10.1098/rspb.2016.2078">Paull et al.&nbsp;2017, <em>Proc R Soc B</em></a></td>
+<td>US states, 15 years</td>
+<td>Regression on drought, temperature, prior immunity</td>
+<td>Drought and <strong>prior-year epidemics</strong> (immunity) drive year-to-year size more than temperature does</td>
+</tr>
+<tr class="even">
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4183387/">Wimberly et al.&nbsp;2014, <em>AJTMH</em></a></td>
+<td>US regions</td>
+<td>Yearly anomalies</td>
+<td>Effects of temperature and precipitation anomalies differ by region</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6546252">Keyel et al.&nbsp;2019, <em>PLOS ONE</em></a></td>
+<td>NY and CT</td>
+<td>Random forest, leave-one-year-out CV</td>
+<td>Climate improved county-level prediction of human cases; still over- and under-predicted</td>
+</tr>
+<tr class="even">
+<td><a href="https://core.ac.uk/download/417953992.pdf">Lowe et al.&nbsp;2021, <em>Lancet Planet Health</em></a></td>
+<td>Dengue, Brazil</td>
+<td>Bayesian spatiotemporal DLNM (INLA)</td>
+<td>A possible later extension: borrows strength between neighbouring areas</td>
+</tr>
+</tbody>
+</table>
+<p>Three lessons from these studies:</p>
+<ol type="1">
+<li><strong>Count model:</strong> negative binomial with a population offset is the standard. Zero inflation is used sometimes, but didn’t help predictions in the California study.</li>
+<li><strong>Weather lags:</strong> the delays add up along the chain from weather to mosquito to infection to report (OPEN_QUESTIONS B3). Studies that let the data choose the lag shape (ArboMAP, DLNMs) use windows of 5–6 months. Temperature effects are nonlinear and peak around 24 °C.</li>
+<li><strong>Validation:</strong> hold out whole years, and always compare against a historical baseline.</li>
+</ol>
+</section>
+<section id="models-tested-on-this-data" class="level2">
+<h2 class="anchored" data-anchor-id="models-tested-on-this-data">3. Models tested on this data</h2>
+<p><strong>Set-up.</strong> Leave-one-season-out cross-validation over 2006–2025: each season in turn is held out, the model is fitted to the other 19, and the held-out season is predicted. Rows are MMWR weeks 18–53 (40,832 held-out county-weeks, 6,515 cases). 2026 is left out because its season is incomplete. All models use a log(population) offset.</p>
+<p>Weather inputs are lags 0–16 weeks of <code>tavg</code>, <code>sph</code> (g/kg) and <code>log1p(prcp_total)</code>. “Cases 4+ weeks earlier” is log(1 + cases in weeks <em>t</em>−7 to <em>t</em>−4), which would be known 4 weeks ahead. “1+ weeks earlier” uses weeks <em>t</em>−4 to <em>t</em>−1.</p>
+<p><strong>Scores</strong> (lower is better for the first three). Poisson deviance and NB log score are per county-week. The last two columns measure whether the model gets the <strong>size of each season</strong> right (correlation of log statewide totals across the 20 held-out years) and <strong>timing within the season</strong> (correlation of statewide weekly totals, averaged over years).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>Inputs</th>
+<th>Poisson deviance</th>
+<th>NB log score</th>
+<th>MAE</th>
+<th>Season size r</th>
+<th>Weekly timing r</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Historical mean</td>
+<td>County × week-of-year mean incidence</td>
+<td>0.752</td>
+<td>—</td>
+<td>0.211</td>
+<td>−0.63</td>
+<td>0.78</td>
+</tr>
+<tr class="even">
+<td><strong>GAM: seasonal baseline</strong></td>
+<td>County + week of year</td>
+<td>0.493</td>
+<td>0.2450</td>
+<td>0.214</td>
+<td>−0.62</td>
+<td>0.77</td>
+</tr>
+<tr class="odd">
+<td>GAM: + weather DLNM</td>
+<td>+ temp, humidity, precip lags 0–16</td>
+<td>0.489</td>
+<td>0.2455</td>
+<td>0.211</td>
+<td>0.00</td>
+<td>0.78</td>
+</tr>
+<tr class="even">
+<td>LightGBM: seasonal baseline</td>
+<td>County + week of year</td>
+<td>0.490</td>
+<td>—</td>
+<td>0.214</td>
+<td>−0.63</td>
+<td>0.78</td>
+</tr>
+<tr class="odd">
+<td>LightGBM: weather only</td>
+<td>County + weather lags (no week)</td>
+<td>0.485</td>
+<td>—</td>
+<td>0.206</td>
+<td>−0.01</td>
+<td>0.78</td>
+</tr>
+<tr class="even">
+<td>LightGBM: + weather</td>
+<td>County + week + weather lags</td>
+<td>0.477</td>
+<td>—</td>
+<td>0.204</td>
+<td>−0.02</td>
+<td>0.79</td>
+</tr>
+<tr class="odd">
+<td>LightGBM: + weather + last season</td>
+<td>+ previous season’s incidence</td>
+<td>0.469</td>
+<td>—</td>
+<td>0.200</td>
+<td>0.23</td>
+<td>0.79</td>
+</tr>
+<tr class="even">
+<td>GAM: season + cases 4+ wk earlier</td>
+<td>No weather</td>
+<td>0.404</td>
+<td>0.2367</td>
+<td>0.186</td>
+<td>0.91</td>
+<td>0.77</td>
+</tr>
+<tr class="odd">
+<td>GAM: + weather DLNM + cases 4+ wk earlier</td>
+<td></td>
+<td>0.406</td>
+<td>0.2374</td>
+<td>0.185</td>
+<td>0.85</td>
+<td>0.78</td>
+</tr>
+<tr class="even">
+<td>LightGBM: + weather + cases 4+ wk earlier</td>
+<td></td>
+<td>0.404</td>
+<td>—</td>
+<td>0.182</td>
+<td>0.78</td>
+<td>0.78</td>
+</tr>
+<tr class="odd">
+<td>LightGBM: + weather + cases 1+ wk earlier</td>
+<td></td>
+<td>0.370</td>
+<td>—</td>
+<td>0.170</td>
+<td>0.93</td>
+<td>0.80</td>
+</tr>
+</tbody>
+</table>
+<p>The negative season-size correlations of the baselines are an artefact of leaving a year out: a held-out big year makes the training years look smaller, and the reverse, so the prediction moves the wrong way. A model with no year-specific information should be read as r ≈ 0.</p>
+<p><strong>What the scores show:</strong></p>
+<ol type="1">
+<li><strong>Weather adds very little beyond county and season.</strong> The weather DLNM improves the GAM’s deviance by 0.7% and makes its log score slightly worse. LightGBM gains 2.7%. The weather-only LightGBM model (no week-of-year term) does as well as the seasonal baseline, which shows the weather is mainly encoding the season.</li>
+<li><strong>Weather does not predict how big a season will be.</strong> All models built from weather alone have season-size correlations of about 0. They predicted 2014 (801 cases) at about 365 and 2025 (117 cases) at about 360.</li>
+<li><strong>Recent cases are the strongest predictor.</strong> Cases from 4+ weeks earlier cut deviance by 18% and bring season-size correlation to 0.91. Cases from the last 4 weeks cut it by 25%.</li>
+<li><strong>Weather adds nothing once recent cases are in.</strong> Adding the weather DLNM to the GAM with 4-week cases makes it slightly worse (deviance 0.404 → 0.406, log score 0.2367 → 0.2374). LightGBM with weather and 4-week cases (0.404) ties the GAM without weather.</li>
+<li><strong>GAM and LightGBM perform about the same.</strong> LightGBM is slightly better with weather inputs (0.477 vs 0.489), probably because it picks up interactions such as weather × county. The two tie once recent cases are added.</li>
+<li><strong>Year-end weeks are unpredictable.</strong> Weeks 52–53 have the same deviance under every model (about 1,450), consistent with catch-up reporting (A2).</li>
+</ol>
+<p><strong>The weather effects the GAM finds are biologically sensible, even if they add little to prediction.</strong> In the full-data fit:</p>
+<ul>
+<li><strong>Temperature (significant):</strong> risk rises from 12 °C to a peak at 24–26 °C, then falls. A sustained 28 °C is lower risk than 24 °C, and 30 °C is about as risky as 20 °C. This matches the 24 °C optimum in Shocket et al.&nbsp;2020.</li>
+<li><strong>Timing:</strong> the lag curve peaks 6–9 weeks before the report week. A +5 °C week at lag 7 raises risk by about 10%.</li>
+<li><strong>Precipitation:</strong> significant (p &lt; 0.001).</li>
+<li><strong>Humidity:</strong> not significant once temperature is in (p = 0.11–0.39).</li>
+</ul>
+<p>The temperature effect is nearly confounded with the seasonal curve (concurvity 0.90), so it shouldn’t be read as a precise causal estimate.</p>
+</section>
+<section id="assumptions-of-the-recommended-model-checked" class="level2">
+<h2 class="anchored" data-anchor-id="assumptions-of-the-recommended-model-checked">4. Assumptions of the recommended model, checked</h2>
+<p>Checked on the negative binomial GAM with weather DLNM (full-data fit leaving out 2014) and on the cross-validated predictions.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Assumption</th>
+<th>Met?</th>
+<th>Evidence</th>
+<th>If not, what to do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Outcome is a non-negative count</td>
+<td>Yes</td>
+<td><code>wnv_cases</code> is an integer ≥ 0</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Variance follows the negative binomial (μ + μ²/θ)</td>
+<td>Yes</td>
+<td>θ = 0.38–0.43, strong overdispersion. Expected vs observed counts: 0s 36,333 vs 36,362; 1s 1,438 vs 1,358; 2s 430 vs 453; 3s 196 vs 206</td>
+<td>The largest weeks are slightly underpredicted (≥ 10 cases: 68 expected vs 82 observed). Acceptable; note it</td>
+</tr>
+<tr class="odd">
+<td>No excess zeros</td>
+<td>Yes</td>
+<td>Expected zeros match observed within 0.1%. Out of sample, predicted share of zeros 93.6% vs 93.65% observed</td>
+<td>No zero-inflation needed</td>
+</tr>
+<tr class="even">
+<td>Correct functional form</td>
+<td>Yes</td>
+<td>Smooth terms; temperature response is unimodal, which a linear term would miss</td>
+<td>Keep splines; don’t use linear lag terms</td>
+</tr>
+<tr class="odd">
+<td>Rows independent given the predictors</td>
+<td><strong>No</strong>, without a recent-cases term</td>
+<td>Residual lag-1 autocorrelation 0.13 pooled over 8 high-burden counties; 0.17–0.27 in Los Angeles, Kern, Riverside and Orange</td>
+<td>For forecasting, add the recent-cases term. For confidence intervals on weather effects, resample whole seasons (block bootstrap by year)</td>
+</tr>
+<tr class="even">
+<td>Population offset is right</td>
+<td>Yes, with the county effect</td>
+<td>Across counties, cases scale with population^0.79 (95% CI 0.76–0.82), not 1:1. The county random effect absorbs this; the offset then only handles population change within a county</td>
+<td>Don’t drop the county term. Sensitivity check: replace the offset with <code>s(log_pop)</code></td>
+</tr>
+<tr class="odd">
+<td>Weather terms are separable from the season</td>
+<td><strong>Partly</strong></td>
+<td>Concurvity of the temperature term with the other terms is 0.90</td>
+<td>Fine for prediction. Don’t treat the temperature curve as a precise causal estimate; report it with a model without <code>s(week)</code> as a sensitivity check</td>
+</tr>
+<tr class="even">
+<td>County random effects roughly normal</td>
+<td>Not checked</td>
+<td>58 counties; the 8 zero-case counties get very low fitted rates (largest weekly mean 0.006)</td>
+<td>Check a Q–Q plot of the county effects</td>
+</tr>
+<tr class="odd">
+<td>Seasons are comparable (for cross-validation)</td>
+<td>Can’t test fully</td>
+<td>Reporting may have changed over time (L2), e.g.&nbsp;in 2020</td>
+<td>Plot residuals by year; keep 2026 as a separate final test</td>
+</tr>
+<tr class="even">
+<td>Predictors known at prediction time</td>
+<td>Depends on use</td>
+<td>Same-week weather (lag 0) and recent cases aren’t known in advance</td>
+<td>For an <em>h</em>-week-ahead forecast, use only weather lags ≥ <em>h</em> and cases lagged ≥ <em>h</em> (the cross-validation above used weather lags from 0, which slightly flatters weather in the 4-week models)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Resources</strong> are covered in <a href="#resources">Resources</a>: everything needed is installed except LightGBM, which is a one-line install.</p>
+</section>
+<section id="recommended-specification" class="level2">
+<h2 class="anchored" data-anchor-id="recommended-specification">5. Recommended specification</h2>
+<p><strong>Data preparation</strong></p>
+<ol type="1">
+<li>From the full weekly table, sorted by county and week, build lags 0–16 of <code>tavg</code>, <code>sph × 1000</code> (g/kg) and <code>log1p(prcp_total)</code> by shifting within each county. The existing <code>*_lag&lt;k&gt;</code> columns only go to 8 weeks.</li>
+<li>For forecasting <em>h</em> weeks ahead, build <code>roll_h = log1p(cases in weeks t−h−3 … t−h)</code> within each county.</li>
+<li>Fit on MMWR weeks 18–53 of 2006–2025. Weeks 1–17 had 3 cases in 20 years; predict them as 0.</li>
+</ol>
+<p><strong>Model</strong> (R, <code>mgcv</code>)</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mgcv)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>lagmat <span class="ot">&lt;-</span> <span class="cf">function</span>(d, v) <span class="fu">as.matrix</span>(d[, <span class="fu">sprintf</span>(<span class="st">"%s_L%02d"</span>, v, <span class="dv">0</span><span class="sc">:</span><span class="dv">16</span>)])</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>dat <span class="ot">&lt;-</span> <span class="fu">as.list</span>(d)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>dat<span class="sc">$</span>Tm <span class="ot">&lt;-</span> <span class="fu">lagmat</span>(d, <span class="st">"tavg"</span>); dat<span class="sc">$</span>Sm <span class="ot">&lt;-</span> <span class="fu">lagmat</span>(d, <span class="st">"sph_g"</span>); dat<span class="sc">$</span>Pm <span class="ot">&lt;-</span> <span class="fu">lagmat</span>(d, <span class="st">"lprcp"</span>)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co"># one copy of the lag matrix per term; mgcv's identifiability check fails if they share one</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>dat<span class="sc">$</span>L1 <span class="ot">&lt;-</span> dat<span class="sc">$</span>L2 <span class="ot">&lt;-</span> dat<span class="sc">$</span>L3 <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="dv">0</span><span class="sc">:</span><span class="dv">16</span>, <span class="fu">nrow</span>(d), <span class="dv">17</span>, <span class="at">byrow =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>fit <span class="ot">&lt;-</span> <span class="fu">bam</span>(wnv_cases <span class="sc">~</span> <span class="fu">offset</span>(log_pop)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>             <span class="sc">+</span> <span class="fu">s</span>(county, <span class="at">bs =</span> <span class="st">"re"</span>)         <span class="co"># county level, shrunk toward the state mean</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>             <span class="sc">+</span> <span class="fu">s</span>(week, <span class="at">k =</span> <span class="dv">12</span>)              <span class="co"># seasonal curve</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>             <span class="sc">+</span> <span class="fu">te</span>(Tm, L1, <span class="at">k =</span> <span class="fu">c</span>(<span class="dv">5</span>, <span class="dv">5</span>))      <span class="co"># temperature: exposure x lag surface</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>             <span class="sc">+</span> <span class="fu">te</span>(Sm, L2, <span class="at">k =</span> <span class="fu">c</span>(<span class="dv">5</span>, <span class="dv">5</span>))      <span class="co"># specific humidity</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>             <span class="sc">+</span> <span class="fu">te</span>(Pm, L3, <span class="at">k =</span> <span class="fu">c</span>(<span class="dv">4</span>, <span class="dv">5</span>))      <span class="co"># log(1 + precipitation)</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>             <span class="sc">+</span> <span class="fu">s</span>(roll_h, <span class="at">k =</span> <span class="dv">4</span>),            <span class="co"># recent cases (forecasting only)</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>           <span class="at">family =</span> <span class="fu">nb</span>(), <span class="at">data =</span> dat, <span class="at">method =</span> <span class="st">"fREML"</span>,</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>           <span class="at">discrete =</span> <span class="cn">TRUE</span>, <span class="at">nthreads =</span> <span class="dv">8</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><code>county</code> must be a factor and <code>week</code> numeric. Each <code>te(matrix, lag matrix)</code> term is summed across its 17 columns, which is how <code>mgcv</code> fits a penalized distributed lag non-linear model (Gasparrini et al.&nbsp;2017).</p>
+<p><strong>Comparison model</strong> (Python, LightGBM)</p>
+<ul>
+<li><code>objective = "poisson"</code>, with <code>init_score = log_pop + log(training cases / training population)</code>. Without the second part the boosting starts far from the data and doesn’t converge.</li>
+<li>Inputs: county (categorical), week, the 51 lag columns, and optionally the recent-cases term.</li>
+<li>Settings used here: learning rate 0.03, 500 rounds, 15 leaves, at least 100 rows per leaf, feature fraction 0.7, bagging 0.8, L2 penalty 1.</li>
+<li>These weren’t tuned. If tuning, do it inside each training fold (nested), never on the held-out season.</li>
+</ul>
+<p><strong>Validation</strong></p>
+<ol type="1">
+<li>Leave one season out over 2006–2025, as in Section 3.</li>
+<li>Report Poisson deviance, NB log score, MAE, season-total calibration and within-season timing, always next to the seasonal baseline.</li>
+<li>Report skill separately for the 11 high-burden counties.</li>
+<li>Final check: predict 2026 with a model fitted on 2006–2025, after the last few incomplete weeks are dropped (A6).</li>
+</ol>
+<p><strong>Sensitivity analyses:</strong> without weeks 52–53 (B2); monthly counts (B4); <code>s(log_pop)</code> instead of the offset; and no <code>s(week)</code> term, to see how much of the weather effect is seasonal.</p>
+</section>
+<section id="models-not-recommended" class="level2">
+<h2 class="anchored" data-anchor-id="models-not-recommended">6. Models not recommended</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>Why not</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Poisson GLM</td>
+<td>Variance is 7.6× the mean. Prediction intervals would be far too narrow</td>
+</tr>
+<tr class="even">
+<td>Zero-inflated or hurdle NB</td>
+<td>The NB already predicts the zeros (Section 4). It adds a second set of parameters to estimate and interpret, and in Parker et al.&nbsp;2024 it did worse in the season</td>
+</tr>
+<tr class="odd">
+<td>NB GEE with AR(1) (Parker et al.)</td>
+<td>Good for population-average coefficients with robust standard errors. But it has no likelihood, so no predictive distribution, AIC or log score, and <code>statsmodels</code> GEE can’t fit smooth lag surfaces. Its job here is inference, not prediction</td>
+</tr>
+<tr class="even">
+<td>County as a fixed effect</td>
+<td>The 8 counties with no cases have estimates of −∞, so the fit fails to converge. A random effect shrinks them toward the state mean instead</td>
+</tr>
+<tr class="odd">
+<td>Year fixed or random effects</td>
+<td>A new year’s effect is unknown when predicting it, so the model would fall back to the average year. Fine for explaining past years, useless for predicting new ones. Use prior-season incidence or recent cases instead</td>
+</tr>
+<tr class="even">
+<td>Separate regressors for each lag (<code>tavg_lag1</code> … <code>tavg_lag8</code>)</td>
+<td>Neighbouring lags are highly correlated (r ≈ 0.7–0.8), so coefficients swing in sign and size. The distributed-lag term estimates one smooth lag curve instead</td>
+</tr>
+<tr class="odd">
+<td>Random forest</td>
+<td>Squared-error loss doesn’t respect counts or population. LightGBM with a Poisson loss and an offset does the same job better</td>
+</tr>
+<tr class="even">
+<td>LSTM or other deep learning</td>
+<td>20 seasons and 6,770 cases are far too few. Forecasting challenges found complex models no better than simple ones</td>
+</tr>
+<tr class="odd">
+<td>Spatiotemporal Bayesian model (INLA, BYM2)</td>
+<td>A sensible later step: it would borrow strength between neighbouring counties. Not now: INLA isn’t installed, it needs a county adjacency graph, and it fits more slowly. Try it if residuals show clear spatial structure</td>
+</tr>
+<tr class="even">
+<td>Random k-fold cross-validation</td>
+<td>Rows from the same season share a year effect and are autocorrelated, so random folds leak information and overstate skill. Hold out whole seasons</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="decisions-to-make" class="level2">
+<h2 class="anchored" data-anchor-id="decisions-to-make">Decisions to make</h2>
+<p><strong>1. Can the model use recent case counts?</strong> This is the biggest choice, and it depends on what the model is for.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Purpose</th>
+<th>Lagged cases</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Measure how weather relates to cases</td>
+<td>No: they sit on the causal path and absorb the weather effect</td>
+<td>Model without AR terms; report exposure–lag curves</td>
+</tr>
+<tr class="even">
+<td>Forecast cases <em>h</em> weeks ahead</td>
+<td>Yes, lagged at least <em>h</em> weeks (only data that would exist at forecast time)</td>
+<td>Model with <code>roll_h</code> (Section 5), and weather lags ≥ <em>h</em></td>
+</tr>
+<tr class="odd">
+<td>Predict the season before it starts</td>
+<td>Only last season’s total</td>
+<td>Model with <code>prev_inc</code></td>
+</tr>
+</tbody>
+</table>
+<p>A reasonable default is to fit both: the weather-only model for the climate question and the 4-week-ahead model for prediction, reporting each against the seasonal baseline.</p>
+<p><strong>2. Year-end catch-up cases (B2).</strong> No model predicts weeks 52–53 any better than another: their deviance is the same (about 1,440–1,460) for every model, 7–10% of the total. Fit with and without weeks 52–53 as a sensitivity check. Dropping them is the cleaner choice for the weather question.</p>
+<p><strong>3. Weekly vs monthly (B4).</strong> The weekly model works: the NB fits the counts well, and the seasonal timing is predicted at r ≈ 0.78–0.80. Monthly counts would reduce reporting noise but cut the data to a quarter. Keep weekly as the main analysis; a monthly refit is a cheap robustness check against Parker et al.&nbsp;2024.</p>
+<p><strong>4. Which counties (B5).</strong> Keep all 58 in the fit: the county random effect handles the zero-case counties, and their predictions stay near zero (largest fitted weekly mean 0.006). Report skill separately for the 11 high-burden counties, since they drive the totals.</p>
+</section>
+<section id="resources" class="level2">
+<h2 class="anchored" data-anchor-id="resources">Resources</h2>
+<p>What the recommended work needs, and what this machine has (checked November 2026):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Need</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R with <code>mgcv</code></td>
+<td>R 4.6.0 with <code>mgcv</code>, <code>data.table</code>, <code>MASS</code>, <code>lme4</code>, <code>ggplot2</code> already installed</td>
+</tr>
+<tr class="even">
+<td>Time to fit the main GAM</td>
+<td>1–2 minutes with <code>bam(..., discrete = TRUE, nthreads = 12)</code>; 10 minutes without <code>discrete</code>. Adding the recent-cases term cuts it to about 30 s. Leave-one-season-out cross-validation is 20 fits per model, so 10–40 minutes. Fit one model at a time with many threads: three 4-thread fits in parallel were slower overall</td>
+</tr>
+<tr class="odd">
+<td>Memory</td>
+<td>Under 1 GB per fit; the machine has 15 GB and 14 cores</td>
+</tr>
+<tr class="even">
+<td>LightGBM</td>
+<td>Not in <code>requirements.txt</code>. <code>pip install lightgbm</code> (4.x); a full 20-fold run of six models takes a few minutes</td>
+</tr>
+<tr class="odd">
+<td><code>dlnm</code> R package</td>
+<td>Optional, for plotting exposure–lag surfaces. Not installed (<code>install.packages("dlnm")</code>)</td>
+</tr>
+<tr class="even">
+<td>Python-only alternative</td>
+<td><code>statsmodels</code> can fit an NB GLM with spline bases, but it has no smoothing penalties or random effects, so lag curves have to be chosen by hand. Use R for the GAM</td>
+</tr>
+<tr class="odd">
+<td>Data</td>
+<td>Everything needed is in the processed table. Lags beyond 8 weeks have to be built by shifting within county. The table starts at 2006 week 1, so 16-week lags exist from week 17 onward, before the fitting window starts</td>
+</tr>
+</tbody>
+</table>
+<p>The cross-validation scripts behind Section 3 are not in the repository yet. They were run from a scratch folder and can be added as <code>src/model_cv.R</code> and <code>src/model_cv_gbm.py</code> if wanted.</p>
+</section>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

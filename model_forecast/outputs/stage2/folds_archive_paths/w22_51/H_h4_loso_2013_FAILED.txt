@@ -1,0 +1,3 @@
+w22_51 H h=4 loso 2013
+C8: a simulated county-week reached 1909 (limit 400); rho_peak = 0.525; rho_max = 0.848
+2026-12-06 23:43:38

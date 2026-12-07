@@ -1,0 +1,5 @@
+window,model,h,scheme,season,term,kprime,edf,kindex,pvalue,rule,flag,stage
+w22_51,S,0,forward,2022,s(county),58,49.9821844853225,,,not applicable,FALSE,initial
+w22_51,S,0,forward,2022,s(week),9,6.8840551963399,0.844494526755256,0.0025,k.check,TRUE,initial
+w22_51,S,0,forward,2022,s(county),58,49.9823256490286,,,not applicable,FALSE,after doubling
+w22_51,S,0,forward,2022,s(week),19,9.05922604516693,0.844338720688203,0.0025,k.check,TRUE,after doubling

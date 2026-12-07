@@ -1,0 +1,2 @@
+window,model,h,scheme,season,n_train,n_test,converged,n_warnings,warnings,c2,k_used,theta,edf_total,fit_seconds,fold_seconds,finished_at
+w22_44,G,4,loso,2020,25346,1334,TRUE,0,"",none,county=-;week=10;own1=5;own4=5;nb4=5;std=5,0.60861305749848,65.0370307230641,1.8,3.4,2026-12-06 15:14:49

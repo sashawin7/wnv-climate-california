@@ -1,0 +1,2 @@
+window,model,h,scheme,season,n_train,n_test,n_inputs,rounds,converged,theta,theta_in_sample,n_warnings,threads,fit_seconds,fold_seconds,finished_at
+w22_51,LW,2,loso,2011,33060,1740,51,729,TRUE,0.614097011089597,3.72456125883773,0,4,64.1,65,2026-12-06 20:20:49

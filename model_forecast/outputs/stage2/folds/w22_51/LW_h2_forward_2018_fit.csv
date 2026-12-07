@@ -1,0 +1,2 @@
+window,model,h,scheme,season,n_train,n_test,n_inputs,rounds,converged,theta,theta_in_sample,n_warnings,threads,fit_seconds,fold_seconds,finished_at
+w22_51,LW,2,forward,2018,20880,1740,51,785,TRUE,0.81829240177169,327.764661528936,0,4,57.3,58.1,2026-12-06 21:00:30

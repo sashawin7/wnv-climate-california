@@ -1,0 +1,2 @@
+window,model,h,scheme,season,forecast,lag,n_lik_weeks,n_test,converged,loglik,n_coef,size,min_eigen_fisher,n_warnings,warnings,nsim_scores,c9_diff,c8_rho_peak,c8_rho_max,c8_max_sim,fit_seconds,fold_seconds,finished_at
+w22_51,H,2,forward,2021,direct,2,495,1740,TRUE,-6989.40031039224,128,0.701374614770523,0.359177229278009,0,"",,,0.6470765197674,2.09650191714997,59,5.2,11.5,2026-12-07 02:52:07

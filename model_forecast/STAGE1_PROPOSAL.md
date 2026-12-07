@@ -1,9 +1,11 @@
 # Stage 1 proposal: methods for forecasting weekly on-season WNV cases
 
-**Status: DRAFT for the plan author's approval (2026-11-28).** No predictions or scores exist.
-The only fit was one timed test fit (GAM family), which recorded time and convergence only
-(`DEVIATIONS.md` D1). Nothing here is used until it is approved. After approval, these choices
-are as fixed as `ANALYSIS_PLAN.md`.
+**Status: APPROVED and FROZEN (2026-12-06).** Drafted 2026-11-28; the plan author's decisions
+(2026-12-05) are in the table at the end and override the recommendations in §10. Frozen
+together with `ANALYSIS_PLAN.md` (`ANALYSIS_PLAN_frozen_2026-12-06.md`, D9). These choices are
+now as fixed as the plan: every later change is a numbered entry in `DEVIATIONS.md`. No
+predictions or scores existed at the freeze; the only fits were timed test fits that recorded
+time and convergence only (D1, D6, D8).
 
 **How to read this.**
 - §1 is the whole proposal in one table.
@@ -25,11 +27,11 @@ are as fixed as `ANALYSIS_PLAN.md`.
 
 | Item | Proposed | § |
 |---|---|---|
-| Recent-case inputs (all main models) | Known at week t − h: the county's own count that week; its 4-week sum (t−h−3 … t−h); the adjacent counties' 4-week sum | 3.1 |
+| Recent-case inputs (all main models) | Known at week t − h: the county's own count that week; its 4-week sum (t−h−3 … t−h); the adjacent counties' 4-week sum; for G and L also the county's season-to-date total (weeks 18 … t−h) | 3.1 |
 | **S** | As in `model_prediction`: `s(county, re) + s(week, cr, k=10)`, NB, `bam` | 3.2 |
-| **G** | S + smooth terms for the three recent-case inputs (on the log(1 + count) scale) | 3.3 |
+| **G** | S + smooth terms for the four recent-case inputs (on the log(1 + count) scale) | 3.3 |
 | **L** | LightGBM, Poisson loss with a log-population starting value. Settings fixed; the number of boosting rounds and an NB dispersion chosen by an inner cross-validation **inside the training seasons only** | 3.4 |
-| **E**, **E3** | Mixture of the members' full forecast distributions with fixed weights (½ each; ⅓ each) | 3.5 |
+| **E**, **E3** | One NB centred on the equal-weight average of the members' means (½ each; ⅓ each), dispersion the geometric mean of the members' θ (Q13) | 3.5 |
 | **H** | `surveillance::hhh4`, NegBin1. Endemic: county random intercept + population offset + 2 seasonal waves. Own-county autoregression: random intercept + 1 seasonal wave. Neighbours: adjacent counties, weights shared out equally, 1 seasonal wave | 3.6 |
 | Weather variants | G+W: penalized DLNM surfaces over lags h–16, one lag-matrix copy per term. L+W: the raw lag columns. H+W: a linear distributed lag with a smooth lag curve, in the endemic part | 3.7 |
 | County adjacency | Built locally from `data/raw/ca_counties.gpkg` (Census 2023 cartographic boundaries, already on disk). **No download needed** | 4.1 |
@@ -76,9 +78,17 @@ weekly series (all weeks of the year, so windows can reach before week 22):
 | `own1` | Cases in week t − h (the latest known week) | Most recent signal |
 | `own4` | Cases in weeks t−h−3 … t−h (4-week sum, includes `own1`) | Smooths sparse weekly counts; autocorrelation is about flat over lags 1–3 and falls after 4 |
 | `nb4` | Sum of `own4` over the county's adjacent counties | Neighbour signal (§2) |
+| `std` | Cases in weeks 18 … t−h of the same season (season-to-date total, includes `own4`). G and L only | Says whether **this season is running big or small**, which `model_prediction`'s models could not tell (season-size correlation about 0). Added by the plan author's decision, 2026-12-05, no results seen |
 
 G and L use `log(1 + x)` of each, which keeps the largest values (own4 up to 104, nb4 up to
-169 at h = 4) from dominating. Only cases from the **same season** enter, because all windows
+169 at h = 4) from dominating. `std` starts at week 18 because weeks 1–21 had 3 cases in
+20 seasons, so the start week makes no practical difference. For early forecasts (week 22 at
+h = 4) it covers only weeks 18–18 and is almost always 0; its value grows through the season.
+
+**H does not get `std`.** hhh4 forecasts 2 and 4 weeks ahead by running its one-week model
+forward (§4.2), and a season-to-date covariate would have to be updated along each simulated
+path. H's own-county autoregression and county random effects already carry the season's
+level forward. This is a stated difference between H and G/L in question 2. Only cases from the **same season** enter, because all windows
 end at least 4 weeks after week 1. So in leave-one-season-out testing, the held-out season's
 cases never appear in a training row.
 
@@ -111,6 +121,7 @@ log(mu) = log(population) + s(county, bs = "re") + s(week, bs = "cr", k = 10)
           + s(log1p(own1), bs = "cr", k = 5)
           + s(log1p(own4), bs = "cr", k = 5)
           + s(log1p(nb4),  bs = "cr", k = 5)
+          + s(log1p(std),  bs = "cr", k = 5)
 ```
 
 - **In plain words:** S's county level and seasonal curve, multiplied up or down according to
@@ -128,7 +139,8 @@ log(mu) = log(population) + s(county, bs = "re") + s(week, bs = "cr", k = 10)
 
 ### 3.4 L = LightGBM
 
-**Inputs:** county (categorical), MMWR week, `log1p(own1)`, `log1p(own4)`, `log1p(nb4)`.
+**Inputs:** county (categorical), MMWR week, `log1p(own1)`, `log1p(own4)`, `log1p(nb4)`,
+`log1p(std)`.
 
 **How it gets a full count distribution.** LightGBM predicts a mean, not a distribution. To
 score it with the same NB log score as G:
@@ -159,7 +171,7 @@ The held-out season and 2026 are never used in steps 2–4.
 | `feature_fraction`, `bagging_fraction` | 0.8, 0.8 (bagging every round) | some randomness against overfitting |
 | `lambda_l2` | 1 | mild shrinkage |
 | county | categorical, `min_data_per_group` 100, `cat_smooth` 10 | stops rare counties from getting their own branches |
-| seed, threads | 20261128, deterministic mode, fixed thread count | reproducible |
+| seed, threads | 20261128, deterministic mode, **4 threads** (fixed for every L fit; D8) | reproducible |
 
 *Disclosure:* these resemble the untuned settings of the pilot (learning rate 0.03, 500 rounds,
 15 leaves, 100 per leaf). Both are generic defaults for data like these. No pilot score was used
@@ -172,19 +184,24 @@ the round count, the setting that matters most, is already chosen inside the tra
 
 ### 3.5 E and E3 (ensembles)
 
-For each county-week, the ensemble's forecast is the **mixture** of its members' NB
-distributions with fixed weights. For E:
+**Decided (Q13, plan author, 2026-12-05): average the means.** For each county-week the
+ensemble's forecast is one NB distribution centred on the equal-weight average of its members'
+predicted means:
 
-`P_E(y) = ½ P_G(y) + ½ P_L(y)`
+`mu_E = ½ mu_G + ½ mu_L`,  `y ~ NB(mu_E, theta_E)`
 
-E3 uses ⅓ each of G, L and H. The log score and CRPS are computed from this mixture.
+E3 uses ⅓ each of G, L and H. The log score and CRPS are computed from this NB.
 
-- **Statewide draws:** the ensemble takes the same share of each member's statewide simulation
-  draws. Each draw stays whole, so the link between counties within a draw is kept.
+- **Dispersion, fixed now with no tuning:** `theta_E` is the geometric mean of the members'
+  dispersions from the same training fold (`sqrt(theta_G · theta_L)`; for E3 the cube root of
+  the three). Nothing is fitted to the ensemble's own scores, so nothing can use the held-out
+  season.
+- **Statewide draws:** draw k of the ensemble uses the average of the members' county means in
+  their draw k, then NB(`theta_E`) noise. Each draw stays whole, so the link between counties
+  within a draw is kept.
 - **No weights are fitted.**
-- **Alternative considered:** averaging the members' means, which gives one NB with an unclear
-  dispersion. Mixing distributions is the standard for probabilistic ensembles (the "linear
-  pool", Q13).
+- **Alternative not chosen:** mixing the members' full distributions (the "linear pool"),
+  which widens the forecast when members disagree.
 
 ### 3.6 H = hhh4 endemic–epidemic model
 
@@ -201,7 +218,9 @@ mu[c,t] = e[c] * exp(endemic part)                ← background cases, scaled b
 endemic part:   intercept + county random intercept (iid) + 2 sine/cosine waves in MMWR week
 log lambda:     intercept + county random intercept (iid) + 1 sine/cosine wave in MMWR week
 log phi:        intercept + 1 sine/cosine wave in MMWR week
-w[j,c]:         1 / (number of c's neighbours) if j is adjacent to c, else 0
+w[j,c]:         1 / (number of j's neighbours) if j is adjacent to c, else 0
+                (normalize = TRUE: each county's cases are shared equally among its
+                neighbours, surveillance's documented setup; Q4 decision, D6)
 ```
 
 - **In plain words:** expected cases = a background level (county size × county level ×
@@ -212,8 +231,11 @@ w[j,c]:         1 / (number of c's neighbours) if j is adjacent to c, else 0
 - **Waves use the MMWR week number,** `sin(2π·week/52)` and `cos(2π·week/52)`, so every year
   lines up, as in G's `s(week)`.
 - **County effects are random (shrunk), not fixed,** because of the zero-case counties (§2).
-- **Neighbourhood weights:** adjacent counties only, with fixed weights shared out equally
-  among neighbours, so no weight is estimated.
+- **Neighbourhood weights:** adjacent counties only (100 m rule, D5). Each county's cases are
+  shared out equally among its neighbours (`normalize = TRUE`, the package's documented
+  setup), so no weight is estimated.
+- **Random intercepts:** in hhh4, `ri()` already contains the overall intercept, so the
+  formulas are written `~ -1 + ri(...) + ...`. The model is unchanged.
 - **Alternatives (Q4 discusses them):**
   - a power-law decay over 2nd- and 3rd-order neighbours (`W_powerlaw`), which estimates one
     more parameter;
@@ -254,8 +276,12 @@ Weather inputs: `tavg` (°C), `sph × 1000` (g/kg) and `log1p(prcp_total)`, at l
   (`https://www2.census.gov/geo/tiger/GENZ2023/shp/`; URL in `src/config.py`). It is already
   on disk (SHA-256 `0940547311ac…`), so **nothing has to be downloaded**. The file is read
   only.
-- **Rule:** two counties are adjacent if their boundaries touch at least at one point (queen
-  contiguity), computed in California Albers (EPSG:3310).
+- **Rule (decided, Q3, plan author, 2026-12-05): 100 m tolerance.** Two counties are adjacent
+  if their boundaries come within 100 m of each other, computed in California Albers
+  (EPSG:3310). This adds Merced–Tuolumne and San Joaquin–Santa Clara to the strict-touching
+  pairs below, for 141 pairs. The 100 m file is
+  `outputs/stage1b/adjacency.csv` (Stage 1b, D5), used by every later stage; the strict file
+  `outputs/stage1/adjacency.csv` is kept unchanged as the Stage 1 record. *The figures below are for the strict rule as first built.*
   - This gives 139 pairs, saved in `outputs/stage1/adjacency.csv` (one row per direction).
   - Every county has 2–8 neighbours (median 5), and the graph is connected.
 - **Points for you to check (Q3):**
@@ -331,7 +357,7 @@ How each model gives its distribution:
 - **S and G:** NB(mean, θ) from the fit;
 - **L:** NB(LightGBM mean, θ estimated out of fold), §3.4;
 - **H:** a mixture of NB distributions, §4.2;
-- **E and E3:** mixtures, §3.5.
+- **E and E3:** NB(average of the members' means, θ_E), §3.5.
 
 ### 5.2 Secondary scores (reported, not used for decisions except in R5)
 
@@ -355,7 +381,7 @@ Each model gives 2,000 draws of the 58 counties together, summed to a statewide 
 | S, G | Coefficients drawn from `mgcv`'s posterior, then an NB draw per county-week (as `model_prediction`) |
 | H | Simulated paths, with parameter draws (§4.2) |
 | L | NB draws at L's means. **LightGBM gives no parameter uncertainty,** so L's statewide bands may be too narrow. This is stated, not fixed (Q14) |
-| E, E3 | Their members' draws in fixed shares |
+| E, E3 | Draw k averages the members' county means in their draw k, then NB(θ_E) noise (§3.5) |
 
 ### 5.4 Uncertainty in comparisons
 
@@ -390,8 +416,15 @@ change R4.
    - H is a small parametric model, with about 12 parameters plus random effects.
    - L is hundreds of trees.
    - E needs two models.
-3. Choose the **simplest model in that order whose difference from B is not reliably negative**,
-   meaning its 99.17% interval for (model − B) includes 0. If none qualifies, choose B.
+3. **Tie-break cascade (decided, Q8, plan author, 2026-12-05).** A model is *tied* with the
+   best at a horizon if its 99.17% season-bootstrap interval for (model − best at that horizon)
+   includes 0.
+   - Keep B and every model tied with B at h = 4.
+   - Among those kept, find the best at h = 2; keep it and every kept model tied with it.
+   - Among those kept, find the best at h = 1; keep it and every kept model tied with it.
+   - If more than one model is left, choose the simplest in the order above.
+   - *Caveat to report:* h = 1 scores are the most inflated by final rather than real-time
+     counts (Q11), and they can decide the winner only at the third step.
 4. This runs whatever the result, even if no model beats S. S is always reported next to it.
    Weather variants and E3 are not eligible (they are secondary).
 
@@ -473,7 +506,9 @@ fits.
 - **Stage 2 stop rule:** if the Stage 1b projection for the whole of Stage 2 exceeds **12
   hours**, I stop and ask before Stage 2.
 
-Fits run one at a time with 12 threads, as in `model_prediction`. All fits are resumable.
+Fits run one at a time, as in `model_prediction`: GAMs with 12 threads, LightGBM with 4 (D8).
+All fits are resumable. The Stage 1b projection on the second PC is about 11.9 hours for both
+scoring windows, under the 12-hour rule (D8).
 
 ---
 
@@ -512,3 +547,25 @@ Fits run one at a time with 12 threads, as in `model_prediction`. All fits are r
 | **Q13** | Ensembles: mix the full distributions (linear pool) rather than averaging the means? | **Mix the distributions.** It is the standard, and it needs no extra dispersion |
 | **Q14** | L's statewide bands carry no parameter uncertainty (LightGBM has none to draw from). Accept and state it, or bootstrap-refit L (about 100× the cost)? | **Accept and state it.** R5 coverage for L is then read with that caveat |
 | **Q15** | Stage 2 stop rule: stop and ask if the Stage 1b projection exceeds 12 hours? | **Yes** |
+
+### Decisions (plan author, 2026-12-05, no results seen)
+
+| # | Decision |
+|---|---|
+| Q1 | Install `surveillance` and `lightgbm` as R packages in `model_forecast/.rlib/` |
+| Q2 | All of G, L and H get the neighbours' recent cases |
+| Q3 | **100 m tolerance** for adjacency (not the recommendation): 141 pairs (§4.1) |
+| Q4 | The standard documented hhh4 approach: one-week model, run forward by simulating paths; direct neighbours with equal (row-normalised) weights |
+| Q5 | hhh4 fits weeks 19–44 (19–51 for the weeks 22–51 analysis); all models are scored on the same weeks |
+| Q6 | LightGBM: fixed settings; round count and θ by inner CV within training seasons |
+| Q7 | R3 at h = 4 with 98.3% intervals |
+| Q8 | **R4 with the tie-break cascade h = 4 → h = 2 → h = 1 → simplicity** (§6; not the recommendation) |
+| Q9 | R5 as written |
+| Q10 | 2026 test: only the R4 model and S |
+| Q11 | Final (not real-time) counts accepted and stated as a limitation |
+| Q12 | No previous-season totals |
+| Q13 | **Ensembles average the members' means** (§3.5; not the recommendation) |
+| Q14 | LightGBM's statewide bands carry no parameter uncertainty; accepted and stated |
+| Q15 | Stop and ask if the Stage 1b projection exceeds 12 hours (this includes refitting every model on weeks 22–51) |
+| New | Season-to-date total `std` added to G and L (§3.1); weeks 22–51 a required secondary scoring window; no horizons past 4 weeks (plan §3–§4) |
+

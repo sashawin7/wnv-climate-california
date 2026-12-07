@@ -1,0 +1,3 @@
+window,model,h,scheme,season,term,kprime,edf,kindex,pvalue,rule,flag,stage
+w22_44,S,0,forward,2020,s(county),58,49.4783913590217,,,not applicable,FALSE,initial
+w22_44,S,0,forward,2020,s(week),9,5.90233856821301,0.875625000926464,0.185,k.check,FALSE,initial

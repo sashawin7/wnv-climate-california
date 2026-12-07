@@ -1,0 +1,14 @@
+Stage 1b timed test fit, LightGBM family. Time and completion only: no predictions for
+any held-out season, no scores, no chosen round count or theta were saved or printed.
+date: 2026-12-06 12:40:39 EST
+model: L at h = 1 (no weather): county, week, own1, own4, nb4, std
+procedure: 5-fold inner CV by whole seasons (<= 2,000 rounds), round choice, theta ML on
+           out-of-fold means, final refit (STAGE1_PROPOSAL.md §3.4)
+training seasons: 2007-2025 (19 seasons), weeks 22-44; adjacency: 100 m rule (D5)
+rows: 25346; inputs: 6
+read CSV, elapsed seconds: 0.1
+build features, elapsed seconds: 0.4
+inner CV (5 trainings x 2,000 rounds) + theta, elapsed seconds: 37.8
+final refit, elapsed seconds: 1.6
+completed with a valid booster and finite theta: TRUE; warnings: 0
+R: R version 4.6.2 (2026-10-29 ucrt); lightgbm 4.7.0; threads: 4 of 12

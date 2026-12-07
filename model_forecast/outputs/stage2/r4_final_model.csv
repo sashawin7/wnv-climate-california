@@ -1,0 +1,5 @@
+window,scheme,final_model,kept_after_cascade,steps,decides
+w22_44,loso,L,"L,E","h=4: best E; kept L, E | h=2: best E; kept L, E | h=1: best E; kept L, E",True
+w22_44,forward,L,"L,E","h=4: best E; kept L, E | h=2: best E; kept L, E | h=1: best E; kept L, E",False
+w22_51,loso,L,"L,E","h=4: best E; kept L, E | h=2: best E; kept L, E | h=1: best E; kept L, E",False
+w22_51,forward,E,E,"h=4: best E; kept L, E | h=2: best E; kept E | h=1: best E; kept E",False

@@ -1,0 +1,3 @@
+# Frozen plans are hashed byte for byte: never convert their line endings.
+ANALYSIS_PLAN_frozen_2026-12-06.md -text
+ANALYSIS_PLAN_frozen_2026-12-06.sha256 -text

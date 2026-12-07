@@ -1,0 +1,107 @@
+Stage 2 mechanics test. SIMULATED CASES ONLY: the real case column was dropped on reading;
+cases were simulated from a known process on the real counties, populations, calendar,
+weather and adjacency (see the header of src/stage2_mechanics_test.R). No real fit, forecast
+or score was made. Fold files went to model_forecast/.cache/stage2_mechanics/ (not kept).
+date: 2026-12-06 13:47:08 EST
+simulated series: 60552 county-weeks, total 38723 cases, largest 103
+result: 81 checks, 81 passed, 0 failed
+
+PASS  A inputs h=1 cut t=807: unchanged up to t when weeks > t-h change
+PASS  A inputs h=1 cut t=807: week t+1 does change (test can see a leak)
+PASS  A inputs h=1 cut t=918: unchanged up to t when weeks > t-h change
+PASS  A inputs h=1 cut t=918: week t+1 does change (test can see a leak)
+PASS  A inputs h=1 cut t=549: unchanged up to t when weeks > t-h change
+PASS  A inputs h=1 cut t=549: week t+1 does change (test can see a leak)
+PASS  A inputs h=1 cut t=916: unchanged up to t when weeks > t-h change
+PASS  A inputs h=1 cut t=916: week t+1 does change (test can see a leak)
+PASS  A inputs h=1 cut t=192: unchanged up to t when weeks > t-h change
+PASS  A inputs h=1 cut t=192: week t+1 does change (test can see a leak)
+PASS  A inputs h=1 cut t=152: unchanged up to t when weeks > t-h change
+PASS  A inputs h=1 cut t=152: week t+1 does change (test can see a leak)
+PASS  A inputs h=2 cut t=807: unchanged up to t when weeks > t-h change
+PASS  A inputs h=2 cut t=807: week t+1 does change (test can see a leak)
+PASS  A inputs h=2 cut t=918: unchanged up to t when weeks > t-h change
+PASS  A inputs h=2 cut t=918: week t+1 does change (test can see a leak)
+PASS  A inputs h=2 cut t=549: unchanged up to t when weeks > t-h change
+PASS  A inputs h=2 cut t=549: week t+1 does change (test can see a leak)
+PASS  A inputs h=2 cut t=916: unchanged up to t when weeks > t-h change
+PASS  A inputs h=2 cut t=916: week t+1 does change (test can see a leak)
+PASS  A inputs h=2 cut t=192: unchanged up to t when weeks > t-h change
+PASS  A inputs h=2 cut t=192: week t+1 does change (test can see a leak)
+PASS  A inputs h=2 cut t=152: unchanged up to t when weeks > t-h change
+PASS  A inputs h=2 cut t=152: week t+1 does change (test can see a leak)
+PASS  A inputs h=4 cut t=807: unchanged up to t when weeks > t-h change
+PASS  A inputs h=4 cut t=807: week t+1 does change (test can see a leak)
+PASS  A inputs h=4 cut t=918: unchanged up to t when weeks > t-h change
+PASS  A inputs h=4 cut t=918: week t+1 does change (test can see a leak)
+PASS  A inputs h=4 cut t=549: unchanged up to t when weeks > t-h change
+PASS  A inputs h=4 cut t=549: week t+1 does change (test can see a leak)
+PASS  A inputs h=4 cut t=916: unchanged up to t when weeks > t-h change
+PASS  A inputs h=4 cut t=916: week t+1 does change (test can see a leak)
+PASS  A inputs h=4 cut t=192: unchanged up to t when weeks > t-h change
+PASS  A inputs h=4 cut t=192: week t+1 does change (test can see a leak)
+PASS  A inputs h=4 cut t=152: unchanged up to t when weeks > t-h change
+PASS  A inputs h=4 cut t=152: week t+1 does change (test can see a leak)
+PASS  A recent-case inputs use the right lag (own1_h at t = cases at t-h, same county)
+PASS  B G: converged on simulated data
+PASS  B G: coefficients identical when the held-out season's cases change  [max diff 0.00e+00]
+PASS  B L: chosen rounds below the cap  [rounds 562, theta 1.417, in-sample theta 1.790]
+PASS  B L: rounds, theta and predictions identical when the held-out season's cases change
+PASS  B H: C1 passes on simulated data  [convergence = TRUE; loglik = -27025.59; smallest Fisher eigenvalue = 3.354364]
+PASS  B H: coefficients identical when the held-out season's cases change
+PASS  B H+W: C1 passes on simulated data  [convergence = TRUE; loglik = -27021.24; smallest Fisher eigenvalue = 3.161156]
+PASS  B H+W: coefficients identical when the held-out season's weather changes
+PASS  C H h=1: forecast of week t unchanged when weeks > t-h change
+PASS  C H h=1: forecast changes when week t-h changes (test can see a leak)
+PASS  C H h=2: forecast of week t unchanged when weeks > t-h change
+PASS  C H h=2: forecast changes when week t-h changes (test can see a leak)
+PASS  C H h=4: forecast of week t unchanged when weeks > t-h change
+PASS  C H h=4: forecast changes when week t-h changes (test can see a leak)
+PASS  C H+W h=4: fit and forecast of week t unchanged when weather after t-h changes
+PASS  C H+W h=4: weather inputs for weeks <= t unchanged; week t+1 changes
+PASS  D H h=1: our one-week mean equals predict(fit)  [max diff 3.55e-15]
+PASS  D mixture of identical NBs scores exactly like that NB  [max diff 4.97e-14]
+PASS  D NB CRPS (row-specific theta) equals E|X-y| - E|X-X'|/2  [max diff 5.56e-13]
+PASS  D fast mixture scores equal a direct calculation (paths that differ)  [max diff 1.78e-15]
+PASS  C9 computed for H h=4 (2,000 paths)  [halves differ by 0.00037]
+PASS  D H parameter-draw paths are reproducible (E3 regenerates them from a refit)
+PASS  D H statewide draws: one row per test week, 2,000 draws
+PASS  C8 computed (spectral radius, largest simulated count)  [rho_peak 0.692, rho_max 0.728, max simulated 206 (true process rho ~ 0.70)]
+PASS  E G: more own-county recent cases -> higher forecast (s(own1), s(own4) rise)  [own1 0.09, own4 0.40 (log scale)]
+PASS  E G: more neighbour cases -> higher forecast (s(nb4) rises)  [0.70]
+PASS  E G: season curve peaks inside the season (true peak week 32)  [peak week 34]
+PASS  E L: more own-county and neighbour recent cases -> higher forecast  [own1 0.04, own4 0.13, nb4 0.28 (log scale)]
+PASS  E H: own-county and neighbour parts positive and near the truth (0.45, 0.25)  [mean lambda 0.463, mean phi 0.238]
+PASS  E H: endemic season curve peaks near week 32  [peak week 32]
+PASS  F S h=0: rows (1,334), statewide draws (23 x 2,000), fit file  [c2 = none]
+PASS  F G h=4: rows (1,334), statewide draws (23 x 2,000), fit file, means recipe  [c2 = none]
+PASS  F GW h=4: rows (1,334), statewide draws (23 x 2,000), fit file  [c2 = none]
+PASS  F L h=4: rows (1,334), statewide draws (23 x 2,000), fit file  [rounds = 562]
+PASS  F LW h=4: rows (1,334), statewide draws (23 x 2,000), fit file  [rounds = 595]
+PASS  F H h=1: rows (1,334), statewide draws (23 x 2,000), fit file, means recipe  [c9_diff = NA; c8_max_sim = 119]
+PASS  F H h=2: rows (1,334), statewide draws (23 x 2,000), fit file, means recipe  [c9_diff = 0.000309000615021482; c8_max_sim = 190]
+PASS  F H h=4: rows (1,334), statewide draws (23 x 2,000), fit file, means recipe  [c9_diff = 0.000365404886663701; c8_max_sim = 206]
+PASS  F HW h=4: rows (1,334), statewide draws (23 x 2,000), fit file  [c9_diff = 0.000832901239337769; c8_max_sim = 304]
+PASS  F a rerun skips finished folds
+PASS  F G means recipe reproduces G's means
+PASS  F E: mean = (G + L) / 2, theta = sqrt(theta_G theta_L), members' draws regenerated exactly
+PASS  F E3: mean = (G + L + H) / 3, theta = cube root of the product, H refit identical
+PASS  F E, E3: statewide draws 23 x 2,000; a rerun skips them
+
+elapsed seconds (simulated data; real data may differ):
+  G fit                                  1.5
+  L fit                                 35.9
+  H fit                                 10.1
+  H+W fit (h=4)                         22.1
+  H point paths h=4 (23 weeks)           6.1
+  H parameter paths h=4 (23 weeks)       7.8
+  fold S                                 1.6
+  fold G                                 2.2
+  fold GW                                8.0
+  fold L                                46.8
+  fold LW                               57.3
+  fold H (h=1,2,4)                      39.7
+  fold HW (h=4)                         41.4
+  fold E, E3 (h=4)                      19.2
+  whole test                           416.6
+R: R version 4.6.2 (2026-10-29 ucrt); mgcv 1.9.4; lightgbm 4.7.0; surveillance 1.27.0

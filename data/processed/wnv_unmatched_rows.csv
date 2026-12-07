@@ -1,0 +1,39 @@
+county,mmwr_year,mmwr_week,wnv_cases
+Alameda,2019,53,1
+Butte,2013,53,1
+Butte,2017,53,1
+Butte,2018,53,1
+Contra Costa,2019,53,1
+Fresno,2010,53,1
+Fresno,2013,53,1
+Fresno,2017,53,4
+Fresno,2018,53,3
+Fresno,2019,53,1
+Kern,2010,53,1
+Kern,2017,53,2
+Kern,2018,53,1
+Kings,2017,53,1
+Los Angeles,2017,53,16
+Madera,2010,53,2
+Madera,2012,53,2
+Madera,2018,53,1
+Merced,2017,53,9
+Placer,2013,53,1
+Riverside,2017,53,5
+Riverside,2018,53,1
+Sacramento,2017,53,2
+Sacramento,2018,53,2
+San Bernardino,2017,53,10
+San Bernardino,2018,53,2
+San Diego,2018,53,1
+San Diego,2019,53,1
+San Francisco,2010,53,1
+San Joaquin,2018,53,1
+Stanislaus,2012,53,1
+Stanislaus,2013,53,1
+Sutter,2017,53,1
+Sutter,2019,53,1
+Tehama,2017,53,1
+Tulare,2019,53,7
+Yolo,2018,53,1
+Yolo,2019,53,1

@@ -1,0 +1,2 @@
+window,model,h,scheme,season,forecast,lag,n_lik_weeks,n_test,converged,loglik,n_coef,size,min_eigen_fisher,n_warnings,warnings,nsim_scores,c9_diff,c8_rho_peak,c8_rho_max,c8_max_sim,c8_flag,statewide_draws,fit_seconds,fold_seconds,finished_at
+w22_51,HW,2,forward,2020,direct,2,462,1740,TRUE,-6598.88159998721,137,0.756883727878035,0.513448607726819,0,"",,,0.992196884455179,1.95587935506018,112,FALSE,fitted parameters (D15),9.5,10.7,2026-12-07 09:51:29

@@ -460,7 +460,8 @@ def checks(D: dict, st: pd.DataFrame) -> dict:
     hf = fit[fit["model"].isin(["H", "HW"])]
     C["c8"] = hf.groupby(["window", "model", "h"]).agg(
         rho_peak_median=("c8_rho_peak", "median"), rho_peak_max=("c8_rho_peak", "max"),
-        rho_max_max=("c8_rho_max", "max"), max_simulated=("c8_max_sim", "max")).reset_index()
+        rho_max_max=("c8_rho_max", "max"), max_simulated=("c8_max_sim", "max"),
+        folds_flagged_over_400=("c8_flag", lambda s: int((s == True).sum()))).reset_index()
     h2 = hf[hf["h"] > 1]
     C["c9"] = h2.groupby(["window", "model", "h"]).agg(
         c9_max=("c9_diff", "max"), c9_median=("c9_diff", "median"),

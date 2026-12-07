@@ -174,17 +174,27 @@ hhh4_forecast_point <- function(fr, S, tt, h, nsim = NSIM, direct = FALSE) {
 # Statewide draws with parameter uncertainty (§4.2 step 4, §5.3). Also returns the paths'
 # week-t means (county-major rows x paths) for E3. Deterministic given (fit, tt, h, seed), so
 # the ensemble script regenerates the means from a refit instead of storing them.
-hhh4_param_paths <- function(fr, S, tt, h, nsim = NSIM, seed = SEED, direct = FALSE) {
+# D15: by default every path uses the fitted parameters (no parameter draws, as L, Q14); the
+# NB draws still give each path its own counts. redraw = TRUE is the earlier version (one
+# parameter draw per path from N(coef, vcov)), kept only for the C8 diagnostic.
+hhh4_param_paths <- function(fr, S, tt, h, nsim = NSIM, seed = SEED, direct = FALSE, redraw = FALSE) {
   set.seed(seed)
-  TH <- rmvn(nsim, fr$fit$coefficients, vcov(fr$fit))
   weeks <- (min(tt) - h + 1L):max(tt)
   nW <- length(weeks); nC <- ncol(S$Y)
-  NU <- LAM <- PHI <- array(0, c(nsim, nW, nC))
-  for (k in seq_len(nsim)) {
-    cp <- hhh4_components(fr, TH[k, ], weeks)
-    NU[k, , ] <- cp$nu; LAM[k, , ] <- cp$lam; PHI[k, , ] <- cp$phi
+  if (redraw) {
+    TH <- rmvn(nsim, fr$fit$coefficients, vcov(fr$fit))
+    NU <- LAM <- PHI <- array(0, c(nsim, nW, nC))
+    for (k in seq_len(nsim)) {
+      cp <- hhh4_components(fr, TH[k, ], weeks)
+      NU[k, , ] <- cp$nu; LAM[k, , ] <- cp$lam; PHI[k, , ] <- cp$phi
+    }
+    size <- exp(TH[, fr$od])
+  } else {
+    th <- fr$fit$coefficients
+    cp <- hhh4_components(fr, th, weeks)
+    NU <- cp$nu; LAM <- cp$lam; PHI <- cp$phi; size <- exp(th[fr$od])
   }
-  p <- hhh4_run_paths(fr, S, tt, h, nsim, NU, LAM, PHI, exp(TH[, fr$od]), weeks, draw_t = TRUE,
+  p <- hhh4_run_paths(fr, S, tt, h, nsim, NU, LAM, PHI, size, weeks, draw_t = TRUE,
                       direct = direct)
   wk <- rep(S$cal$mmwr_week[tt], nC)
   list(means = hhh4_rows(p$MU), draws = statewide_draws(wk, hhh4_rows(p$YT)), maxsim = p$maxsim)
@@ -234,12 +244,17 @@ run_hhh4_fold <- function(S, win, model, fold, horizons = HORIZONS) {
     }
     pp <- hhh4_param_paths(fr, S, tt, h, direct = direct)
     c8 <- hhh4_c8(fr, S, tt)
-    maxsim <- max(fp$maxsim, pp$maxsim)
-    if (maxsim > HHH4_EXPLODE) {
-      record_failure(ff, tag, sprintf("C8: a simulated county-week reached %d (limit %d); rho_peak = %.3f; rho_max = %.3f",
-                                      as.integer(maxsim), HHH4_EXPLODE, c8[["rho_peak"]], c8[["rho_max"]]))
+    maxsim <- suppressWarnings(max(fp$maxsim, pp$maxsim))
+    # D15: above the limit is flagged and reported, not failed (the fitted model itself is then
+    # explosive and is scored as it is); a count too large to store (NA) still fails the fold.
+    if (is.na(maxsim) || anyNA(pp$draws)) {
+      record_failure(ff, tag, sprintf("C8: a simulated count was too large to store; rho_peak = %.3f; rho_max = %.3f",
+                                      c8[["rho_peak"]], c8[["rho_max"]]))
       next
     }
+    c8_flag <- maxsim > HHH4_EXPLODE
+    if (c8_flag) say(tag, sprintf(": C8 FLAG (reported, not failed; D15): a simulated county-week reached %.0f (limit %d)",
+                                  maxsim, HHH4_EXPLODE))
     write_atomic(fold_rows(S$d[r_te], fp$scores), ff[["rows"]])
     write_atomic(pp$draws, ff[["draws"]])
     if (model == "H") write_atomic(list(model = model, window = win, h = h, scheme = fold$scheme,
@@ -257,7 +272,8 @@ run_hhh4_fold <- function(S, win, model, fold, horizons = HORIZONS) {
                             warnings = paste(fr$warnings, collapse = " | "),
                             nsim_scores = fp$nsim, c9_diff = fp$c9,
                             c8_rho_peak = c8[["rho_peak"]], c8_rho_max = c8[["rho_max"]],
-                            c8_max_sim = maxsim, fit_seconds = round(fr$seconds, 1),
+                            c8_max_sim = maxsim, c8_flag = c8_flag,
+                            statewide_draws = "fitted parameters (D15)", fit_seconds = round(fr$seconds, 1),
                             fold_seconds = round(proc.time()[["elapsed"]] - t0, 1),
                             finished_at = format(Sys.time(), "%Y-%m-%d %H:%M:%S")), ff[["fit"]])
     say(tag, ": done in ", round(proc.time()[["elapsed"]] - t0, 1), " s; C9 = ",

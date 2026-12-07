@@ -1,6 +1,6 @@
 # Stage 2 C8 diagnostic (DEVIATIONS.md D14). For every hhh4 fold that failed C8 with the
 # simulated-path forecasts (the first run, files moved to outputs/stage2/folds_archive_paths/,
-# plus the h = 1 failures left in outputs/stage2/folds/), refit that fold exactly as then
+# plus the 2 h = 1 failures, since D15 in outputs/stage2/folds_archive_direct/), refit that fold exactly as then
 # (lag 1; reproducible, D10) and record WHICH simulation went above the limit:
 #   - paths_fixed_between: the county-week score paths (fitted parameters), weeks t-h+1..t-1
 #     (exactly the maximum the first run checked for these paths);
@@ -17,7 +17,8 @@ source(file.path(.dir, "stage2_common.R")); source(file.path(.dir, "stage2_hhh4.
 ARCH <- file.path(OUT2, "folds_archive_paths")
 OUTF <- file.path(OUT2, "c8_diagnostic.csv")
 files <- c(list.files(ARCH, pattern = "^(H|HW)_h[0-9]_.*_FAILED[.]txt$", recursive = TRUE, full.names = TRUE),
-           list.files(FOLDS, pattern = "^(H|HW)_h1_.*_FAILED[.]txt$", recursive = TRUE, full.names = TRUE))
+           list.files(file.path(OUT2, "folds_archive_direct"), pattern = "^HW_h1_.*_FAILED[.]txt$",
+                      recursive = TRUE, full.names = TRUE))          # D15: moved there
 t0 <- driver_start(sprintf("C8 diagnostic (%d failed simulated-path folds)", length(files)))
 d <- load_series(); A <- adjacency_matrix(MF, sort(unique(d$county)))
 S <- hhh4_series(d, A)
@@ -38,16 +39,16 @@ for (f in files) {
   a <- hhh4_run_paths(fr, S, tt, h, NSIM, cp$nu, cp$lam, cp$phi, size, weeks, draw_t = FALSE)$maxsim
   set.seed(SEED)
   b <- hhh4_run_paths(fr, S, tt, h, NSIM, cp$nu, cp$lam, cp$phi, size, weeks, draw_t = TRUE)$maxsim
-  pp <- hhh4_param_paths(fr, S, tt, h)
+  pp <- hhh4_param_paths(fr, S, tt, h, redraw = TRUE)       # as in the first run
   c8 <- hhh4_c8(fr, S, tt)
   res[[length(res) + 1L]] <- data.table(window = win, model = model, h = h, scheme = scheme,
     season = season, size = size, paths_fixed_between = a, paths_fixed_with_t = b,
     paths_param = pp$maxsim, mu_param_max = max(pp$means), rho_peak = c8[["rho_peak"]],
     rho_max = c8[["rho_max"]],
-    cause = if (a > HHH4_EXPLODE) "score paths (fitted parameters)" else
-            if (pp$maxsim > HHH4_EXPLODE) "statewide paths (parameter draws) only" else "neither (not reproduced)")
-  say(tag, sprintf(": C8 diagnostic: score paths max %d; parameter-draw paths max %d", as.integer(a),
-                   as.integer(pp$maxsim)))
+    cause = if (is.na(a) || a > HHH4_EXPLODE) "score paths (fitted parameters)" else
+            if (is.na(pp$maxsim) || pp$maxsim > HHH4_EXPLODE) "statewide paths (parameter draws) only" else
+            "neither (not reproduced)")
+  say(tag, sprintf(": C8 diagnostic: score paths max %.0f; parameter-draw paths max %.0f", a, pp$maxsim))
 }
 out <- rbindlist(res)
 write_atomic(out, OUTF)

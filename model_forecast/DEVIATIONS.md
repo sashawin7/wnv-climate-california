@@ -369,3 +369,39 @@ freeze record Stage 1 actions that the plan allows only by explicit instruction.
   went above 400. It runs last so that it does not delay the rerun.
 - **Run** (`src/stage2_launch_d14.ps1`, same procedure as D12): hhh4 (only the h = 2, 4 folds
   are missing, so only they run), ensembles, summary (stops if any fold failed), diagnostic.
+
+## D15. hhh4 statewide draws from the fitted parameters; C8 above 400 flagged, not failed
+
+- **Date:** 2026-12-07, about 09:00 EST. **No results seen:** only C8 lines and fit records were
+  read; no score of any model.
+- **What happened after D14:** the direct-fit rerun finished at 02:56 with 14 of 420 H/H+W
+  fold-horizons still failing C8. All 14 came from the statewide-draw paths, which drew the
+  parameters once per path from N(coef, vcov): the county-week forecasts involve no simulation
+  for direct fits or h = 1. 12 of the 14 were forward folds tested on 2011-2017 (5-11 training
+  seasons, so wide parameter uncertainty); 9 were H+W. Some draws gave counts in the millions,
+  two too large to store (NA).
+- The D14 launcher (like the D12 launcher at 00:49) stopped without trace the moment the hhh4
+  step ended (02:56); no shutdown, sleep or crash was logged by Windows at either time. The
+  ensembles, summary and diagnostic did not run.
+- **Plan author's decision ("proceed", 2026-12-07, after the options were set out):**
+  - **Statewide draws for H and H+W use the fitted parameters** in every path (no parameter
+    draws), as L already does (Q14); each path still has its own NB counts. This changes
+    STAGE1_PROPOSAL.md §4.2 step 4 / §5.3 for hhh4 only. E3 regenerates H's draws the same
+    way (checked against the stored draws, as before).
+  - **C8:** a simulated county-week above 400 is now **flagged and reported** (`c8_flag` in the
+    fit record, the C8 table and a log line), not a failure; the fold is scored as it is. A
+    count too large to store still fails the fold (the run cannot use it).
+  - **Every** H and H+W fold-horizon is rerun (all 420), so each model uses one method for all
+    seasons. The D14 files (406 finished, 14 failed) were moved unchanged to
+    `outputs/stage2/folds_archive_direct/`.
+  - The earlier parameter-draw version is kept in the code only for the C8 diagnostic
+    (`redraw = TRUE`), which now looks for the 2 h = 1 failures in `folds_archive_direct/`.
+- **Tested before the rerun** in a scratch folder outside the project (no score read):
+  H weeks 22-44 forward 2015 h = 1, 2; H+W h = 2 forward 2015 (the worst D14 failure,
+  ρ_max 44,751) and H+W h = 1 forward 2012 (a count of 82 million under parameter draws). All
+  wrote complete files; largest simulated counts 114, 133, 99 and 76 (no flag); E and E3 h = 2
+  forward 2015 ran and E3's regeneration of H matched exactly.
+- **Run procedure:** `src/stage2_finish_d15.cmd`, a plain cmd chain (hhh4, ensembles, summary,
+  diagnostic; each whatever happened to the one before, start and exit lines in `run_log.txt`),
+  started detached and hidden through Windows' process service. The PowerShell launcher is not
+  used. The PC's own power settings keep it awake.

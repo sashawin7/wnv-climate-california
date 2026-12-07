@@ -1,0 +1,178 @@
+Stage 2 results log (written by src/stage2_summarize.py)
+==============================================================================
+Folds loaded: 1750; county-week rows: 2,689,750
+  w22_44: every fold has 1334 county-weeks
+  w22_51: every fold has 1740 county-weeks
+  observed counts identical across all models and horizons for each county-week
+  NB log scores recomputed with scipy: max abs difference from R 7.1e-13 (2,689,750 county-weeks; any H path-mixture rows are exact mixtures, checked in R)
+S reproducibility vs model_prediction: 20 seasons compared: largest relative difference in a forecast mean 2.7e-02; largest difference in a season's mean log score 1.4e-04
+
+== weeks 22-44 (primary), leave one season out (primary) ==
+  R1 h=1 G vs S: +0.0252 [+0.0171, +0.0349], won 19/20, t-test p = 3.1e-05 -> PASSES
+  R1 h=1 L vs S: +0.0276 [+0.0194, +0.0371], won 19/20, t-test p = 9.9e-06 -> PASSES
+  R1 h=1 E vs S: +0.0281 [+0.0198, +0.0378], won 19/20, t-test p = 1e-05 -> PASSES
+  R1 h=1 H vs S: +0.0180 [+0.0100, +0.0271], won 19/20, t-test p = 0.00076 -> PASSES
+  R2 h=1 G vs L: -0.0024 [-0.0059, +0.0005], won 7/20, t-test p = 0.07
+  R2 h=1 G vs E: -0.0029 [-0.0055, -0.0011], won 3/20, t-test p = 0.0038
+  R2 h=1 G vs H: +0.0073 [+0.0024, +0.0121], won 18/20, t-test p = 0.00075
+  R2 h=1 L vs E: -0.0005 [-0.0018, +0.0006], won 10/20, t-test p = 0.31
+  R2 h=1 L vs H: +0.0097 [+0.0067, +0.0127], won 19/20, t-test p = 8.2e-08
+  R2 h=1 E vs H: +0.0102 [+0.0067, +0.0139], won 19/20, t-test p = 4e-07
+  R3 h=1 G+W vs G: -0.0005 [-0.0021, +0.0010], won 8/20, t-test p = 0.45
+  R3 h=1 L+W vs L: -0.0013 [-0.0026, +0.0002], won 6/20, t-test p = 0.04
+  R3 h=1 H+W vs H: -0.0013 [-0.0028, -0.0002], won 5/20, t-test p = 0.036
+  R1 h=2 G vs S: +0.0210 [+0.0137, +0.0295], won 19/20, t-test p = 6e-05 -> PASSES
+  R1 h=2 L vs S: +0.0234 [+0.0156, +0.0323], won 19/20, t-test p = 3.5e-05 -> PASSES
+  R1 h=2 E vs S: +0.0238 [+0.0162, +0.0326], won 19/20, t-test p = 2.5e-05 -> PASSES
+  R1 h=2 H vs S: +0.0158 [+0.0082, +0.0248], won 19/20, t-test p = 0.0015 -> PASSES
+  R2 h=2 G vs L: -0.0024 [-0.0064, +0.0008], won 5/20, t-test p = 0.091
+  R2 h=2 G vs E: -0.0028 [-0.0057, -0.0009], won 2/20, t-test p = 0.0067
+  R2 h=2 G vs H: +0.0052 [+0.0014, +0.0085], won 17/20, t-test p = 0.0012
+  R2 h=2 L vs E: -0.0004 [-0.0018, +0.0009], won 10/20, t-test p = 0.41
+  R2 h=2 L vs H: +0.0076 [+0.0052, +0.0100], won 19/20, t-test p = 1.8e-07
+  R2 h=2 E vs H: +0.0080 [+0.0056, +0.0103], won 19/20, t-test p = 4.7e-08
+  R3 h=2 G+W vs G: -0.0005 [-0.0025, +0.0014], won 9/20, t-test p = 0.54
+  R3 h=2 L+W vs L: -0.0018 [-0.0037, +0.0004], won 6/20, t-test p = 0.061
+  R3 h=2 H+W vs H: -0.0013 [-0.0027, -0.0001], won 7/20, t-test p = 0.042
+  R1 h=4 G vs S: +0.0122 [+0.0080, +0.0175], won 19/20, t-test p = 9.1e-05 -> PASSES
+  R1 h=4 L vs S: +0.0146 [+0.0093, +0.0208], won 19/20, t-test p = 0.0001 -> PASSES
+  R1 h=4 E vs S: +0.0151 [+0.0103, +0.0209], won 19/20, t-test p = 2.7e-05 -> PASSES
+  R1 h=4 H vs S: +0.0105 [+0.0056, +0.0164], won 17/20, t-test p = 0.0014 -> PASSES
+  R2 h=4 G vs L: -0.0024 [-0.0070, +0.0013], won 7/20, t-test p = 0.16 -> does not pass
+  R2 h=4 G vs E: -0.0029 [-0.0060, -0.0006], won 2/20, t-test p = 0.014 -> does not pass
+  R2 h=4 G vs H: +0.0017 [-0.0018, +0.0055], won 13/20, t-test p = 0.24 -> does not pass
+  R2 h=4 L vs E: -0.0005 [-0.0022, +0.0012], won 9/20, t-test p = 0.5 -> does not pass
+  R2 h=4 L vs H: +0.0041 [+0.0014, +0.0066], won 16/20, t-test p = 0.00067 -> PASSES
+  R2 h=4 E vs H: +0.0046 [+0.0022, +0.0069], won 17/20, t-test p = 6.6e-05 -> PASSES
+  R3 h=4 G+W vs G: -0.0008 [-0.0035, +0.0019], won 9/20, t-test p = 0.48 -> does not pass
+  R3 h=4 L+W vs L: -0.0026 [-0.0045, -0.0007], won 4/20, t-test p = 0.0047 -> does not pass
+  R3 h=4 H+W vs H: -0.0014 [-0.0036, +0.0006], won 9/20, t-test p = 0.14 -> does not pass
+  R4: L (h=4: best E; kept L, E | h=2: best E; kept L, E | h=1: best E; kept L, E) <- DECIDES
+
+== weeks 22-44 (primary), forward in time ==
+  R1 h=1 G vs S: +0.0250 [+0.0156, +0.0355], won 14/15, t-test p = 0.00035 -> PASSES
+  R1 h=1 L vs S: +0.0262 [+0.0179, +0.0356], won 15/15, t-test p = 7.9e-05 -> PASSES
+  R1 h=1 E vs S: +0.0278 [+0.0189, +0.0381], won 14/15, t-test p = 0.0001 -> PASSES
+  R1 h=1 H vs S: +0.0176 [+0.0097, +0.0268], won 15/15, t-test p = 0.002 -> PASSES
+  R2 h=1 G vs L: -0.0012 [-0.0049, +0.0022], won 7/15, t-test p = 0.41
+  R2 h=1 G vs E: -0.0028 [-0.0045, -0.0013], won 1/15, t-test p = 0.00059
+  R2 h=1 G vs H: +0.0075 [+0.0023, +0.0130], won 14/15, t-test p = 0.0028
+  R2 h=1 L vs E: -0.0016 [-0.0042, +0.0007], won 6/15, t-test p = 0.12
+  R2 h=1 L vs H: +0.0086 [+0.0049, +0.0126], won 14/15, t-test p = 7.5e-05
+  R2 h=1 E vs H: +0.0103 [+0.0058, +0.0152], won 14/15, t-test p = 8.1e-05
+  R3 h=1 G+W vs G: -0.0019 [-0.0045, +0.0009], won 3/15, t-test p = 0.13
+  R3 h=1 L+W vs L: -0.0035 [-0.0059, -0.0009], won 2/15, t-test p = 0.0054
+  R3 h=1 H+W vs H: -0.0026 [-0.0063, +0.0011], won 5/15, t-test p = 0.12
+  R1 h=2 G vs S: +0.0205 [+0.0120, +0.0297], won 14/15, t-test p = 0.00074 -> PASSES
+  R1 h=2 L vs S: +0.0215 [+0.0133, +0.0308], won 14/15, t-test p = 0.00045 -> PASSES
+  R1 h=2 E vs S: +0.0231 [+0.0145, +0.0331], won 14/15, t-test p = 0.00036 -> PASSES
+  R1 h=2 H vs S: +0.0152 [+0.0067, +0.0252], won 13/15, t-test p = 0.0087 -> PASSES
+  R2 h=2 G vs L: -0.0010 [-0.0039, +0.0019], won 6/15, t-test p = 0.37
+  R2 h=2 G vs E: -0.0027 [-0.0042, -0.0013], won 1/15, t-test p = 0.00049
+  R2 h=2 G vs H: +0.0052 [+0.0017, +0.0092], won 12/15, t-test p = 0.0035
+  R2 h=2 L vs E: -0.0016 [-0.0040, +0.0004], won 6/15, t-test p = 0.083
+  R2 h=2 L vs H: +0.0063 [+0.0030, +0.0093], won 13/15, t-test p = 0.0002
+  R2 h=2 E vs H: +0.0079 [+0.0050, +0.0113], won 15/15, t-test p = 2.2e-05
+  R3 h=2 G+W vs G: -0.0021 [-0.0054, +0.0015], won 4/15, t-test p = 0.18
+  R3 h=2 L+W vs L: -0.0029 [-0.0051, -0.0001], won 3/15, t-test p = 0.019
+  R3 h=2 H+W vs H: -0.0028 [-0.0070, +0.0014], won 5/15, t-test p = 0.14
+  R1 h=4 G vs S: +0.0122 [+0.0067, +0.0189], won 13/15, t-test p = 0.0023 -> PASSES
+  R1 h=4 L vs S: +0.0130 [+0.0074, +0.0190], won 12/15, t-test p = 0.00098 -> PASSES
+  R1 h=4 E vs S: +0.0148 [+0.0094, +0.0215], won 14/15, t-test p = 0.00048 -> PASSES
+  R1 h=4 H vs S: +0.0105 [+0.0055, +0.0167], won 13/15, t-test p = 0.004 -> PASSES
+  R2 h=4 G vs L: -0.0008 [-0.0040, +0.0025], won 6/15, t-test p = 0.54 -> does not pass
+  R2 h=4 G vs E: -0.0027 [-0.0038, -0.0015], won 1/15, t-test p = 5.1e-05 -> does not pass
+  R2 h=4 G vs H: +0.0017 [-0.0019, +0.0050], won 11/15, t-test p = 0.24 -> does not pass
+  R2 h=4 L vs E: -0.0018 [-0.0045, +0.0005], won 7/15, t-test p = 0.086 -> does not pass
+  R2 h=4 L vs H: +0.0025 [-0.0016, +0.0063], won 10/15, t-test p = 0.15 -> does not pass
+  R2 h=4 E vs H: +0.0043 [+0.0011, +0.0076], won 12/15, t-test p = 0.0047 -> PASSES
+  R3 h=4 G+W vs G: -0.0036 [-0.0075, +0.0005], won 5/15, t-test p = 0.057 -> does not pass
+  R3 h=4 L+W vs L: -0.0027 [-0.0047, -0.0006], won 2/15, t-test p = 0.0079 -> does not pass
+  R3 h=4 H+W vs H: -0.0036 [-0.0085, +0.0017], won 5/15, t-test p = 0.13 -> does not pass
+  R4: L (h=4: best E; kept L, E | h=2: best E; kept L, E | h=1: best E; kept L, E)
+
+== weeks 22-51 (secondary), leave one season out (primary) ==
+  R1 h=1 G vs S: +0.0213 [+0.0137, +0.0311], won 19/20, t-test p = 0.00016 -> PASSES
+  R1 h=1 L vs S: +0.0239 [+0.0163, +0.0335], won 19/20, t-test p = 4.5e-05 -> PASSES
+  R1 h=1 E vs S: +0.0241 [+0.0164, +0.0338], won 19/20, t-test p = 5e-05 -> PASSES
+  R1 h=1 H vs S: +0.0141 [+0.0079, +0.0220], won 19/20, t-test p = 0.0013 -> PASSES
+  R2 h=1 G vs L: -0.0025 [-0.0050, -0.0004], won 4/20, t-test p = 0.011
+  R2 h=1 G vs E: -0.0028 [-0.0047, -0.0013], won 2/20, t-test p = 0.00043
+  R2 h=1 G vs H: +0.0073 [+0.0031, +0.0116], won 18/20, t-test p = 0.00033
+  R2 h=1 L vs E: -0.0002 [-0.0012, +0.0007], won 10/20, t-test p = 0.53
+  R2 h=1 L vs H: +0.0098 [+0.0068, +0.0131], won 19/20, t-test p = 1.6e-07
+  R2 h=1 E vs H: +0.0100 [+0.0065, +0.0138], won 19/20, t-test p = 9e-07
+  R3 h=1 G+W vs G: +0.0000 [-0.0009, +0.0010], won 10/20, t-test p = 0.99
+  R3 h=1 L+W vs L: -0.0024 [-0.0034, -0.0015], won 3/20, t-test p = 1.2e-05
+  R3 h=1 H+W vs H: -0.0006 [-0.0019, +0.0005], won 8/20, t-test p = 0.24
+  R1 h=2 G vs S: +0.0186 [+0.0118, +0.0272], won 19/20, t-test p = 0.00019 -> PASSES
+  R1 h=2 L vs S: +0.0208 [+0.0137, +0.0298], won 19/20, t-test p = 9.2e-05 -> PASSES
+  R1 h=2 E vs S: +0.0212 [+0.0141, +0.0302], won 19/20, t-test p = 7.7e-05 -> PASSES
+  R1 h=2 H vs S: +0.0135 [+0.0068, +0.0216], won 18/20, t-test p = 0.0026 -> PASSES
+  R2 h=2 G vs L: -0.0022 [-0.0048, -0.0000], won 4/20, t-test p = 0.026
+  R2 h=2 G vs E: -0.0026 [-0.0045, -0.0012], won 3/20, t-test p = 0.001
+  R2 h=2 G vs H: +0.0051 [+0.0019, +0.0081], won 16/20, t-test p = 0.00047
+  R2 h=2 L vs E: -0.0003 [-0.0013, +0.0005], won 10/20, t-test p = 0.35
+  R2 h=2 L vs H: +0.0074 [+0.0047, +0.0100], won 19/20, t-test p = 6.8e-07
+  R2 h=2 E vs H: +0.0077 [+0.0051, +0.0103], won 19/20, t-test p = 4.1e-07
+  R3 h=2 G+W vs G: -0.0001 [-0.0014, +0.0013], won 9/20, t-test p = 0.87
+  R3 h=2 L+W vs L: -0.0019 [-0.0031, -0.0007], won 2/20, t-test p = 0.0017
+  R3 h=2 H+W vs H: -0.0008 [-0.0019, +0.0002], won 7/20, t-test p = 0.09
+  R1 h=4 G vs S: +0.0119 [+0.0075, +0.0177], won 19/20, t-test p = 0.00029 -> PASSES
+  R1 h=4 L vs S: +0.0141 [+0.0093, +0.0204], won 20/20, t-test p = 0.00011 -> PASSES
+  R1 h=4 E vs S: +0.0144 [+0.0097, +0.0205], won 20/20, t-test p = 7.3e-05 -> PASSES
+  R1 h=4 H vs S: +0.0096 [+0.0048, +0.0156], won 17/20, t-test p = 0.0031 -> PASSES
+  R2 h=4 G vs L: -0.0022 [-0.0050, +0.0003], won 6/20, t-test p = 0.041 -> does not pass
+  R2 h=4 G vs E: -0.0025 [-0.0044, -0.0009], won 4/20, t-test p = 0.0013 -> does not pass
+  R2 h=4 G vs H: +0.0022 [-0.0014, +0.0055], won 15/20, t-test p = 0.11 -> does not pass
+  R2 h=4 L vs E: -0.0003 [-0.0014, +0.0008], won 11/20, t-test p = 0.55 -> does not pass
+  R2 h=4 L vs H: +0.0045 [+0.0021, +0.0068], won 17/20, t-test p = 8.4e-05 -> PASSES
+  R2 h=4 E vs H: +0.0048 [+0.0023, +0.0072], won 18/20, t-test p = 7.8e-05 -> PASSES
+  R3 h=4 G+W vs G: -0.0003 [-0.0025, +0.0019], won 10/20, t-test p = 0.75 -> does not pass
+  R3 h=4 L+W vs L: -0.0017 [-0.0033, -0.0003], won 5/20, t-test p = 0.013 -> does not pass
+  R3 h=4 H+W vs H: -0.0011 [-0.0025, +0.0003], won 5/20, t-test p = 0.095 -> does not pass
+  R4: L (h=4: best E; kept L, E | h=2: best E; kept L, E | h=1: best E; kept L, E)
+
+== weeks 22-51 (secondary), forward in time ==
+  R1 h=1 G vs S: +0.0223 [+0.0125, +0.0339], won 14/15, t-test p = 0.0018 -> PASSES
+  R1 h=1 L vs S: +0.0227 [+0.0139, +0.0337], won 15/15, t-test p = 0.00083 -> PASSES
+  R1 h=1 E vs S: +0.0245 [+0.0149, +0.0362], won 14/15, t-test p = 0.0008 -> PASSES
+  R1 h=1 H vs S: +0.0144 [+0.0076, +0.0229], won 15/15, t-test p = 0.004 -> PASSES
+  R2 h=1 G vs L: -0.0005 [-0.0032, +0.0020], won 7/15, t-test p = 0.63
+  R2 h=1 G vs E: -0.0022 [-0.0034, -0.0011], won 1/15, t-test p = 0.00017
+  R2 h=1 G vs H: +0.0079 [+0.0027, +0.0132], won 14/15, t-test p = 0.0018
+  R2 h=1 L vs E: -0.0017 [-0.0038, +0.0001], won 5/15, t-test p = 0.04
+  R2 h=1 L vs H: +0.0084 [+0.0045, +0.0125], won 14/15, t-test p = 0.00011
+  R2 h=1 E vs H: +0.0101 [+0.0055, +0.0155], won 14/15, t-test p = 0.00014
+  R3 h=1 G+W vs G: -0.0014 [-0.0031, +0.0004], won 6/15, t-test p = 0.095
+  R3 h=1 L+W vs L: -0.0032 [-0.0049, -0.0014], won 1/15, t-test p = 0.0011
+  R3 h=1 H+W vs H: -0.0015 [-0.0048, +0.0025], won 5/15, t-test p = 0.36
+  R1 h=2 G vs S: +0.0190 [+0.0101, +0.0294], won 14/15, t-test p = 0.0027 -> PASSES
+  R1 h=2 L vs S: +0.0197 [+0.0114, +0.0297], won 14/15, t-test p = 0.0014 -> PASSES
+  R1 h=2 E vs S: +0.0214 [+0.0124, +0.0319], won 14/15, t-test p = 0.0012 -> PASSES
+  R1 h=2 H vs S: +0.0134 [+0.0047, +0.0233], won 12/15, t-test p = 0.018 -> PASSES
+  R2 h=2 G vs L: -0.0007 [-0.0028, +0.0013], won 7/15, t-test p = 0.41
+  R2 h=2 G vs E: -0.0023 [-0.0034, -0.0012], won 2/15, t-test p = 0.00012
+  R2 h=2 G vs H: +0.0056 [+0.0019, +0.0093], won 12/15, t-test p = 0.0016
+  R2 h=2 L vs E: -0.0016 [-0.0035, -0.0000], won 5/15, t-test p = 0.034
+  R2 h=2 L vs H: +0.0063 [+0.0033, +0.0091], won 14/15, t-test p = 7.4e-05
+  R2 h=2 E vs H: +0.0079 [+0.0047, +0.0112], won 14/15, t-test p = 2.3e-05
+  R3 h=2 G+W vs G: -0.0016 [-0.0035, +0.0006], won 4/15, t-test p = 0.098
+  R3 h=2 L+W vs L: -0.0026 [-0.0048, +0.0001], won 3/15, t-test p = 0.029
+  R3 h=2 H+W vs H: -0.0021 [-0.0051, +0.0013], won 6/15, t-test p = 0.16
+  R1 h=4 G vs S: +0.0125 [+0.0062, +0.0197], won 13/15, t-test p = 0.004 -> PASSES
+  R1 h=4 L vs S: +0.0130 [+0.0073, +0.0198], won 14/15, t-test p = 0.0017 -> PASSES
+  R1 h=4 E vs S: +0.0149 [+0.0086, +0.0223], won 15/15, t-test p = 0.0012 -> PASSES
+  R1 h=4 H vs S: +0.0103 [+0.0043, +0.0170], won 13/15, t-test p = 0.0095 -> PASSES
+  R2 h=4 G vs L: -0.0006 [-0.0030, +0.0020], won 7/15, t-test p = 0.58 -> does not pass
+  R2 h=4 G vs E: -0.0024 [-0.0034, -0.0013], won 2/15, t-test p = 5e-05 -> does not pass
+  R2 h=4 G vs H: +0.0022 [+0.0002, +0.0044], won 12/15, t-test p = 0.02 -> PASSES
+  R2 h=4 L vs E: -0.0019 [-0.0042, +0.0001], won 4/15, t-test p = 0.044 -> does not pass
+  R2 h=4 L vs H: +0.0028 [-0.0003, +0.0061], won 10/15, t-test p = 0.045 -> does not pass
+  R2 h=4 E vs H: +0.0046 [+0.0025, +0.0070], won 14/15, t-test p = 0.00014 -> PASSES
+  R3 h=4 G+W vs G: -0.0021 [-0.0049, +0.0008], won 4/15, t-test p = 0.11 -> does not pass
+  R3 h=4 L+W vs L: -0.0017 [-0.0038, +0.0004], won 5/15, t-test p = 0.09 -> does not pass
+  R3 h=4 H+W vs H: -0.0035 [-0.0073, +0.0003], won 5/15, t-test p = 0.054 -> does not pass
+  R4: E (h=4: best E; kept L, E | h=2: best E; kept E | h=1: best E; kept E)
+
+wrote C:\Users\sasha\projects\ClimateWNV_PC\model_forecast\outputs\stage2\REPORT.md

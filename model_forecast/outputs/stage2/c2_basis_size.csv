@@ -1,0 +1,7 @@
+window,model,fits,fits_with_doubling,terms_doubled,still_flagged
+w22_44,G,105,93,s(a_nb4) (64); s(a_own1) (25); s(a_own4) (66); s(a_std) (45); s(week) (24),s(a_nb4) (64); s(a_own1) (25); s(a_own4) (65); s(a_std) (44); s(week) (24)
+w22_44,GW,105,93,s(a_nb4) (61); s(a_own1) (29); s(a_own4) (61); s(a_std) (44); s(week) (28),s(a_nb4) (61); s(a_own1) (28); s(a_own4) (60); s(a_std) (44); s(week) (26)
+w22_44,S,35,15,s(week) (15),s(week) (15)
+w22_51,G,105,80,s(a_nb4) (29); s(a_own1) (11); s(a_own4) (46); s(a_std) (48); s(week) (19),s(a_nb4) (29); s(a_own1) (10); s(a_own4) (46); s(a_std) (47); s(week) (17)
+w22_51,GW,105,82,s(a_nb4) (28); s(a_own1) (9); s(a_own4) (45); s(a_std) (44); s(week) (17),s(a_nb4) (27); s(a_own1) (9); s(a_own4) (45); s(a_std) (44); s(week) (17)
+w22_51,S,35,12,s(week) (12),s(week) (12)

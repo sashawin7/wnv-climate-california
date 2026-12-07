@@ -405,3 +405,40 @@ freeze record Stage 1 actions that the plan allows only by explicit instruction.
   diagnostic; each whatever happened to the one before, start and exit lines in `run_log.txt`),
   started detached and hidden through Windows' process service. The PowerShell launcher is not
   used. The PC's own power settings keep it awake.
+
+## D16. County-level scoring (descriptive, added after Stage 2 results)
+
+- **Date:** 2026-12-07. **Results seen:** the Stage 2 report (statewide and pooled results) had
+  been read. **No county-level score had been computed or seen** when this specification was
+  fixed. The county selection uses observed case counts only.
+- **Plan author's request:** county-based scoring, to show where the forecasts work. **It is
+  descriptive only:** it changes no model, rule or decision. R4's choice (L) stands whatever
+  it shows, and no pass/fail labels are given.
+- **Counties (plan author's choice, 2026-12-07):** every county with at least one case (weeks
+  22-44) in **at least 15 of the 20 seasons 2006-2025**, which is 18 counties: Los Angeles,
+  Orange, Kern, Stanislaus, Riverside, Fresno, Butte, San Bernardino, Sacramento, Tulare, San
+  Joaquin, Yolo, Merced, Contra Costa, Madera, Glenn, Placer, Kings. The other 40 counties are
+  scored together as one pooled group.
+  - Why: each county's uncertainty interval resamples seasons, and seasons without cases carry
+    almost no information, so a county needs cases in most seasons. 15 of 20 (three
+    quarters) also marks counties where WNV recurs nearly every year. The cut is a judgement
+    call; the data show no natural break. (The earlier "top 11 counties" list came from the
+    exploratory pilot, as a cut near 80% of cases, and has no statistical basis.)
+- **Forecasts:** the existing fold files only (nothing refitted). Weeks 22-44; leave one season
+  out (main) and forward in time (check); models S, G, L, E, H; horizons 1, 2, 4 (h = 4 main).
+- **Measures** for each county (and the pooled group) × model × horizon:
+  1. **Log score gain over S:** per season, the mean log score over the county's county-weeks,
+     model minus S; the mean over seasons; a 95% percentile season bootstrap (the same 10,000
+     resamples as the summary, seed 20261128); seasons won (difference > 0).
+  2. **Mean absolute error** of the forecast mean, in cases per county-week (and S's).
+  3. **Detecting case weeks:** P(≥ 1 case) = 1 − P(0) from each county-week's NB forecast;
+     its average in weeks with cases and in weeks without; and the Brier score for the event
+     "≥ 1 case" (lower is better), with S's.
+  4. **Season totals:** forecast total = sum of the forecast means over the season's weeks.
+     Correlation across seasons of log(1 + total), and the median and largest factor off,
+     exp|log(1 + actual) − log(1 + forecast)|. The summary's R5 uses log totals; 1 + is added
+     because a county's season total can be 0.
+  5. **County-week coverage** of the stored 50% and 90% ranges (inclusive).
+- **Outputs:** `src/stage2_county.py`; tables in `outputs/stage2/county/`; one chart (log score
+  gain over S at h = 4 with 95% intervals, L and E, counties in case-count order, not by
+  result); a section in `outputs/stage2/report_straight.md`.

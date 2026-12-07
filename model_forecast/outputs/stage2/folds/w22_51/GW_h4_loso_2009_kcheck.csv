@@ -1,0 +1,10 @@
+window,model,h,scheme,season,term,kprime,edf,kindex,pvalue,rule,flag,stage
+w22_51,GW,4,loso,2009,s(county),58,47.7164617675852,,,not applicable,FALSE,initial
+w22_51,GW,4,loso,2009,s(week),9,6.80390850612751,0.878959789977955,0.515,k.check,FALSE,initial
+w22_51,GW,4,loso,2009,s(a_own1),4,1.87631559128037,0.87793454091645,0.5625,k.check,FALSE,initial
+w22_51,GW,4,loso,2009,s(a_own4),4,1.32110098274642,0.87051672172113,0.2525,k.check,FALSE,initial
+w22_51,GW,4,loso,2009,s(a_nb4),4,1.00011702197392,0.899554476337549,0.9625,k.check,FALSE,initial
+w22_51,GW,4,loso,2009,s(a_std),4,2.33290106546778,0.871252708390013,0.2675,k.check,FALSE,initial
+w22_51,GW,4,loso,2009,"te(Tm,LmT)",24,9.67585949501776,,,edf>=0.9k',FALSE,initial
+w22_51,GW,4,loso,2009,"te(Hm,LmH)",24,9.67779981855134,,,edf>=0.9k',FALSE,initial
+w22_51,GW,4,loso,2009,"te(Pm,LmP)",24,5.42220211632378,,,edf>=0.9k',FALSE,initial

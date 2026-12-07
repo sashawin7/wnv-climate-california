@@ -1,0 +1,3 @@
+w22_51 HW h=4 forward 2020
+C8: a simulated county-week reached 539 (limit 400); rho_peak = 0.745; rho_max = 0.922
+2026-12-07 00:37:08

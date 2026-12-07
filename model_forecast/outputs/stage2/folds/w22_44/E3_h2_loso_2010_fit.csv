@@ -1,0 +1,2 @@
+window,model,h,scheme,season,n_test,theta_G,theta_L,theta_H,theta,members_regenerated_and_checked,fold_seconds,finished_at
+w22_44,E3,2,loso,2010,1334,0.813527639509744,0.71922548935494,0.724804279294382,0.751310359647839,TRUE,8.2,2026-12-07 09:58:24

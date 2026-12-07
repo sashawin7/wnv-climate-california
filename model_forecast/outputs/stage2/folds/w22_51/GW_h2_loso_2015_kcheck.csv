@@ -1,0 +1,19 @@
+window,model,h,scheme,season,term,kprime,edf,kindex,pvalue,rule,flag,stage
+w22_51,GW,2,loso,2015,s(county),58,47.2316259542108,,,not applicable,FALSE,initial
+w22_51,GW,2,loso,2015,s(week),9,6.79069586409432,0.876295840093953,0.1025,k.check,FALSE,initial
+w22_51,GW,2,loso,2015,s(a_own1),4,1.92385480238636,0.88652239473613,0.3325,k.check,FALSE,initial
+w22_51,GW,2,loso,2015,s(a_own4),4,1.72550772815287,0.873666558719495,0.075,k.check,FALSE,initial
+w22_51,GW,2,loso,2015,s(a_nb4),4,1.55868726426342,0.859495334231471,0.0075,k.check,TRUE,initial
+w22_51,GW,2,loso,2015,s(a_std),4,3.50480878506461,0.87517927531585,0.1025,k.check,FALSE,initial
+w22_51,GW,2,loso,2015,"te(Tm,LmT)",24,9.48393404483022,,,edf>=0.9k',FALSE,initial
+w22_51,GW,2,loso,2015,"te(Hm,LmH)",24,5.57874582796265,,,edf>=0.9k',FALSE,initial
+w22_51,GW,2,loso,2015,"te(Pm,LmP)",24,6.54025275444633,,,edf>=0.9k',FALSE,initial
+w22_51,GW,2,loso,2015,s(county),58,47.2374083859875,,,not applicable,FALSE,after doubling
+w22_51,GW,2,loso,2015,s(week),9,6.78888728451948,0.876267269755854,0.1025,k.check,FALSE,after doubling
+w22_51,GW,2,loso,2015,s(a_own1),4,1.92293562112596,0.886432049260313,0.3325,k.check,FALSE,after doubling
+w22_51,GW,2,loso,2015,s(a_own4),4,1.72424809697973,0.873647812244161,0.0725,k.check,FALSE,after doubling
+w22_51,GW,2,loso,2015,s(a_nb4),9,1.52554416169233,0.859452131206963,0.0075,k.check,TRUE,after doubling
+w22_51,GW,2,loso,2015,s(a_std),4,3.50858347761895,0.875197339269687,0.1025,k.check,FALSE,after doubling
+w22_51,GW,2,loso,2015,"te(Tm,LmT)",24,9.49114904718536,,,edf>=0.9k',FALSE,after doubling
+w22_51,GW,2,loso,2015,"te(Hm,LmH)",24,5.59128845201994,,,edf>=0.9k',FALSE,after doubling
+w22_51,GW,2,loso,2015,"te(Pm,LmP)",24,6.56162687774923,,,edf>=0.9k',FALSE,after doubling

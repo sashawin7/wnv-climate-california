@@ -1,0 +1,2 @@
+window,model,h,scheme,season,n_train,n_test,converged,n_warnings,warnings,c2,k_used,theta,edf_total,fit_seconds,fold_seconds,finished_at
+w22_44,G,4,forward,2011,6670,1334,TRUE,0,"",doubled: s(week); s(a_std) | still flagged: s(week); s(a_std),county=-;week=20;own1=5;own4=5;nb4=5;std=10,0.567660579878777,56.6780558584711,0.9,3.2,2026-12-06 15:16:42
